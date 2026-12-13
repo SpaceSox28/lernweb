@@ -1,0 +1,2101 @@
+{
+  "id": "rsa",
+  "titel": "RSA & Zahlentheorie",
+  "untertitel": "Teiler, Primzahlen, Modulo und der RSA-Algorithmus",
+  "fach": "Mathematik",
+  "icon": "🔐",
+  "farbe": "#0f766e",
+  "prioritaet": 1,
+  "abschnitte": [
+    {
+      "id": "teiler",
+      "nr": "B1",
+      "titel": "Teiler und Teilermengen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Ein **Teiler** einer Zahl ist eine Zahl, durch die man ohne Rest teilen kann. Eine Zahl `a` ist durch `b` teilbar, wenn bei `a : b` kein Rest bleibt."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Teiler von 12 sind **1, 2, 3, 4, 6 und 12**. Denn:"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Rechnung",
+            "Ergebnis"
+          ],
+          "zeilen": [
+            [
+              "12 : 1",
+              "12"
+            ],
+            [
+              "12 : 2",
+              "6"
+            ],
+            [
+              "12 : 3",
+              "4"
+            ],
+            [
+              "12 : 4",
+              "3"
+            ],
+            [
+              "12 : 6",
+              "2"
+            ],
+            [
+              "12 : 12",
+              "1"
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die **Teilermenge** `T(n)` enthält alle positiven Teiler einer Zahl `n`:"
+        },
+        {
+          "typ": "formel",
+          "formel": "T(12) = {1, 2, 3, 4, 6, 12}"
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "d": "Prüfe, durch welche natürlichen Zahlen sich n ohne Rest teilen lässt."
+            },
+            {
+              "d": "Schreibe alle passenden Teiler auf."
+            },
+            {
+              "d": "Achte darauf, keinen Teiler zu vergessen."
+            },
+            {
+              "d": "Kontrolliere, dass 1 und die Zahl selbst enthalten sind."
+            }
+          ],
+          "titel": "So bestimmst du eine Teilermenge"
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Teiler treten häufig paarweise auf: Bei 12 sind 1 und 12 ein Paar, 2 und 6 sowie 3 und 4. Wenn du ein Paar gefunden hast, kannst du beide notieren."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Jede Zahl ist durch 1 und durch sich selbst teilbar. Deshalb sind 1 und n immer in T(n) enthalten."
+        }
+      ]
+    },
+    {
+      "id": "primzahlen",
+      "nr": "B2",
+      "titel": "Primzahlen und Primfaktorzerlegung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Eine **Primzahl** ist eine natürliche Zahl größer als 1, die genau zwei positive Teiler besitzt: 1 und sich selbst."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Zahl",
+            "Primzahl?",
+            "Begründung"
+          ],
+          "zeilen": [
+            [
+              "2",
+              "Ja",
+              "Teiler: 1 und 2"
+            ],
+            [
+              "3",
+              "Ja",
+              "Teiler: 1 und 3"
+            ],
+            [
+              "4",
+              "Nein",
+              "Teiler: 1, 2 und 4"
+            ],
+            [
+              "5",
+              "Ja",
+              "Teiler: 1 und 5"
+            ],
+            [
+              "9",
+              "Nein",
+              "Teiler: 1, 3 und 9"
+            ],
+            [
+              "11",
+              "Ja",
+              "Teiler: 1 und 11"
+            ]
+          ],
+          "titel": "Primzahlen erkennen"
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Die Zahl **1 ist keine Primzahl**, denn sie hat nur einen positiven Teiler. Auch 0 ist keine Primzahl."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Primfaktorzerlegung"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Bei der **Primfaktorzerlegung** wird eine Zahl als Produkt von Primzahlen geschrieben. Beispiel 264:"
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "264 = 2 · 132",
+              "d": "Die 2 ist prim und bleibt stehen."
+            },
+            {
+              "t": "132 = 2 · 66",
+              "d": "Auch die nächste 2 ist prim."
+            },
+            {
+              "t": "66 = 2 · 33",
+              "d": "Wieder eine 2."
+            },
+            {
+              "t": "33 = 3 · 11",
+              "d": "3 und 11 sind prim."
+            },
+            {
+              "t": "Ergebnis",
+              "d": "264 = 2 · 2 · 2 · 3 · 11 = 2³ · 3 · 11."
+            }
+          ],
+          "titel": "Schritt für Schritt"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Zerlegung ist vollständig, wenn nur noch Primzahlen als Faktoren vorkommen. Die Hochzahl 3 in `2³` bedeutet, dass die 2 drei Mal als Faktor vorkommt."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Beginne mit der kleinsten Primzahl, die passt. Prüfe dann jeden Faktor: Ist er prim, bleibt er stehen; ist er keine Primzahl, zerlegst du ihn weiter."
+        },
+        {
+          "typ": "hinweis",
+          "art": "fehler",
+          "inhalt": "`264 = 2 · 132` ist noch keine vollständige Primfaktorzerlegung, weil 132 keine Primzahl ist."
+        }
+      ]
+    },
+    {
+      "id": "ggt",
+      "nr": "B3",
+      "titel": "ggT und euklidischer Algorithmus",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Der **größte gemeinsame Teiler** (ggT) zweier Zahlen ist die größte Zahl, die beide Zahlen ohne Rest teilt."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Zahl",
+            "Teiler"
+          ],
+          "zeilen": [
+            [
+              "12",
+              "1, 2, 3, 4, 6, 12"
+            ],
+            [
+              "18",
+              "1, 2, 3, 6, 9, 18"
+            ]
+          ],
+          "titel": "Teiler vergleichen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Gemeinsame Teiler sind 1, 2, 3 und 6. Also gilt: **ggT(12, 18) = 6**."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Euklidischer Algorithmus"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Der euklidische Algorithmus berechnet den ggT durch wiederholte Division mit Rest. Beispiel ggT(32, 9):"
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "32 = 3 · 9 + 5",
+              "d": "32 durch 9 teilen: Ergebnis 3, Rest 5."
+            },
+            {
+              "t": "9 = 1 · 5 + 4",
+              "d": "Jetzt den vorherigen Divisor 9 durch den Rest 5 teilen."
+            },
+            {
+              "t": "5 = 1 · 4 + 1",
+              "d": "Weiter mit 5 durch 4."
+            },
+            {
+              "t": "4 = 4 · 1 + 0",
+              "d": "Der Rest ist 0 – hier endet das Verfahren."
+            },
+            {
+              "t": "Ergebnis",
+              "d": "Der letzte von 0 verschiedene Rest ist 1. Also ggT(32, 9) = 1."
+            }
+          ],
+          "titel": "Division mit Rest"
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Immer die größere Zahl durch die kleinere teilen. Danach mit dem vorherigen Divisor und dem neuen Rest weitermachen. Sobald der Rest 0 ist, ist der vorherige Rest der ggT."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Schreibe die Divisionen untereinander. Der Rest der aktuellen Zeile wird in der nächsten Zeile zum Divisor."
+        }
+      ]
+    },
+    {
+      "id": "teilerfremd",
+      "nr": "B4",
+      "titel": "Teilerfremdheit",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Zwei Zahlen heißen **teilerfremd**, wenn ihr größter gemeinsamer Teiler 1 ist."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Rechnung",
+            "ggT",
+            "Teilerfremd?"
+          ],
+          "zeilen": [
+            [
+              "ggT(8, 15)",
+              "1",
+              "Ja"
+            ],
+            [
+              "ggT(8, 12)",
+              "4",
+              "Nein"
+            ],
+            [
+              "ggT(32, 9)",
+              "1",
+              "Ja"
+            ],
+            [
+              "ggT(12, 18)",
+              "6",
+              "Nein"
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Teilerfremd bedeutet **nicht**, dass die Zahlen selbst Primzahlen sein müssen. 8 und 15 sind zum Beispiel beide keine Primzahlen, aber sie haben keinen gemeinsamen Teiler außer 1."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Für RSA muss der öffentliche Exponent `e` teilerfremd zu `φ(n)` sein:"
+        },
+        {
+          "typ": "formel",
+          "formel": "ggT(e, φ(n)) = 1",
+          "hinweis": "Nur dann existiert ein modulares Inverses d."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Teilerfremd heißt: Der ggT ist 1. Die Zahlen dürfen trotzdem zusammengesetzt sein."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Berechne zuerst den ggT mit dem euklidischen Algorithmus. Ist er 1, sind die Zahlen teilerfremd."
+        }
+      ]
+    },
+    {
+      "id": "bezout",
+      "nr": "B5",
+      "titel": "Erweiterter Euklid und Bézout",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Der **erweiterte euklidische Algorithmus** berechnet nicht nur den ggT, sondern stellt ihn als Linearkombination der beiden Ausgangszahlen dar."
+        },
+        {
+          "typ": "formel",
+          "formel": "ggT(a, b) = x · a + y · b",
+          "hinweis": "Die Zahlen x und y heißen Bézout-Koeffizienten."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Beispiel mit 32 und 9. Zuerst der normale Euklid:"
+        },
+        {
+          "typ": "code",
+          "code": "32 = 3 · 9 + 5\n9 = 1 · 5 + 4\n5 = 1 · 4 + 1\n4 = 4 · 1 + 0",
+          "titel": "Vorwärts rechnen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Jetzt rückwärts einsetzen. Aus `5 = 1 · 4 + 1` folgt `1 = 5 - 1 · 4`. Aus `9 = 1 · 5 + 4` folgt `4 = 9 - 1 · 5`."
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "1 = 5 - 1 · 4",
+              "d": "Die letzte Gleichung mit Rest 1 nach 1 umstellen."
+            },
+            {
+              "t": "1 = 5 - (9 - 5)",
+              "d": "Für 4 den Ausdruck aus der vorherigen Gleichung einsetzen."
+            },
+            {
+              "t": "1 = 2 · 5 - 9",
+              "d": "Zusammenfassen: 5 - 9 + 5 = 2 · 5 - 9."
+            },
+            {
+              "t": "5 = 32 - 3 · 9",
+              "d": "Die erste Gleichung nach 5 umstellen."
+            },
+            {
+              "t": "1 = 2 · (32 - 3 · 9) - 9",
+              "d": "Für 5 einsetzen."
+            },
+            {
+              "t": "1 = 2 · 32 - 7 · 9",
+              "d": "Ausrechnen und zusammenfassen."
+            }
+          ],
+          "titel": "Rückwärts einsetzen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Damit gilt `1 = 2 · 32 + (-7) · 9`. Die Bézout-Koeffizienten sind **x = 2** und **y = -7**."
+        },
+        {
+          "typ": "text",
+          "inhalt": "**Kontrolle:** 2 · 32 - 7 · 9 = 64 - 63 = 1."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Der erweiterte Euklid ist wichtig, weil man mit ihm das modulare Inverse bestimmen kann – genau das braucht man bei der RSA-Schlüsselberechnung."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Arbeite von der letzten Division mit Rest 1 rückwärts. Ersetze jeden Rest durch die passende Differenz der vorherigen Zeile."
+        }
+      ]
+    },
+    {
+      "id": "modulo",
+      "nr": "B6",
+      "titel": "Modulo – Rechnen mit Resten",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "**Modulo** bedeutet: Man betrachtet den Rest einer Division."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Rechnung",
+            "Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "17 mod 5 = 2",
+              "17 = 3 · 5 + 2"
+            ],
+            [
+              "20 mod 6 = 2",
+              "20 = 3 · 6 + 2"
+            ],
+            [
+              "24 mod 8 = 0",
+              "24 = 3 · 8 + 0"
+            ],
+            [
+              "81 mod 5 = 1",
+              "81 = 16 · 5 + 1"
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Bei einer Modulo-Rechnung ist nicht das Ergebnis der normalen Division wichtig, sondern der **Rest**."
+        },
+        {
+          "typ": "formel",
+          "formel": "a mod m = r",
+          "hinweis": "Wenn a durch m geteilt wird, bleibt der Rest r."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Modulo mit Potenz"
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "Potenz berechnen",
+              "d": "3⁴ = 81."
+            },
+            {
+              "t": "Durch m teilen",
+              "d": "81 = 16 · 5 + 1."
+            },
+            {
+              "t": "Rest ablesen",
+              "d": "Der Rest ist 1. Also 3⁴ mod 5 = 1."
+            }
+          ],
+          "titel": "Beispiel 3⁴ mod 5"
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Modulo liefert den Rest, nicht den Quotienten. `17 mod 5 = 2`, weil 17 = 3 · 5 + 2."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Schreibe die Zahl als Vielfaches des Moduls plus Rest. Der Rest ist das Ergebnis."
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Verwechsle `mod` nicht mit der normalen Division. Bei `17 : 5` ist das Ergebnis 3,4 – bei `17 mod 5` ist es 2."
+        }
+      ]
+    },
+    {
+      "id": "phi",
+      "nr": "B7",
+      "titel": "Die Eulersche Phi-Funktion",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Die **Eulersche Phi-Funktion** `φ(n)` gibt an, wie viele positive ganze Zahlen kleiner oder gleich `n` zu `n` teilerfremd sind."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Beispiel n = 8. Die positiven Zahlen bis 8 sind 1, 2, 3, 4, 5, 6, 7, 8. Zu 8 teilerfremd sind 1, 3, 5 und 7. Also **φ(8) = 4**."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Formel für zwei verschiedene Primzahlen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Sind `p` und `q` zwei unterschiedliche Primzahlen und ist `n = p · q`, dann gilt:"
+        },
+        {
+          "typ": "formel",
+          "formel": "φ(n) = (p - 1) · (q - 1)"
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "n berechnen",
+              "d": "n = 5 · 11 = 55."
+            },
+            {
+              "t": "Phi einsetzen",
+              "d": "φ(55) = (5 - 1) · (11 - 1)."
+            },
+            {
+              "t": "Ausrechnen",
+              "d": "φ(55) = 4 · 10 = 40."
+            }
+          ],
+          "titel": "Beispiel p = 5, q = 11"
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "`n` und `φ(n)` sind zwei verschiedene Werte. Für p = 5 und q = 11 ist n = 55, aber φ(n) = 40."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Für die RSA-Schlüsselberechnung mit zwei verschiedenen Primzahlen reicht normalerweise `φ(n) = (p - 1) · (q - 1)`."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "φ(n) zählt die zu n teilerfremden Zahlen bis n. Bei zwei verschiedenen Primzahlen gilt φ(n) = (p - 1)(q - 1)."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Ziehe zuerst von beiden Primzahlen 1 ab und multipliziere dann. Nicht p · q rechnen – das ist n."
+        }
+      ]
+    },
+    {
+      "id": "inverses",
+      "nr": "B8",
+      "titel": "Das modulare Inverse",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Das **modulare Inverse** von `a` modulo `m` ist eine Zahl `x`, für die gilt:"
+        },
+        {
+          "typ": "formel",
+          "formel": "a · x mod m = 1",
+          "hinweis": "Andere Schreibweise: a · x ≡ 1 (mod m)."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Das bedeutet: Multipliziert man `a` und `x` und betrachtet den Rest bei Division durch `m`, muss 1 herauskommen."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Ein modulares Inverses existiert **genau dann**, wenn `a` und `m` teilerfremd sind:"
+        },
+        {
+          "typ": "formel",
+          "formel": "ggT(a, m) = 1",
+          "hinweis": "Ist der ggT nicht 1, gibt es kein modulares Inverses."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Beispiel: Inverses von 3 modulo 40"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Gesucht ist `x` mit `3 · x mod 40 = 1`. Eine passende Zahl ist 27, denn 3 · 27 = 81 und 81 mod 40 = 1."
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "Euklid rechnen",
+              "d": "40 = 13 · 3 + 1, danach 3 = 3 · 1 + 0."
+            },
+            {
+              "t": "ggT prüfen",
+              "d": "Der letzte Rest ungleich 0 ist 1. Also existiert ein Inverses."
+            },
+            {
+              "t": "Nach 1 umstellen",
+              "d": "1 = 40 - 13 · 3."
+            },
+            {
+              "t": "Koeffizient vor 3 ablesen",
+              "d": "Der Koeffizient ist -13."
+            },
+            {
+              "t": "Modulo umrechnen",
+              "d": "-13 mod 40 = 27."
+            },
+            {
+              "t": "Kontrolle",
+              "d": "3 · 27 mod 40 = 81 mod 40 = 1."
+            }
+          ],
+          "titel": "Mit dem erweiterten Euklid"
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Das Inverse von a modulo m erfüllt a · x mod m = 1. Ein negatives Ergebnis wird durch Addition von m in den Bereich 0 bis m - 1 gebracht."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Kontrolliere am Ende immer mit `a · x mod m`. Nur wenn 1 herauskommt, ist x richtig."
+        },
+        {
+          "typ": "hinweis",
+          "art": "fehler",
+          "inhalt": "Ein negatives Inverses wie -13 einfach stehen zu lassen ist unpraktisch. Gefragt ist meist die nichtnegative Zahl zwischen 0 und m - 1, hier 27."
+        }
+      ]
+    },
+    {
+      "id": "rsa-idee",
+      "nr": "B9",
+      "titel": "RSA – die Grundidee",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "**RSA** ist ein asymmetrisches Verschlüsselungsverfahren. Asymmetrisch bedeutet: Es gibt zwei unterschiedliche Schlüssel."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Schlüssel",
+            "Eigenschaft",
+            "Verwendung"
+          ],
+          "zeilen": [
+            [
+              "Öffentlicher Schlüssel",
+              "Darf weitergegeben werden.",
+              "Verschlüsseln"
+            ],
+            [
+              "Privater Schlüssel",
+              "Muss geheim bleiben.",
+              "Entschlüsseln"
+            ]
+          ],
+          "titel": "Zwei Schlüssel"
+        },
+        {
+          "typ": "text",
+          "inhalt": "RSA nutzt mathematische Eigenschaften von Primzahlen und modularer Arithmetik."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Warum Primzahlen?"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Zwei Primzahlen werden miteinander multipliziert. Das Produkt zu berechnen ist einfach. Aus dem Produkt die beiden ursprünglichen, sehr großen Primzahlen wiederzufinden, ist bei ausreichend großen Zahlen sehr schwierig. Darauf beruht ein wichtiger Teil der Sicherheit von RSA."
+        },
+        {
+          "typ": "hinweis",
+          "art": "info",
+          "inhalt": "Das Schulbeispiel mit kleinen Zahlen erklärt nur das mathematische Prinzip. Es ist nicht sicher für echte vertrauliche Nachrichten. Echtes RSA verwendet sehr große Schlüssel und zusätzliche Sicherheitsverfahren."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Öffentlich: `(n, e)` zum Verschlüsseln. Privat: `(n, d)` zum Entschlüsseln. Der private Schlüssel bleibt geheim."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Merke dir die Richtung: Der öffentliche Schlüssel darf jeder benutzen, der private Schlüssel bleibt beim Empfänger."
+        }
+      ]
+    },
+    {
+      "id": "rsa-schluessel",
+      "nr": "B10",
+      "titel": "RSA-Schlüssel berechnen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Die Schlüsselberechnung läuft immer in derselben Reihenfolge ab. Beispiel mit `p = 5` und `q = 11`."
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "Primzahlen wählen",
+              "d": "p = 5 und q = 11. Es müssen zwei unterschiedliche Primzahlen sein."
+            },
+            {
+              "t": "n berechnen",
+              "d": "n = p · q = 5 · 11 = 55."
+            },
+            {
+              "t": "φ(n) berechnen",
+              "d": "φ(55) = (5 - 1) · (11 - 1) = 4 · 10 = 40."
+            },
+            {
+              "t": "e wählen",
+              "d": "Es muss gelten: 1 < e < φ(n) und ggT(e, φ(n)) = 1. Wir wählen e = 3."
+            },
+            {
+              "t": "e prüfen",
+              "d": "ggT(3, 40) = 1. Damit ist e geeignet."
+            },
+            {
+              "t": "d berechnen",
+              "d": "Gesucht: 3 · d mod 40 = 1. Mit dem erweiterten Euklid erhält man d = 27."
+            },
+            {
+              "t": "d kontrollieren",
+              "d": "3 · 27 = 81 und 81 mod 40 = 1. Die Kontrolle stimmt."
+            }
+          ],
+          "titel": "Schritt für Schritt"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Schritt",
+            "Formel",
+            "Ergebnis"
+          ],
+          "zeilen": [
+            [
+              "n",
+              "n = p · q",
+              "55"
+            ],
+            [
+              "φ(n)",
+              "φ(n) = (p - 1)(q - 1)",
+              "40"
+            ],
+            [
+              "e",
+              "1 < e < φ(n), ggT(e, φ(n)) = 1",
+              "3"
+            ],
+            [
+              "d",
+              "e · d mod φ(n) = 1",
+              "27"
+            ]
+          ],
+          "titel": "Übersicht"
+        },
+        {
+          "typ": "formel",
+          "formel": "Öffentlicher Schlüssel: (n, e) = (55, 3)\nPrivater Schlüssel: (n, d) = (55, 27)"
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "`d` ist das modulare Inverse von `e` modulo `φ(n)`, nicht modulo `n`. Die Bedingung lautet `e · d mod φ(n) = 1`."
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Wähle p und q unterschiedlich. Wären beide gleich, wäre die Sicherheit und die Phi-Berechnung nicht wie vorgesehen."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Wenn e nicht passt, prüfe zuerst `ggT(e, φ(n))`. Ist er nicht 1, wähle ein anderes e."
+        }
+      ]
+    },
+    {
+      "id": "rsa-nachricht",
+      "nr": "B11",
+      "titel": "Verschlüsseln und Entschlüsseln",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Eine Nachricht wird für das vereinfachte Rechenbeispiel als Zahl `m` dargestellt."
+        },
+        {
+          "typ": "formel",
+          "formel": "Verschlüsseln: c = m^e mod n\nEntschlüsseln: m = c^d mod n"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Zeichen",
+            "Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "m",
+              "ursprüngliche Nachricht als Zahl"
+            ],
+            [
+              "c",
+              "verschlüsselte Nachricht (Chiffrat)"
+            ],
+            [
+              "e",
+              "öffentlicher Exponent"
+            ],
+            [
+              "d",
+              "privater Exponent"
+            ],
+            [
+              "n",
+              "Produkt aus p und q"
+            ]
+          ]
+        },
+        {
+          "typ": "schritte",
+          "schritte": [
+            {
+              "t": "Schlüssel notieren",
+              "d": "n = 55, e = 3, d = 27. Nachricht m = 2."
+            },
+            {
+              "t": "Verschlüsseln",
+              "d": "c = 2³ mod 55 = 8 mod 55 = 8."
+            },
+            {
+              "t": "Chiffrat",
+              "d": "Die verschlüsselte Zahl ist 8."
+            },
+            {
+              "t": "Entschlüsseln",
+              "d": "m = 8²⁷ mod 55 = 2."
+            },
+            {
+              "t": "Ergebnis",
+              "d": "Die ursprüngliche Nachricht 2 kommt wieder heraus."
+            }
+          ],
+          "titel": "Beispiel"
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Verschlüsseln mit dem öffentlichen Schlüssel `(n, e)`, entschlüsseln mit dem privaten Schlüssel `(n, d)`. Das Chiffrat heißt meist `c`."
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Die Nachricht muss als Zahl kleiner als n vorliegen. Für größere Texte werden moderne Verfahren mit zusätzlichen Schritten verwendet."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Bei kleinen Zahlen kannst du die Potenz zuerst ausrechnen und dann den Rest bestimmen. Bei großen Zahlen wird modular gerechnet."
+        }
+      ]
+    },
+    {
+      "id": "euler-fermat",
+      "nr": "B12",
+      "titel": "Satz von Euler und Satz von Fermat",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "**Satz von Euler:** Wenn `a` und `n` teilerfremd sind, gilt:"
+        },
+        {
+          "typ": "formel",
+          "formel": "a^φ(n) ≡ 1 (mod n)",
+          "hinweis": "a hoch φ(n) lässt bei Division durch n den Rest 1."
+        },
+        {
+          "typ": "text",
+          "inhalt": "**Zusammenhang mit RSA:** Bei RSA werden e und d so gewählt, dass `e · d ≡ 1 (mod φ(n))`. Das bedeutet, es gibt eine ganze Zahl k mit:"
+        },
+        {
+          "typ": "formel",
+          "formel": "e · d = 1 + k · φ(n)"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Diese Beziehung ist ein wichtiger mathematischer Grund dafür, dass die Entschlüsselung die Verschlüsselung rückgängig machen kann."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Satz von Fermat"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Für eine Primzahl `p` und eine Zahl `a`, die nicht durch `p` teilbar ist, gilt:"
+        },
+        {
+          "typ": "formel",
+          "formel": "a^(p - 1) ≡ 1 (mod p)"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Der kleine Satz von Fermat ist ein Sonderfall des Satzes von Euler für Primzahlen."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Euler: `a^φ(n) mod n = 1`, wenn a und n teilerfremd sind. Fermat: `a^(p-1) mod p = 1` für eine Primzahl p, die a nicht teilt."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Für die RSA-Schlüsselberechnung brauchst du vor allem die Phi-Funktion und das modulare Inverse. Euler und Fermat erklären den Hintergrund."
+        }
+      ]
+    },
+    {
+      "id": "rsa-check",
+      "nr": "B13",
+      "titel": "RSA-Checkliste und typische Fehler",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Bei einer vollständigen RSA-Schlüsselaufgabe gehst du diese Punkte der Reihe nach durch."
+        },
+        {
+          "typ": "checkliste",
+          "punkte": [
+            "Zwei unterschiedliche Primzahlen p und q notieren.",
+            "n = p · q berechnen.",
+            "φ(n) = (p - 1) · (q - 1) berechnen.",
+            "Einen Wert e mit 1 < e < φ(n) auswählen.",
+            "Prüfen, ob ggT(e, φ(n)) = 1 ist.",
+            "Das modulare Inverse d berechnen.",
+            "Prüfen, ob e · d mod φ(n) = 1 gilt.",
+            "Öffentlichen Schlüssel (n, e) angeben.",
+            "Privaten Schlüssel (n, d) angeben.",
+            "Falls verlangt: mit c = m^e mod n verschlüsseln.",
+            "Falls verlangt: mit m = c^d mod n entschlüsseln."
+          ],
+          "titel": "RSA – Checkliste"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Fehler",
+            "Richtig ist"
+          ],
+          "zeilen": [
+            [
+              "n und φ(n) verwechseln",
+              "n = p · q; φ(n) = (p - 1)(q - 1)."
+            ],
+            [
+              "p und q gleich wählen",
+              "Es werden zwei unterschiedliche Primzahlen benötigt."
+            ],
+            [
+              "e beliebig wählen",
+              "e muss teilerfremd zu φ(n) sein."
+            ],
+            [
+              "ggT(e, n) prüfen",
+              "Für e gilt ggT(e, φ(n)) = 1."
+            ],
+            [
+              "Inverses modulo n berechnen",
+              "d ist das Inverse von e modulo φ(n)."
+            ],
+            [
+              "Negatives Inverses stehen lassen",
+              "Einen passenden Rest modulo φ(n) bestimmen."
+            ],
+            [
+              "Modulo mit normaler Division verwechseln",
+              "Entscheidend ist der Rest."
+            ],
+            [
+              "Öffentlichen und privaten Schlüssel vertauschen",
+              "Öffentlich: (n, e); privat: (n, d)."
+            ]
+          ],
+          "titel": "Häufige Fehler"
+        },
+        {
+          "typ": "hinweis",
+          "art": "info",
+          "inhalt": "Wenn eine Aufgabe vollständig ist, gehören am Ende immer beide Schlüssel und – falls gefragt – Verschlüsselung und Entschlüsselung dazu."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "typ": "single",
+      "frage": "Was ist eine Primzahl?",
+      "thema": "Grundlagen",
+      "abschnitt": "primzahlen",
+      "schwierigkeit": 1,
+      "tipp": "Die beiden Teiler sind 1 und die Zahl selbst.",
+      "weg": "Eine Primzahl hat genau zwei positive Teiler: 1 und sich selbst.",
+      "erklaerung": "Eine Primzahl ist größer als 1 und hat genau zwei positive Teiler.",
+      "optionen": [
+        "Eine Zahl mit genau zwei positiven Teilern.",
+        "Eine Zahl, die immer gerade ist.",
+        "Eine Zahl, die durch 3 teilbar ist."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Ist 1 eine Primzahl?",
+      "thema": "Grundlagen",
+      "abschnitt": "primzahlen",
+      "schwierigkeit": 1,
+      "tipp": "Zähle die positiven Teiler von 1.",
+      "weg": "1 hat nur den Teiler 1, also nicht genau zwei Teiler.",
+      "erklaerung": "1 ist keine Primzahl.",
+      "optionen": [
+        "Ja",
+        "Nein",
+        "Nur bei RSA"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was bedeutet Modulo?",
+      "thema": "Modulo",
+      "abschnitt": "modulo",
+      "schwierigkeit": 1,
+      "tipp": "Denk an „Rest“.",
+      "weg": "Modulo betrachtet den Rest einer Division.",
+      "erklaerung": "Modulo liefert den Rest, der bei einer Division übrig bleibt.",
+      "optionen": [
+        "Multiplikation",
+        "Rest einer Division",
+        "Addition"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist `17 mod 5`?",
+      "thema": "Modulo",
+      "abschnitt": "modulo",
+      "schwierigkeit": 1,
+      "tipp": "17 = 3 · 5 + Rest.",
+      "weg": "17 = 3 · 5 + 2. Der Rest ist 2.",
+      "erklaerung": "`17 mod 5 = 2`.",
+      "optionen": [
+        "2",
+        "3",
+        "5"
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wann sind zwei Zahlen teilerfremd?",
+      "thema": "ggT",
+      "abschnitt": "teilerfremd",
+      "schwierigkeit": 1,
+      "tipp": "„fremd“ bezieht sich auf gemeinsame Teiler.",
+      "weg": "Teilerfremd heißt: Der ggT ist 1.",
+      "erklaerung": "Teilerfremd heißt: Der größte gemeinsame Teiler ist 1.",
+      "optionen": [
+        "Wenn sie gleich groß sind.",
+        "Wenn ihr ggT gleich 1 ist.",
+        "Wenn beide Primzahlen sind."
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist der ggT von 32 und 9?",
+      "thema": "ggT",
+      "abschnitt": "ggt",
+      "schwierigkeit": 1,
+      "tipp": "Rechne den euklidischen Algorithmus.",
+      "weg": "32 = 3·9 + 5; 9 = 1·5 + 4; 5 = 1·4 + 1; 4 = 4·1 + 0. Der letzte Rest ungleich 0 ist 1.",
+      "erklaerung": "ggT(32, 9) = 1.",
+      "optionen": [
+        "3",
+        "9",
+        "1"
+      ],
+      "richtig": [
+        2
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie lautet die Formel für n bei RSA?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 1,
+      "tipp": "n ist das Produkt der beiden Primzahlen.",
+      "weg": "`n` ist das Produkt der beiden Primzahlen p und q.",
+      "erklaerung": "`n = p · q`.",
+      "optionen": [
+        "n = p + q",
+        "n = p * q",
+        "n = p - q"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie lautet die Phi-Formel bei zwei unterschiedlichen Primzahlen?",
+      "thema": "Phi",
+      "abschnitt": "phi",
+      "schwierigkeit": 1,
+      "tipp": "Von beiden Primzahlen wird 1 abgezogen.",
+      "weg": "Von p und q jeweils 1 abziehen und die Ergebnisse multiplizieren.",
+      "erklaerung": "`φ(n) = (p - 1) · (q - 1)`.",
+      "optionen": [
+        "phi(n) = (p - 1) * (q - 1)",
+        "phi(n) = p * q",
+        "phi(n) = p + q"
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Welche Bedingung muss e erfüllen?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 1,
+      "tipp": "e und φ(n) müssen teilerfremd sein.",
+      "weg": "e muss teilerfremd zu φ(n) sein, damit ein Inverses existiert.",
+      "erklaerung": "e muss teilerfremd zu φ(n) sein, damit ein Inverses existiert.",
+      "optionen": [
+        "ggT(e, phi(n)) = 1",
+        "e = phi(n)",
+        "e muss immer eine Primzahl sein."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist das modulare Inverse?",
+      "thema": "Inverses",
+      "abschnitt": "inverses",
+      "schwierigkeit": 1,
+      "tipp": "Multipliziert mit a ergibt es modulo m den Rest 1.",
+      "weg": "a mal x lässt bei Division durch m den Rest 1.",
+      "erklaerung": "Das Inverse x erfüllt `a · x mod m = 1`.",
+      "optionen": [
+        "Eine Zahl x, für die a * x mod m = 1 gilt.",
+        "Eine Zahl, die immer negativ ist.",
+        "Der größte gemeinsame Teiler."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie lautet die Bedingung für d?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 1,
+      "tipp": "d ist das Inverse von e modulo φ(n).",
+      "weg": "d ist das modulare Inverse von e modulo φ(n).",
+      "erklaerung": "`e · d mod φ(n) = 1`.",
+      "optionen": [
+        "e + d = n",
+        "e * d mod phi(n) = 1",
+        "e * d = 0"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Welcher Schlüssel wird zum Verschlüsseln verwendet?",
+      "thema": "RSA",
+      "abschnitt": "rsa-idee",
+      "schwierigkeit": 1,
+      "tipp": "Der Schlüssel, den jeder kennen darf.",
+      "weg": "Der öffentliche Schlüssel darf weitergegeben und zum Verschlüsseln genutzt werden.",
+      "erklaerung": "Verschlüsselt wird mit dem öffentlichen Schlüssel `(n, e)`.",
+      "optionen": [
+        "Privater Schlüssel",
+        "Öffentlicher Schlüssel",
+        "Beide müssen geheim sein."
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Welcher Schlüssel wird zum Entschlüsseln verwendet?",
+      "thema": "RSA",
+      "abschnitt": "rsa-idee",
+      "schwierigkeit": 1,
+      "tipp": "Der geheime Schlüssel.",
+      "weg": "Der private Schlüssel bleibt geheim und entschlüsselt.",
+      "erklaerung": "Entschlüsselt wird mit dem privaten Schlüssel `(n, d)`.",
+      "optionen": [
+        "Öffentlicher Schlüssel",
+        "Privater Schlüssel",
+        "Kein Schlüssel"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie lautet die Verschlüsselungsformel?",
+      "thema": "Verschlüsselung",
+      "abschnitt": "rsa-nachricht",
+      "schwierigkeit": 1,
+      "tipp": "Verschlüsseln nutzt e.",
+      "weg": "Verschlüsseln nutzt den öffentlichen Exponenten e.",
+      "erklaerung": "`c = m^e mod n`.",
+      "optionen": [
+        "c = m^e mod n",
+        "c = m^d mod n",
+        "c = m * n"
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie lautet die Entschlüsselungsformel?",
+      "thema": "Verschlüsselung",
+      "abschnitt": "rsa-nachricht",
+      "schwierigkeit": 1,
+      "tipp": "Entschlüsseln nutzt d.",
+      "weg": "Entschlüsseln nutzt den privaten Exponenten d.",
+      "erklaerung": "`m = c^d mod n`.",
+      "optionen": [
+        "m = c^e mod n",
+        "m = c^d mod n",
+        "m = c + n"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist n, wenn p = 5 und q = 11?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 1,
+      "tipp": "n = p · q.",
+      "weg": "5 · 11 = 55.",
+      "erklaerung": "n = 55.",
+      "optionen": [
+        "16",
+        "55",
+        "40"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist phi(55), wenn p = 5 und q = 11?",
+      "thema": "Phi",
+      "abschnitt": "phi",
+      "schwierigkeit": 1,
+      "tipp": "(p - 1) · (q - 1).",
+      "weg": "4 · 10 = 40.",
+      "erklaerung": "φ(55) = 40.",
+      "optionen": [
+        "55",
+        "40",
+        "16"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Welches Ergebnis hat `3 * 27 mod 40`?",
+      "thema": "Inverses",
+      "abschnitt": "inverses",
+      "schwierigkeit": 1,
+      "tipp": "3 · 27 = 81.",
+      "weg": "81 = 2 · 40 + 1.",
+      "erklaerung": "Der Rest ist 1.",
+      "optionen": [
+        "0",
+        "1",
+        "3"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist das modulare Inverse von 3 modulo 40?",
+      "thema": "Inverses",
+      "abschnitt": "inverses",
+      "schwierigkeit": 1,
+      "tipp": "Probiere 3 · 27.",
+      "weg": "3 · 27 = 81 und 81 mod 40 = 1.",
+      "erklaerung": "27 ist das Inverse.",
+      "optionen": [
+        "13",
+        "27",
+        "40"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist das Ergebnis der Verschlüsselung `2^3 mod 55`?",
+      "thema": "Verschlüsselung",
+      "abschnitt": "rsa-nachricht",
+      "schwierigkeit": 1,
+      "tipp": "2³ = 8.",
+      "weg": "8 ist kleiner als 55, der Rest bleibt 8.",
+      "erklaerung": "Das Chiffrat ist 8.",
+      "optionen": [
+        "6",
+        "8",
+        "55"
+      ],
+      "richtig": [
+        1
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Schreibe alle positiven Teiler von 18 auf.",
+      "thema": "Grundlagen",
+      "abschnitt": "teiler",
+      "schwierigkeit": 1,
+      "tipp": "Probiere die Zahlen von 1 bis 18 durch.",
+      "weg": "18 ist teilbar durch 1, 2, 3, 6, 9 und 18.",
+      "erklaerung": "T(18) = {1, 2, 3, 6, 9, 18}.",
+      "loesungen": [
+        "1, 2, 3, 6, 9, 18",
+        "1,2,3,6,9,18"
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Ist 17 eine Primzahl?",
+      "thema": "Grundlagen",
+      "abschnitt": "primzahlen",
+      "schwierigkeit": 1,
+      "tipp": "Prüfe die Teilbarkeit durch kleine Primzahlen.",
+      "weg": "17 ist nicht durch 2, 3 oder 5 teilbar. Also bleiben nur 1 und 17.",
+      "erklaerung": "17 ist eine Primzahl.",
+      "optionen": [
+        "Ja, sie hat genau zwei Teiler: 1 und 17.",
+        "Nein, sie ist durch 3 teilbar.",
+        "Nein, sie ist gerade."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Zerlege 60 in Primfaktoren.",
+      "thema": "Grundlagen",
+      "abschnitt": "primzahlen",
+      "schwierigkeit": 1,
+      "tipp": "Beginne mit 2 und teile so oft wie möglich.",
+      "weg": "60 = 2 · 30 = 2 · 2 · 15 = 2 · 2 · 3 · 5.",
+      "erklaerung": "60 = 2² · 3 · 5.",
+      "loesungen": [
+        "2^2 * 3 * 5",
+        "2² · 3 · 5",
+        "2*2*3*5"
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Berechne `17 mod 5`.",
+      "thema": "Modulo",
+      "abschnitt": "modulo",
+      "schwierigkeit": 1,
+      "tipp": "Suche den Rest.",
+      "weg": "17 = 3 · 5 + 2.",
+      "erklaerung": "Der Rest ist 2.",
+      "loesungen": [
+        "2"
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Berechne ggT(12, 18).",
+      "thema": "ggT",
+      "abschnitt": "ggt",
+      "schwierigkeit": 1,
+      "tipp": "Vergleiche die Teilermengen.",
+      "weg": "Gemeinsame Teiler: 1, 2, 3, 6. Der größte ist 6.",
+      "erklaerung": "ggT(12, 18) = 6.",
+      "loesungen": [
+        "6"
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Sind 14 und 25 teilerfremd?",
+      "thema": "ggT",
+      "abschnitt": "teilerfremd",
+      "schwierigkeit": 1,
+      "tipp": "Berechne den ggT.",
+      "weg": "14 = 2 · 7 und 25 = 5 · 5. Es gibt keinen gemeinsamen Teiler außer 1.",
+      "erklaerung": "14 und 25 sind teilerfremd.",
+      "optionen": [
+        "Ja, denn ggT(14, 25) = 1.",
+        "Nein, denn beide sind gerade.",
+        "Nein, denn 25 ist durch 14 teilbar."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Was ist ein modulares Inverses?",
+      "thema": "Inverses",
+      "abschnitt": "inverses",
+      "schwierigkeit": 1,
+      "tipp": "Es macht die Multiplikation modulo m rückgängig.",
+      "weg": "Das Inverse x erfüllt `a · x mod m = 1`.",
+      "erklaerung": "Das Inverse x erfüllt `a · x mod m = 1`.",
+      "optionen": [
+        "Eine Zahl x mit a · x mod m = 1.",
+        "Eine Zahl, die a teilt.",
+        "Der Rest von a geteilt durch m."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Bestimme die Primfaktorzerlegung von 264.",
+      "thema": "Primzahlen",
+      "abschnitt": "primzahlen",
+      "schwierigkeit": 2,
+      "tipp": "Teile zuerst mehrfach durch 2.",
+      "weg": "264 = 2 · 132 = 2 · 2 · 66 = 2 · 2 · 2 · 33 = 2³ · 3 · 11.",
+      "erklaerung": "264 = 2³ · 3 · 11.",
+      "loesungen": [
+        "2^3 * 3 * 11",
+        "2³ · 3 · 11",
+        "2*2*2*3*11"
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Berechne ggT(32, 9) mit dem euklidischen Algorithmus.",
+      "thema": "ggT",
+      "abschnitt": "ggt",
+      "schwierigkeit": 2,
+      "tipp": "Division mit Rest, bis der Rest 0 ist.",
+      "weg": "32 = 3·9 + 5; 9 = 1·5 + 4; 5 = 1·4 + 1; 4 = 4·1 + 0. Letzter Rest ungleich 0: 1.",
+      "erklaerung": "ggT(32, 9) = 1.",
+      "loesungen": [
+        "1"
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Stelle ggT(32, 9) als Linearkombination dar.",
+      "thema": "Bézout",
+      "abschnitt": "bezout",
+      "schwierigkeit": 2,
+      "tipp": "Setze die Euklid-Zeilen rückwärts ein.",
+      "weg": "1 = 5 - 4 = 5 - (9 - 5) = 2·5 - 9 = 2·(32 - 3·9) - 9 = 2·32 - 7·9.",
+      "erklaerung": "Die Bézout-Koeffizienten sind 2 und -7.",
+      "loesungen": [
+        "1 = 2 * 32 - 7 * 9",
+        "2*32 - 7*9",
+        "1 = 2·32 - 7·9"
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Bestimme φ(35), wenn 35 = 5 · 7.",
+      "thema": "Phi",
+      "abschnitt": "phi",
+      "schwierigkeit": 2,
+      "tipp": "(p - 1) · (q - 1).",
+      "weg": "φ(35) = 4 · 6 = 24.",
+      "erklaerung": "φ(35) = 24.",
+      "loesungen": [
+        "24"
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Ist e = 7 für φ(n) = 40 geeignet?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 2,
+      "tipp": "Prüfe die Teilerfremdheit.",
+      "weg": "40 ist nicht durch 7 teilbar; ggT(7, 40) = 1.",
+      "erklaerung": "e = 7 ist geeignet.",
+      "optionen": [
+        "Ja, denn ggT(7, 40) = 1.",
+        "Nein, denn 7 ist kleiner als 40.",
+        "Nein, denn 7 ist eine Primzahl."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Bestimme das modulare Inverse von 3 modulo 40.",
+      "thema": "Inverses",
+      "abschnitt": "inverses",
+      "schwierigkeit": 2,
+      "tipp": "Suche x mit 3 · x mod 40 = 1.",
+      "weg": "3 · 27 = 81 = 2 · 40 + 1.",
+      "erklaerung": "Das Inverse ist 27.",
+      "loesungen": [
+        "27"
+      ]
+    },
+    {
+      "typ": "luecke",
+      "frage": "Ergänze die Lücken.",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 2,
+      "tipp": "n = p · q, φ(n) = (p - 1)(q - 1).",
+      "weg": "n = 7 · 11 = 77; φ(77) = 6 · 10 = 60.",
+      "erklaerung": "n = 77 und φ(n) = 60.",
+      "text": "Für p = 7 und q = 11 gilt: n = {{1}} und φ(n) = {{2}}.",
+      "luecken": [
+        [
+          "77"
+        ],
+        [
+          "60"
+        ]
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Welches Schlüsselpaar entsteht für p = 5, q = 11 und e = 3?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 3,
+      "tipp": "n = 55, φ(n) = 40, d ist das Inverse von 3 modulo 40.",
+      "weg": "3 · 27 mod 40 = 1, also d = 27. Öffentlich ist (n, e), privat (n, d).",
+      "erklaerung": "Öffentlich (55, 3), privat (55, 27).",
+      "optionen": [
+        "(n, e) = (55, 3) und (n, d) = (55, 27)",
+        "(n, e) = (40, 3) und (n, d) = (40, 27)",
+        "(n, e) = (55, 27) und (n, d) = (55, 3)"
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Warum muss e teilerfremd zu φ(n) sein?",
+      "thema": "RSA",
+      "abschnitt": "rsa-schluessel",
+      "schwierigkeit": 3,
+      "tipp": "Denk an die Bedingung für ein Inverses.",
+      "weg": "Nur bei ggT(e, φ(n)) = 1 existiert ein d mit e · d mod φ(n) = 1.",
+      "erklaerung": "Nur bei ggT(e, φ(n)) = 1 gibt es ein d mit e · d mod φ(n) = 1.",
+      "optionen": [
+        "Damit ein modulares Inverses d existiert.",
+        "Damit n eine Primzahl wird.",
+        "Damit e größer als n ist."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Verschlüssele m = 3 mit n = 55 und e = 3.",
+      "thema": "Verschlüsselung",
+      "abschnitt": "rsa-nachricht",
+      "schwierigkeit": 3,
+      "tipp": "c = m^e mod n.",
+      "weg": "3³ = 27; 27 ist kleiner als 55.",
+      "erklaerung": "Das Chiffrat ist 27.",
+      "loesungen": [
+        "27"
+      ]
+    },
+    {
+      "typ": "kurz",
+      "frage": "Entschlüssele c = 8 mit n = 55 und d = 27.",
+      "thema": "Verschlüsselung",
+      "abschnitt": "rsa-nachricht",
+      "schwierigkeit": 3,
+      "tipp": "m = c^d mod n.",
+      "weg": "8²⁷ mod 55 = 2.",
+      "erklaerung": "Die ursprüngliche Nachricht ist 2.",
+      "loesungen": [
+        "2"
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie hängen erweiterter Euklid und modulares Inverses zusammen?",
+      "thema": "Inverses",
+      "abschnitt": "inverses",
+      "schwierigkeit": 3,
+      "tipp": "Der erweiterte Euklid stellt den ggT als Linearkombination dar.",
+      "weg": "Aus `ggT(a, m) = x·a + y·m` folgt `x·a ≡ 1 (mod m)`; x ist das Inverse.",
+      "erklaerung": "Aus `ggT(a, m) = x·a + y·m` folgt `x·a ≡ 1 (mod m)`; x ist das Inverse.",
+      "optionen": [
+        "Der erweiterte Euklid liefert den Koeffizienten, aus dem sich das Inverse ergibt.",
+        "Beide berechnen nur den ggT, sonst gibt es keinen Zusammenhang.",
+        "Das Inverse ist immer der ggT selbst."
+      ],
+      "richtig": [
+        0
+      ]
+    },
+    {
+      "typ": "single",
+      "frage": "Wie begründet der Satz von Euler die RSA-Entschlüsselung?",
+      "thema": "Satz von Euler",
+      "abschnitt": "euler-fermat",
+      "schwierigkeit": 3,
+      "tipp": "Aus e · d = 1 + k·φ(n) folgt eine Potenz, die modulo n den Rest 1 lässt.",
+      "weg": "c^d = (m^e)^d = m^(e·d) = m^(1 + kφ(n)). Nach Euler ist m^φ(n) ≡ 1, also bleibt m übrig.",
+      "erklaerung": "Der Satz von Euler liefert m^φ(n) ≡ 1 und damit die Rückgewinnung von m.",
+      "optionen": [
+        "Weil e · d ≡ 1 (mod φ(n)) ist, macht c^d die Potenzierung mit e rückgängig.",
+        "Weil n immer eine Primzahl ist.",
+        "Weil p und q addiert werden."
+      ],
+      "richtig": [
+        0
+      ]
+    }
+  ],
+  "vokabeln": [
+    {
+      "id": "r31",
+      "kapitel": "3.1 Wichtige Begriffe",
+      "beschreibung": "Die Grundbegriffe der Zahlentheorie und von RSA.",
+      "karten": [
+        {
+          "vorne": "Primzahl",
+          "hinten": "Natürliche Zahl größer als 1 mit genau zwei positiven Teilern: 1 und sich selbst.",
+          "beispiel": "2, 3, 5, 7, 11",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Teiler",
+          "hinten": "Eine Zahl, durch die eine andere Zahl ohne Rest teilbar ist.",
+          "beispiel": "3 ist ein Teiler von 12.",
+          "hinweis": ""
+        },
+        {
+          "vorne": "ggT",
+          "hinten": "Größter gemeinsamer Teiler zweier Zahlen.",
+          "beispiel": "ggT(12, 18) = 6",
+          "hinweis": ""
+        },
+        {
+          "vorne": "teilerfremd",
+          "hinten": "Zwei Zahlen, deren ggT gleich 1 ist.",
+          "beispiel": "ggT(32, 9) = 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Modulo",
+          "hinten": "Rest einer Division.",
+          "beispiel": "17 mod 5 = 2",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Phi-Funktion",
+          "hinten": "Gibt an, wie viele positive Zahlen bis n zu n teilerfremd sind.",
+          "beispiel": "φ(8) = 4",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Modulares Inverses",
+          "hinten": "Eine Zahl x, die bei Multiplikation mit a modulo m den Rest 1 ergibt.",
+          "beispiel": "3 · 27 mod 40 = 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Öffentlicher Schlüssel",
+          "hinten": "Schlüssel zum Verschlüsseln; darf weitergegeben werden.",
+          "beispiel": "(n, e)",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Privater Schlüssel",
+          "hinten": "Geheimer Schlüssel zum Entschlüsseln.",
+          "beispiel": "(n, d)",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Chiffrat",
+          "hinten": "Die verschlüsselte Nachricht.",
+          "beispiel": "c = m^e mod n",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r32",
+      "kapitel": "3.2 Primzahlen",
+      "beschreibung": "Erkennen und begründen.",
+      "karten": [
+        {
+          "vorne": "Primzahl",
+          "hinten": "Größer als 1, genau zwei positive Teiler.",
+          "beispiel": "17 ist prim.",
+          "hinweis": "1 ist keine Primzahl."
+        },
+        {
+          "vorne": "1",
+          "hinten": "Ist keine Primzahl, weil sie nur einen positiven Teiler hat.",
+          "beispiel": "Teiler von 1: nur 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Primfaktorzerlegung",
+          "hinten": "Darstellung einer Zahl als Produkt von Primzahlen.",
+          "beispiel": "264 = 2³ · 3 · 11",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r33",
+      "kapitel": "3.3 Modulo",
+      "beschreibung": "Mit Resten rechnen.",
+      "karten": [
+        {
+          "vorne": "Modulo",
+          "hinten": "Betrachtet den Rest einer Division.",
+          "beispiel": "17 mod 5 = 2",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Rest",
+          "hinten": "Was bei einer Division übrig bleibt.",
+          "beispiel": "17 = 3 · 5 + 2",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Potenz modulo",
+          "hinten": "Erst potenzieren, dann den Rest bestimmen.",
+          "beispiel": "3⁴ mod 5 = 81 mod 5 = 1",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r34",
+      "kapitel": "3.4 ggT und Euklid",
+      "beschreibung": "Den größten gemeinsamen Teiler finden.",
+      "karten": [
+        {
+          "vorne": "ggT",
+          "hinten": "Größte Zahl, die beide Zahlen ohne Rest teilt.",
+          "beispiel": "ggT(12, 18) = 6",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Euklidischer Algorithmus",
+          "hinten": "Wiederholte Division mit Rest bis zum Rest 0.",
+          "beispiel": "32 = 3·9 + 5, 9 = 1·5 + 4, …",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Letzter Rest",
+          "hinten": "Der letzte von 0 verschiedene Rest ist der ggT.",
+          "beispiel": "Bei ggT(32, 9) ist es 1.",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Teilerfremd",
+          "hinten": "Der ggT der beiden Zahlen ist 1.",
+          "beispiel": "8 und 15 sind teilerfremd.",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r35",
+      "kapitel": "3.5 Primfaktorzerlegung",
+      "beschreibung": "Zahlen in Primfaktoren zerlegen.",
+      "karten": [
+        {
+          "vorne": "Primfaktor",
+          "hinten": "Ein Primzahl-Faktor einer Zahl.",
+          "beispiel": "In 60 = 2² · 3 · 5 sind 2, 3 und 5 Primfaktoren.",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Vollständig",
+          "hinten": "Die Zerlegung ist fertig, wenn nur noch Primzahlen als Faktoren vorkommen.",
+          "beispiel": "60 = 2 · 2 · 3 · 5",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Potenzen",
+          "hinten": "Mehrfache Faktoren werden als Potenz geschrieben.",
+          "beispiel": "2 · 2 · 2 = 2³",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r36",
+      "kapitel": "3.6 Eulersche Phi-Funktion",
+      "beschreibung": "Teilerfremde Zahlen zählen.",
+      "karten": [
+        {
+          "vorne": "phi(n)",
+          "hinten": "Anzahl der positiven Zahlen bis n, die zu n teilerfremd sind.",
+          "beispiel": "φ(8) = 4",
+          "hinweis": "Die teilerfremden Zahlen sind 1, 3, 5, 7."
+        },
+        {
+          "vorne": "Phi-Formel",
+          "hinten": "Für zwei verschiedene Primzahlen p und q gilt φ(n) = (p - 1)(q - 1).",
+          "beispiel": "p = 5, q = 11 → φ(55) = 40",
+          "hinweis": ""
+        },
+        {
+          "vorne": "n vs. phi(n)",
+          "hinten": "n = p · q, aber φ(n) = (p - 1)(q - 1).",
+          "beispiel": "n = 55, φ(55) = 40",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r37",
+      "kapitel": "3.7 RSA-Schlüssel",
+      "beschreibung": "Die Schlüsselberechnung.",
+      "karten": [
+        {
+          "vorne": "p und q",
+          "hinten": "Zwei unterschiedliche Primzahlen.",
+          "beispiel": "p = 5, q = 11",
+          "hinweis": ""
+        },
+        {
+          "vorne": "n",
+          "hinten": "Produkt der beiden Primzahlen.",
+          "beispiel": "n = p · q = 55",
+          "hinweis": ""
+        },
+        {
+          "vorne": "φ(n)",
+          "hinten": "Phi-Wert des Moduls.",
+          "beispiel": "φ(55) = 40",
+          "hinweis": ""
+        },
+        {
+          "vorne": "e",
+          "hinten": "Öffentlicher Exponent; teilerfremd zu φ(n).",
+          "beispiel": "e = 3",
+          "hinweis": ""
+        },
+        {
+          "vorne": "d",
+          "hinten": "Privater Exponent; Inverses von e modulo φ(n).",
+          "beispiel": "3 · 27 mod 40 = 1 → d = 27",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Öffentlicher Schlüssel",
+          "hinten": "Wird zum Verschlüsseln verwendet.",
+          "beispiel": "(n, e) = (55, 3)",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Privater Schlüssel",
+          "hinten": "Wird zum Entschlüsseln verwendet.",
+          "beispiel": "(n, d) = (55, 27)",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r38",
+      "kapitel": "3.8 Modulares Inverses",
+      "beschreibung": "Die Zahl, die modulo m zur 1 führt.",
+      "karten": [
+        {
+          "vorne": "Modulares Inverses",
+          "hinten": "x mit a · x mod m = 1.",
+          "beispiel": "3 · 27 mod 40 = 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Existenz",
+          "hinten": "Ein Inverses existiert genau dann, wenn ggT(a, m) = 1 ist.",
+          "beispiel": "ggT(3, 40) = 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Negativer Koeffizient",
+          "hinten": "Wird modulo m in den Bereich 0 bis m - 1 gebracht.",
+          "beispiel": "-13 mod 40 = 27",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r39",
+      "kapitel": "3.9 Erweiterter Euklid und Bézout",
+      "beschreibung": "Den ggT als Linearkombination darstellen.",
+      "karten": [
+        {
+          "vorne": "Bézout-Satz",
+          "hinten": "ggT(a, b) = a · x + b · y.",
+          "beispiel": "ggT(32, 9) = 1 = 2 · 32 - 7 · 9",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Bézout-Koeffizienten",
+          "hinten": "Die Zahlen x und y in der Linearkombination.",
+          "beispiel": "x = 2, y = -7",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Rückwärts einsetzen",
+          "hinten": "Die Euklid-Gleichungen von unten nach oben umstellen.",
+          "beispiel": "1 = 5 - 4 = 5 - (9 - 5) = …",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r310",
+      "kapitel": "3.10 Verschlüsseln und Entschlüsseln",
+      "beschreibung": "Nachrichten als Zahlen.",
+      "karten": [
+        {
+          "vorne": "c = m^e mod n",
+          "hinten": "Verschlüsselung mit dem öffentlichen Schlüssel.",
+          "beispiel": "2³ mod 55 = 8",
+          "hinweis": ""
+        },
+        {
+          "vorne": "m = c^d mod n",
+          "hinten": "Entschlüsselung mit dem privaten Schlüssel.",
+          "beispiel": "8²⁷ mod 55 = 2",
+          "hinweis": ""
+        },
+        {
+          "vorne": "m",
+          "hinten": "Ursprüngliche Nachricht als Zahl.",
+          "beispiel": "m = 2",
+          "hinweis": ""
+        },
+        {
+          "vorne": "c",
+          "hinten": "Verschlüsselte Nachricht / Chiffrat.",
+          "beispiel": "c = 8",
+          "hinweis": ""
+        }
+      ]
+    },
+    {
+      "id": "r311",
+      "kapitel": "3.11 Euler und Fermat",
+      "beschreibung": "Der mathematische Hintergrund.",
+      "karten": [
+        {
+          "vorne": "Satz von Euler",
+          "hinten": "Wenn a und n teilerfremd sind, gilt a^φ(n) ≡ 1 (mod n).",
+          "beispiel": "a^φ(n) mod n = 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Satz von Fermat",
+          "hinten": "Für eine Primzahl p, die a nicht teilt, gilt a^(p-1) ≡ 1 (mod p).",
+          "beispiel": "a^(p-1) mod p = 1",
+          "hinweis": ""
+        },
+        {
+          "vorne": "Zusammenhang mit RSA",
+          "hinten": "e · d ≡ 1 (mod φ(n)) macht die Entschlüsselung zur Umkehrung.",
+          "beispiel": "e · d = 1 + k · φ(n)",
+          "hinweis": ""
+        }
+      ]
+    }
+  ],
+  "formeln": [
+    {
+      "titel": "RSA: n",
+      "formel": "n = p · q",
+      "erklaerung": "p und q sind zwei unterschiedliche Primzahlen."
+    },
+    {
+      "titel": "RSA: Phi",
+      "formel": "φ(n) = (p - 1) · (q - 1)",
+      "erklaerung": "Gilt für zwei verschiedene Primzahlen p und q."
+    },
+    {
+      "titel": "Wahl von e",
+      "formel": "1 < e < φ(n) und ggT(e, φ(n)) = 1",
+      "erklaerung": "e muss teilerfremd zu φ(n) sein."
+    },
+    {
+      "titel": "Privater Exponent d",
+      "formel": "e · d mod φ(n) = 1",
+      "erklaerung": "d ist das modulare Inverse von e modulo φ(n)."
+    },
+    {
+      "titel": "Verschlüsselung",
+      "formel": "c = m^e mod n",
+      "erklaerung": "Wird mit dem öffentlichen Schlüssel (n, e) berechnet."
+    },
+    {
+      "titel": "Entschlüsselung",
+      "formel": "m = c^d mod n",
+      "erklaerung": "Wird mit dem privaten Schlüssel (n, d) berechnet."
+    },
+    {
+      "titel": "Modulares Inverses",
+      "formel": "a · x mod m = 1",
+      "erklaerung": "Existiert genau dann, wenn ggT(a, m) = 1 ist."
+    },
+    {
+      "titel": "Bézout",
+      "formel": "ggT(a, b) = a · x + b · y",
+      "erklaerung": "x und y sind die Bézout-Koeffizienten."
+    },
+    {
+      "titel": "Satz von Euler",
+      "formel": "a^φ(n) mod n = 1",
+      "erklaerung": "Gilt, wenn a und n teilerfremd sind."
+    },
+    {
+      "titel": "Satz von Fermat",
+      "formel": "a^(p - 1) mod p = 1",
+      "erklaerung": "Gilt für eine Primzahl p, die a nicht teilt."
+    }
+  ],
+  "quellen": [
+    {
+      "titel": "Eigener Aufschrieb: Teiler, Primzahlen, Modulo und RSA"
+    }
+  ]
+}
