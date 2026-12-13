@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "erzeugt": "2026-12-13T16:15:50",
+  "inhalte": [
+    {
+      "datei": "python.json",
+      "id": "python",
+      "titel": "Python",
+      "untertitel": "Programmieren verstehen – von Variablen bis zum Sieb des Eratosthenes",
+      "fach": "Informatik",
+      "icon": "🐍",
+      "farbe": "#2563eb"
+    },
+    {
+      "datei": "rsa.json",
+      "id": "rsa",
+      "titel": "RSA & Zahlentheorie",
+      "untertitel": "Teiler, Primzahlen, Modulo und der RSA-Algorithmus",
+      "fach": "Mathematik",
+      "icon": "🔐",
+      "farbe": "#0f766e"
+    }
+  ]
+}
