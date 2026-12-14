@@ -8,7 +8,7 @@ Statische Lernwebsite für den IMP-Unterricht. Drei Arten zu lernen, für jedes 
 
 Dazu gibt es **Nachschlagen** mit allen Begriffen, Formeln und Befehlen zum Suchen.
 
-Die Website besteht ausschließlich aus **HTML, CSS, JavaScript und JSON**. Es gibt keinen Build-Schritt. Eine GitHub Action veröffentlicht den Inhalt dieses Ordners automatisch auf GitHub Pages. Der Fortschritt wird lokal im Browser gespeichert (`localStorage`). Es gibt kein Konto und keine Datenübertragung.
+Die Website besteht ausschließlich aus **HTML, CSS, JavaScript und JSON**. Es gibt keinen Build-Schritt. GitHub Pages veröffentlicht die Dateien direkt aus dem Branch `main`. Der Fortschritt wird lokal im Browser gespeichert (`localStorage`). Es gibt kein Konto und keine Datenübertragung.
 
 ---
 
@@ -43,7 +43,7 @@ Voraussetzung für `serve.py`: Python 3.9 oder neuer. Sonst wird nichts installi
 
 ## Auf GitHub Pages veröffentlichen
 
-Die GitHub Action im Repository veröffentlicht diesen Ordner automatisch, wenn Änderungen an `IMP_lern_App/` auf `main` gepusht werden. Einmalig muss unter **Settings → Pages** als **Build and deployment → Source** die Option **GitHub Actions** gewählt werden. Die Seite ist anschließend erreichbar unter:
+GitHub Pages ist auf den Branch `main` und den Ordner `/ (root)` eingestellt. Die Startseite im Repository leitet automatisch hierher weiter. Änderungen an diesem Ordner werden nach dem Push auf `main` veröffentlicht. Die Seite ist erreichbar unter:
 
 ```text
 https://spacesox28.github.io/lernweb/
