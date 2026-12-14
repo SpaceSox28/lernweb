@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "erzeugt": "2026-12-13T16:15:50",
+  "erzeugt": "2026-12-14T12:31:54",
   "inhalte": [
     {
       "datei": "python.json",
@@ -19,6 +19,15 @@
       "fach": "Mathematik",
       "icon": "🔐",
       "farbe": "#0f766e"
+    },
+    {
+      "datei": "IMPKA2physik.json",
+      "id": "imp-ka2-physik",
+      "titel": "Physik – Klassenarbeit 2",
+      "untertitel": "Zentripetalkraft, Gravitation, Ortsfaktor und geostationäre Umlaufbahnen",
+      "fach": "Physik",
+      "icon": "🪐",
+      "farbe": "#2563eb"
     }
   ]
 }
