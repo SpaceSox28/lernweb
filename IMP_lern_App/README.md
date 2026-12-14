@@ -8,7 +8,7 @@ Statische Lernwebsite für den IMP-Unterricht. Drei Arten zu lernen, für jedes 
 
 Dazu gibt es **Nachschlagen** mit allen Begriffen, Formeln und Befehlen zum Suchen.
 
-Die Website besteht ausschließlich aus **HTML, CSS, JavaScript und JSON**. Es gibt **keinen Build-Schritt und keine GitHub Action**. Alles wird so ausgeliefert, wie es im Repository liegt. Der Fortschritt wird lokal im Browser gespeichert (`localStorage`). Es gibt kein Konto und keine Datenübertragung.
+Die Website besteht ausschließlich aus **HTML, CSS, JavaScript und JSON**. Es gibt keinen Build-Schritt. Eine GitHub Action veröffentlicht den Inhalt dieses Ordners automatisch auf GitHub Pages. Der Fortschritt wird lokal im Browser gespeichert (`localStorage`). Es gibt kein Konto und keine Datenübertragung.
 
 ---
 
@@ -43,24 +43,13 @@ Voraussetzung für `serve.py`: Python 3.9 oder neuer. Sonst wird nichts installi
 
 ## Auf GitHub Pages veröffentlichen
 
-Die Seite braucht **keine GitHub Actions**. GitHub Pages liefert die Dateien direkt aus dem Branch aus.
-
-1. Ordner in ein **öffentliches** GitHub-Repository legen und auf den Branch `main` pushen.
-2. Im Repository unter **Settings → Pages**:
-   - **Source:** `Deploy from a branch`
-   - **Branch:** `main`
-   - **Folder:** `/ (root)`
-3. Speichern. Nach etwa einer Minute ist die Seite erreichbar unter:
+Die GitHub Action im Repository veröffentlicht diesen Ordner automatisch, wenn Änderungen an `IMP_lern_App/` auf `main` gepusht werden. Einmalig muss unter **Settings → Pages** als **Build and deployment → Source** die Option **GitHub Actions** gewählt werden. Die Seite ist anschließend erreichbar unter:
 
 ```text
-https://DEINNAME.github.io/DEINREPO/
+https://spacesox28.github.io/lernweb/
 ```
 
-Die Datei `.nojekyll` im Hauptordner sorgt dafür, dass GitHub Pages die Dateien unverändert ausliefert und nicht versucht, daraus eine Jekyll-Seite zu bauen.
-
-Kosten: Ein öffentliches Repository, GitHub Pages und das Ausliefern statischer Dateien sind im kostenlosen GitHub-Plan enthalten. Es werden keine externen Dienste, Datenbanken oder Domains benötigt.
-
-> Bei einem **privaten** Repository ist GitHub Pages im kostenlosen Plan nicht verfügbar. Für „kostenlos“ also öffentlich lassen.
+GitHub Pages liefert die statischen Dateien direkt aus. Es werden keine externen Dienste, Datenbanken oder Domains benötigt.
 
 ---
 
