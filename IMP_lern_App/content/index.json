@@ -37,6 +37,15 @@
       "fach": "Deutsch",
       "icon": "📝",
       "farbe": "#2563eb"
+    },
+    {
+    "datei": "geoKl10c2026.json",
+    "id": "geo-kl10c-2026",
+    "titel": "Globalisierung und Welthandel",
+    "untertitel": "Weltwirtschaft, USA und China, Triadisierung und SWOT-Analysen",
+    "fach": "Geographie",
+    "icon": "🌍",
+    "farbe": "#2563eb"
     }
   ]
 }
