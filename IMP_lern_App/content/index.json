@@ -28,6 +28,15 @@
       "fach": "Physik",
       "icon": "🪐",
       "farbe": "#2563eb"
+    },
+    {
+      "datei": "texterörterungKl10.json",
+      "id": "texterorterung-kl10",
+      "titel": "Texterörterung Klasse 10",
+      "untertitel": "Aufbau, Textverständnis, Argumentation, Grammatik, Konjunktiv und hilfreiche Schreibstrategien",
+      "fach": "Deutsch",
+      "icon": "📝",
+      "farbe": "#2563eb"
     }
   ]
 }
