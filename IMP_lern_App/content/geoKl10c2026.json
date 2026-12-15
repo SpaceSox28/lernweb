@@ -1,1 +1,1686 @@
-{ “geoKl10c2026.json”: { “id”: “geokl10c2026”, “titel”: “Globalisierung und Weltwirtschaftsregionen”, “untertitel”: “Klassenarbeit Klasse 10c: Globalisierung, Welthandel, Triadisierung, USA und China sowie SWOT-Analysen und Analysespinnen.”, “fach”: “Geographie”, “icon”: “🌍”, “farbe”: “#2563eb”, “prioritaet”: 10, “abschnitte”: \[ { "id": "globalisierung", "nr": "1", "titel": "Globalisierung", "bloecke": \[ { "typ": "text", "inhalt": "Globalisierung bezeichnet die zunehmende weltweite Verflechtung von Ländern, Menschen, Unternehmen und Volkswirtschaften. Durch technischen Fortschritt, Digitalisierung, internationale Verkehrswege und weltweiten Handel werden Entfernungen wirtschaftlich und gesellschaftlich immer weniger bedeutend. Ereignisse in einem Land können Auswirkungen auf viele andere Länder haben." }, { "typ": "ueberschrift", "text": "Merkmale der Globalisierung" }, { "typ": "liste", "punkte": \[ "\*\*Wirtschaftliche Globalisierung:\*\* Waren, Dienstleistungen und Kapital werden weltweit gehandelt.", "\*\*Politische Globalisierung:\*\* Staaten arbeiten in internationalen Organisationen und Abkommen zusammen.", "\*\*Kulturelle Globalisierung:\*\* Musik, Filme, Mode, Essen und Lebensstile verbreiten sich weltweit.", "\*\*Technologische Globalisierung:\*\* Informationen und Wissen können nahezu weltweit in Echtzeit ausgetauscht werden.", "\*\*Gesellschaftliche Globalisierung:\*\* Menschen, Arbeitskräfte und Ideen bewegen sich über Ländergrenzen hinweg." \] }, { “typ”: “ueberschrift”, “text”: “Ursachen und Triebkräfte” }, { “typ”: “tabelle”, “kopf”: "Ursache", "Bedeutung", “zeilen”: \[ \[ "Technischer Fortschritt", "Internet, Digitalisierung und moderne Kommunikation ermöglichen weltweiten Informationsaustausch." \], "Verkehr und Transport", "Container, Flugzeuge und moderne Schiffe machen internationale Transporte schneller und günstiger.", "Politische Entscheidungen", "Handelsabkommen und der Abbau von Zöllen erleichtern den internationalen Handel.", "Internationale Unternehmen", "Unternehmen produzieren, kaufen und verkaufen in verschiedenen Ländern.", "Wirtschaftliche Interessen", "Unternehmen suchen günstigere Produktionsstandorte, neue Märkte und Rohstoffe." ] }, { “typ”: “ueberschrift”, “text”: “Globale Wertschöpfungsketten” }, { “typ”: “text”, “inhalt”: “Ein Produkt wird heute häufig nicht mehr vollständig in einem einzigen Land hergestellt. Verschiedene Produktionsschritte finden an unterschiedlichen Standorten statt. Diese internationale Aufteilung nennt man globale Wertschöpfungskette.” }, { “typ”: “schritte”, “titel”: “Beispiel: Herstellung eines Smartphones”, “schritte”: { "t": "Rohstoffgewinnung", "d": "Lithium, Kupfer und andere Rohstoffe werden beispielsweise in Australien, Chile oder afrikanischen Ländern gewonnen." }, { "t": "Bauteilproduktion", "d": "Elektronische Komponenten werden unter anderem in asiatischen Industriestandorten hergestellt." }, { "t": "Montage", "d": "Einzelteile werden in spezialisierten Fabriken zu einem fertigen Smartphone zusammengesetzt." }, { "t": "Transport und Verkauf", "d": "Das fertige Gerät wird weltweit transportiert und in verschiedenen Ländern verkauft." } }, { “typ”: “hinweis”, “art”: “merke”, “titel”: “Wichtig für die Klassenarbeit”, “inhalt”: “Globalisierung bedeutet nicht nur weltweiten Handel. Auch Politik, Kultur, Gesellschaft und Technologie sind global miteinander verflochten.” }, { “typ”: “ueberschrift”, “text”: “Chancen und Risiken” }, { “typ”: “tabelle”, “kopf”: "Chancen", "Risiken", “zeilen”: \[ \[ "Größere Auswahl an Produkten", "Abhängigkeit von internationalen Lieferketten" \], "Günstigere Herstellung durch Spezialisierung", "Schlechte Arbeitsbedingungen in manchen Produktionsländern", "Neue Arbeitsplätze und wirtschaftliches Wachstum", "Verlagerung von Arbeitsplätzen in Niedriglohnländer", "Austausch von Wissen und Technologien", "Umweltbelastung durch Produktion und Transport", "Neue Absatzmärkte für Unternehmen", "Wachsende wirtschaftliche Ungleichheit", "Internationale Zusammenarbeit", "Schnelle Ausbreitung wirtschaftlicher Krisen" ] }, { “typ”: “hinweis”, “art”: “tipp”, “titel”: “So beantwortest du Bewertungsaufgaben”, “punkte”: "Nenne zunächst eine konkrete Chance oder ein Risiko.", "Erkläre anschließend die Ursache.", "Beschreibe eine mögliche Folge.", "Verwende ein passendes Beispiel." } ] }, { “id”: “welthandel”, “nr”: “2”, “titel”: “Welthandel und internationale Arbeitsteilung”, “bloecke”: \[ { "typ": "text", "inhalt": "Welthandel ist der grenzüberschreitende Austausch von Waren und Dienstleistungen zwischen Staaten. Länder handeln miteinander, weil sie unterschiedliche Rohstoffe, Produktionsmöglichkeiten, Technologien, Arbeitskräfte und wirtschaftliche Voraussetzungen besitzen." }, { "typ": "ueberschrift", "text": "Import und Export" }, { "typ": "tabelle", "kopf": \[ "Begriff", "Bedeutung", "Beispiel" \], “zeilen”: \[ \[ "Import", "Einfuhr von Waren und Dienstleistungen aus dem Ausland.", "Deutschland importiert Erdöl." \], "Export", "Ausfuhr von Waren und Dienstleistungen ins Ausland.", "Deutschland exportiert Maschinen." ] }, { “typ”: “hinweis”, “art”: “tipp”, “inhalt”: “Merke: Import = hinein ins Land. Export = hinaus aus dem Land.” }, { “typ”: “ueberschrift”, “text”: “Warum handeln Länder miteinander?” }, { “typ”: “liste”, “punkte”: "Nicht jedes Land besitzt alle benötigten Rohstoffe.", "Klima und natürliche Bedingungen unterscheiden sich.", "Manche Länder verfügen über besonders gut ausgebildete Arbeitskräfte.", "Technologien und Produktionsverfahren sind unterschiedlich entwickelt.", "Durch Spezialisierung können Länder bestimmte Produkte effizienter herstellen.", "Unternehmen können durch internationale Märkte mehr Kunden erreichen." }, { “typ”: “ueberschrift”, “text”: “Internationale Arbeitsteilung” }, { “typ”: “text”, “inhalt”: “Internationale Arbeitsteilung bedeutet, dass verschiedene Länder unterschiedliche Aufgaben innerhalb eines Produktionsprozesses übernehmen. Jedes Land spezialisiert sich auf bestimmte Tätigkeiten oder Produkte. Dadurch entstehen internationale Abhängigkeiten.” }, { “typ”: “ueberschrift”, “text”: “Freihandel und Protektionismus” }, { “typ”: “tabelle”, “kopf”: "Freihandel", "Protektionismus", “zeilen”: \[ \[ "Möglichst wenige Handelshemmnisse zwischen Staaten.", "Der eigene Markt wird vor ausländischer Konkurrenz geschützt." \], "Zölle und Einfuhrbeschränkungen werden möglichst reduziert.", "Zölle, Importquoten und andere Schutzmaßnahmen werden eingesetzt.", "Vorteile: größere Auswahl, Wettbewerb und günstigere Produkte.", "Vorteile: Schutz heimischer Unternehmen und Arbeitsplätze.", "Nachteile: heimische Unternehmen können unter starkem Konkurrenzdruck leiden.", "Nachteile: höhere Preise, weniger Wettbewerb und mögliche Handelskonflikte." ] }, { “typ”: “ueberschrift”, “text”: “Handelsbilanz” }, { “typ”: “text”, “inhalt”: “Die Handelsbilanz vergleicht den Wert der exportierten und importierten Waren eines Landes innerhalb eines bestimmten Zeitraums.” }, { “typ”: “formel”, “formel”: “Handelsbilanz = Exportwert - Importwert”, “hinweis”: “Ein positiver Wert bedeutet einen Handelsbilanzüberschuss. Ein negativer Wert bedeutet ein Handelsbilanzdefizit.” }, { “typ”: “tabelle”, “kopf”: "Situation", "Erklärung", “zeilen”: \[ \[ "Exportwert > Importwert", "Handelsbilanzüberschuss" \], "Exportwert < Importwert", "Handelsbilanzdefizit", "Exportwert = Importwert", "Ausgeglichene Handelsbilanz" ] }, { “typ”: “text”, “inhalt”: “Beispiel: Ein Land exportiert Waren im Wert von 500 Milliarden Euro und importiert Waren im Wert von 400 Milliarden Euro. Die Handelsbilanz beträgt +100 Milliarden Euro. Das Land hat einen Handelsbilanzüberschuss.” }, { “typ”: “hinweis”, “art”: “achtung”, “inhalt”: “Ein Handelsbilanzüberschuss bedeutet nicht automatisch, dass ein Land insgesamt wirtschaftlich erfolgreicher ist. Auch Importe sind wichtig, beispielsweise für Rohstoffe, Vorprodukte und Konsumgüter.” } ] }, { “id”: “triadisierung”, “nr”: “3”, “titel”: “Triadisierung der Weltwirtschaft”, “bloecke”: \[ { "typ": "text", "inhalt": "Die Triadisierung beschreibt die starke Konzentration der Weltwirtschaft auf drei große Wirtschaftsregionen: Nordamerika, Europa und Ostasien. Diese Regionen besitzen einen besonders großen Einfluss auf Welthandel, Industrie, Kapitalströme, Forschung und Technologie." }, { "typ": "ueberschrift", "text": "Die drei Wirtschaftsregionen" }, { "typ": "tabelle", "kopf": \[ "Wirtschaftsregion", "Wichtige Länder und Räume", "Wirtschaftliche Bedeutung" \], “zeilen”: \[ \[ "Nordamerika", "USA, Kanada, Mexiko", "Große Märkte, Finanzwirtschaft, Technologie und Industrie." \], "Europa", "Deutschland, Frankreich, Vereinigtes Königreich und weitere europäische Staaten", "Industrie, Maschinenbau, Dienstleistungen, Handel und Finanzwirtschaft.", "Ostasien", "China, Japan, Südkorea und weitere ostasiatische Wirtschaftsräume", "Industrieproduktion, Elektronik, Technologie und internationaler Warenhandel." ] }, { “typ”: “ueberschrift”, “text”: “Warum sind diese drei Regionen so bedeutend?” }, { “typ”: “liste”, “punkte”: "Hohe wirtschaftliche Leistungsfähigkeit und große Märkte.", "Viele international tätige Unternehmen.", "Gut ausgebaute Verkehrs- und Kommunikationsinfrastruktur.", "Hohe Investitionen in Forschung und Entwicklung.", "Bedeutende Finanz- und Handelszentren.", "Großer Einfluss auf internationale Wirtschaftsbeziehungen." }, { “typ”: “ueberschrift”, “text”: “Folgen der Triadisierung” }, { “typ”: “tabelle”, “kopf”: "Vorteile", "Nachteile", “zeilen”: \[ \[ "Internationale Vernetzung und wirtschaftliche Zusammenarbeit.", "Wirtschaftliche Macht konzentriert sich auf wenige Regionen." \], "Innovationen und technologischer Fortschritt.", "Andere Weltregionen können wirtschaftlich abgehängt werden.", "Große Absatzmärkte und Investitionsmöglichkeiten.", "Abhängigkeit anderer Länder von den wirtschaftsstarken Regionen.", "Internationale Spezialisierung.", "Ungleiche Verteilung von Wohlstand und Entwicklungschancen." ] }, { “typ”: “hinweis”, “art”: “merke”, “inhalt”: “Triadisierung ist eine räumliche Konzentration wirtschaftlicher Macht auf Nordamerika, Europa und Ostasien. Sie ist eng mit der Globalisierung verbunden, aber nicht dasselbe.” }, { “typ”: “ueberschrift”, “text”: “Globalisierung und Triadisierung unterscheiden” }, { “typ”: “tabelle”, “kopf”: "Globalisierung", "Triadisierung", “zeilen”: \[ \[ "Weltweite Verflechtung von Wirtschaft, Politik, Kultur und Gesellschaft.", "Konzentration eines großen Teils der Weltwirtschaft auf drei Regionen." \], "Beschreibt einen weltweiten Prozess.", "Beschreibt eine räumliche Struktur innerhalb der Weltwirtschaft.", "Beispiel: Ein Smartphone wird weltweit produziert und verkauft.", "Beispiel: Nordamerika, Europa und Ostasien prägen große Teile des Welthandels." ] } ] }, { “id”: “ressourcen”, “nr”: “4”, “titel”: “Ressourcenausstattung: USA und China”, “bloecke”: \[ { "typ": "text", "inhalt": "Die Ressourcenausstattung beschreibt, über welche natürlichen, menschlichen und wirtschaftlichen Voraussetzungen ein Land verfügt. Diese Ressourcen beeinflussen die wirtschaftliche Leistungsfähigkeit, die internationale Wettbewerbsfähigkeit und die Stellung eines Landes in der Weltwirtschaft." }, { "typ": "ueberschrift", "text": "Die drei Ressourcengruppen" }, { "typ": "tabelle", "kopf": \[ "Ressourcenart", "Bedeutung", "Beispiele" \], “zeilen”: \[ \[ "Natürliche Ressourcen", "Natürliche Voraussetzungen und Rohstoffe.", "Erdöl, Erdgas, Kohle, Wasser, Böden und seltene Erden." \], "Humankapital", "Fähigkeiten, Wissen, Bildung und Arbeitskräfte der Bevölkerung.", "Fachkräfte, Ingenieure, Universitäten und Ausbildung.", "Ökonomische Ressourcen", "Wirtschaftliche Leistungsfähigkeit und vorhandene Infrastruktur.", "Kapital, Unternehmen, Industrie, Forschung und Verkehrswege." ] }, { “typ”: “hinweis”, “art”: “merke”, “inhalt”: “Bei einem Vergleich von USA und China musst du alle drei Ressourcengruppen untersuchen. Nicht nur Rohstoffe entscheiden über wirtschaftliche Stärke.” }, { “typ”: “ueberschrift”, “text”: “USA: Natürliche Ressourcen” }, { “typ”: “liste”, “punkte”: \[ "\*\*Energie:\*\* Die USA gehören zu den größten Erdöl- und Erdgasförderländern der Welt. Durch Fracking kann die heimische Energieproduktion stark gesteigert werden.", "\*\*Landwirtschaft:\*\* Große und fruchtbare Flächen, insbesondere in den Great Plains, ermöglichen eine leistungsfähige Landwirtschaft. Die USA sind ein bedeutender Agrarproduzent und -exporteur.", "\*\*Rohstoffe:\*\* Die USA verfügen über vielfältige Rohstoffe, darunter Kohle und Erze.", "\*\*Lage:\*\* Die Lage zwischen Atlantik und Pazifik bietet Zugang zu zwei großen Ozeanen und wichtigen Handelswegen." \] }, { “typ”: “ueberschrift”, “text”: “USA: Schwächen bei natürlichen Ressourcen und Naturbedingungen” }, { “typ”: “liste”, “punkte”: "Wassermangel und Dürren, insbesondere im Westen.", "Naturgefahren wie Hurrikane, Waldbrände und Tornados.", "Abhängigkeit von China bei bestimmten seltenen Erden und deren Verarbeitung." }, { “typ”: “ueberschrift”, “text”: “China: Natürliche Ressourcen” }, { “typ”: “liste”, “punkte”: \[ "\*\*Seltene Erden:\*\* China verarbeitet laut dem bereitgestellten Arbeitsblatt etwa 91 % der weltweiten seltenen Erden und stellt etwa 94 % der Hochleistungsmagnete her. Dadurch besitzt das Land eine wichtige Stellung in der Rohstoffverarbeitung.", "\*\*Landwirtschaft:\*\* Im Osten befinden sich fruchtbare Flussebenen, die für die Landwirtschaft wichtig sind.", "\*\*Energierohstoffe:\*\* China verfügt über große Kohlevorkommen.", "\*\*Grüne Technologien:\*\* China ist ein bedeutender Produzent von Elektroautos und Windkraftanlagen." \] }, { “typ”: “ueberschrift”, “text”: “China: Schwächen bei natürlichen Ressourcen und Naturbedingungen” }, { “typ”: “liste”, “punkte”: "Wenig Ackerland und Wasser pro Kopf.", "Ungünstige Bedingungen im Westen durch Gebirge und Wüsten.", "Abhängigkeit von Erdöl- und Gasimporten.", "Umweltschäden durch Luft- und Bodenverschmutzung sowie Desertifikation." }, { “typ”: “ueberschrift”, “text”: “USA: Humankapital” }, { “typ”: “liste”, “punkte”: \[ "\*\*Spitzenuniversitäten:\*\* Universitäten wie Harvard, Stanford und das MIT fördern Forschung, Bildung und Innovation.", "\*\*Brain Gain:\*\* Hochqualifizierte Fachkräfte aus anderen Ländern wandern in die USA ein.", "\*\*Innovationsgeist:\*\* Unternehmertum und die Entwicklung neuer Technologien sind wichtige Stärken.", "\*\*Internationale Anziehungskraft:\*\* Die USA ziehen Wissenschaftler, Studierende und Fachkräfte aus aller Welt an." \] }, { “typ”: “ueberschrift”, “text”: “USA: Schwächen beim Humankapital” }, { “typ”: “liste”, “punkte”: "Starke soziale Ungleichheit.", "Hohe Kosten für Bildung und Studium.", "Laut dem Arbeitsblatt gab es 2025 erstmals seit 50 Jahren mehr Auswanderer als Einwanderer. Dadurch kann das Arbeitskräftepotenzial geschwächt werden." }, { “typ”: “ueberschrift”, “text”: “China: Humankapital” }, { “typ”: “liste”, “punkte”: \[ "\*\*Großes Arbeitskräftepotenzial:\*\* Mit rund 1,4 Milliarden Einwohnern besitzt China eine sehr große Bevölkerung.", "\*\*Bildung:\*\* Das Bildungsniveau steigt und es gibt viele Ingenieure und technische Fachkräfte.", "\*\*Standortvorteil:\*\* Lange Zeit waren vergleichsweise niedrige Löhne ein wichtiger Vorteil für die Industrie." \] }, { “typ”: “ueberschrift”, “text”: “China: Schwächen beim Humankapital” }, { “typ”: “liste”, “punkte”: \[ "\*\*Demografischer Wandel:\*\* Die Bevölkerung schrumpft und altert. Dadurch kann die Zahl der verfügbaren Arbeitskräfte sinken.", "\*\*Geburtenrückgang:\*\* Die Ein-Kind-Politik hat langfristig zur Alterung der Bevölkerung beigetragen.", "\*\*Regionale Unterschiede:\*\* Es gibt starke Stadt-Land- und Ost-West-Gefälle.", "Die Bevölkerungsstruktur kann das Wirtschaftswachstum langfristig belasten." \] }, { “typ”: “ueberschrift”, “text”: “USA: Ökonomische Ressourcen” }, { “typ”: “liste”, “punkte”: \[ "\*\*Wirtschaftsleistung:\*\* Die USA besitzen die größte Volkswirtschaft der Welt. Das Bruttoinlandsprodukt lag laut Arbeitsblatt bei ungefähr 30 Billionen US-Dollar.", "\*\*Künstliche Intelligenz:\*\* Die USA sind führend bei KI-Rechenleistung und investieren stark in Rechenzentren.", "\*\*Technologie:\*\* Bedeutende Technologieunternehmen und Innovationszentren befinden sich in den USA.", "\*\*Währung:\*\* Der US-Dollar ist eine wichtige internationale Leitwährung.", "\*\*Wichtige Wirtschaftsstandorte:\*\* Die Wall Street ist ein bedeutendes Finanzzentrum, Silicon Valley ein Zentrum für Technologie und Innovation." \] }, { “typ”: “ueberschrift”, “text”: “USA: Ökonomische Schwächen” }, { “typ”: “liste”, “punkte”: \[ "Hohe Staatsverschuldung von über 40 Billionen US-Dollar laut Arbeitsblatt.", "Hohe Zinsbelastung des Staatshaushalts.", "\*\*Zwei Geschwindigkeiten:\*\* Während die KI-Branche stark wächst, können andere Wirtschaftsbereiche unter strukturellen Problemen leiden.", "Strukturelle Probleme in älteren Industrieregionen, beispielsweise im Rust Belt." \] }, { “typ”: “ueberschrift”, “text”: “China: Ökonomische Ressourcen” }, { “typ”: “liste”, “punkte”: \[ "\*\*Werkbank der Welt:\*\* China ist ein bedeutender Warenexporteur und ein zentraler Produktionsstandort der Weltwirtschaft.", "\*\*Fünfjahresplan 2026–2030:\*\* Laut Arbeitsblatt sollen die Forschungsausgaben um etwa 7 % pro Jahr steigen. Ziel ist eine größere technologische Unabhängigkeit.", "\*\*Infrastruktur:\*\* China verfügt über moderne Verkehrswege, Häfen und Industrieanlagen.", "\*\*Staatliche Lenkung:\*\* Der Staat kann wirtschaftliche Entwicklungsziele gezielt fördern und große Infrastrukturprojekte umsetzen." \] }, { “typ”: “ueberschrift”, “text”: “China: Ökonomische Schwächen” }, { “typ”: “liste”, “punkte”: \[ "\*\*Geringeres BIP pro Kopf:\*\* Laut Arbeitsblatt liegt es bei ungefähr 13.000 US-Dollar.", "\*\*Immobilienkrise:\*\* Probleme auf dem Immobilienmarkt belasten Unternehmen, Haushalte und die Wirtschaft.", "\*\*Deflation:\*\* Sinkende Preise können Konsum und Investitionen bremsen.", "\*\*Exportabhängigkeit:\*\* China ist stark vom internationalen Warenhandel abhängig.", "\*\*Technologische Abhängigkeit:\*\* Der Zugang zu den modernsten KI-Chips ist eingeschränkt." \] }, { “typ”: “ueberschrift”, “text”: “Gesamtvergleich USA und China” }, { “typ”: “tabelle”, “kopf”: "Bereich", "USA", "China", “zeilen”: \[ \[ "Natürliche Ressourcen", "Erdöl, Erdgas, fruchtbare Landwirtschaftsflächen und vielfältige Rohstoffe.", "Seltene Erden, große Kohlevorkommen und fruchtbare Flussebenen im Osten." \], "Natürliche Schwächen", "Wassermangel, Dürren und Naturgefahren.", "Wenig Wasser und Ackerland pro Kopf, Umweltprobleme und Energieimporte.", "Humankapital", "Spitzenuniversitäten, Fachkräftezuwanderung und Innovationsgeist.", "Große Bevölkerung, viele Ingenieure und steigendes Bildungsniveau.", "Humankapital-Schwächen", "Soziale Ungleichheit und teure Bildung.", "Alterung, Bevölkerungsschrumpfung und regionale Unterschiede.", "Ökonomische Ressourcen", "Große Volkswirtschaft, Finanzzentren, KI und Technologieunternehmen.", "Industrielle Produktion, Exportstärke und staatliche Infrastrukturplanung.", "Ökonomische Schwächen", "Hohe Staatsverschuldung und regionale Strukturprobleme.", "Immobilienkrise, Deflation, Exportabhängigkeit und eingeschränkter Zugang zu modernen KI-Chips." ] }, { “typ”: “ueberschrift”, “text”: “Welche Abhängigkeiten bestehen zwischen den USA und China?” }, { “typ”: “text”, “inhalt”: “Die beiden Wirtschaftsmächte sind trotz wirtschaftlicher Konkurrenz miteinander verflochten. China ist für die USA ein wichtiger Lieferant von Waren und bestimmten Rohstoffen beziehungsweise verarbeiteten Materialien. Die USA sind ein wichtiger Absatzmarkt für chinesische Produkte. Gleichzeitig benötigt China internationale Absatzmärkte, Technologien und Rohstoffe. Handelskonflikte und Exportbeschränkungen können deshalb beide Länder wirtschaftlich treffen.” }, { “typ”: “hinweis”, “art”: “merke”, “titel”: “Besonders wichtig für die Klassenarbeit”, “inhalt”: “Du solltest die Stärken und Schwächen beider Länder den drei Ressourcengruppen zuordnen können. Lerne nicht nur einzelne Stichwörter, sondern verstehe auch, welche wirtschaftlichen Folgen sich daraus ergeben.” }, { “typ”: “hinweis”, “art”: “achtung”, “inhalt”: “Die Prozentwerte und wirtschaftlichen Kennzahlen in diesem Abschnitt stammen teilweise aus dem abfotografierten Unterrichtsmaterial. Sie sind als Angaben des Arbeitsblatts zu verstehen und nicht automatisch zeitlose oder unabhängig überprüfte Werte.” } ] }, { “id”: “swot”, “nr”: “5”, “titel”: “SWOT-Analysen”, “bloecke”: \[ { "typ": "text", "inhalt": "Eine SWOT-Analyse ist eine Methode, mit der die Situation eines Unternehmens, eines Landes oder einer Region systematisch untersucht wird. SWOT ist eine englische Abkürzung für Strengths, Weaknesses, Opportunities und Threats." }, { "typ": "tabelle", "kopf": \[ "Begriff", "Deutsch", "Bedeutung" \], “zeilen”: \[ \[ "Strengths (S)", "Stärken", "Positive Eigenschaften und vorhandene Vorteile." \], "Weaknesses (W)", "Schwächen", "Negative Eigenschaften und vorhandene Nachteile.", "Opportunities (O)", "Chancen", "Positive Entwicklungen und Möglichkeiten in der Zukunft.", "Threats (T)", "Risiken", "Äußere Gefahren und mögliche negative Entwicklungen." ] }, { “typ”: “ueberschrift”, “text”: “Interne und externe Faktoren” }, { “typ”: “text”, “inhalt”: “Eine wichtige Unterscheidung ist, ob ein Faktor innerhalb oder außerhalb des untersuchten Landes beziehungsweise Unternehmens liegt.” }, { “typ”: “tabelle”, “kopf”: "Interne Faktoren", "Externe Faktoren", “zeilen”: \[ \[ "Stärken (Strengths)", "Chancen (Opportunities)" \], "Schwächen (Weaknesses)", "Risiken (Threats)", "Bereits vorhandene Eigenschaften, die das Land selbst besitzt oder beeinflussen kann.", "Äußere Entwicklungen, auf die das Land nur begrenzt Einfluss hat." ] }, { “typ”: “hinweis”, “art”: “merke”, “titel”: “Die wichtigste SWOT-Regel”, “inhalt”: “Stärken und Schwächen sind interne Faktoren. Chancen und Risiken sind externe Faktoren. Diese Unterscheidung ist besonders wichtig bei der Zuordnung in der Klassenarbeit.” }, { “typ”: “ueberschrift”, “text”: “Beispiel einer SWOT-Analyse für die USA” }, { “typ”: “tabelle”, “kopf”: "SWOT-Bereich", "Mögliche Faktoren", “zeilen”: \[ \[ "Stärken", "Große Volkswirtschaft, Spitzenuniversitäten, starke Technologieunternehmen und reiche Rohstoffausstattung." \], "Schwächen", "Hohe Staatsverschuldung, soziale Ungleichheit und Wassermangel in bestimmten Regionen.", "Chancen", "Weiterentwicklung von KI, neue Technologien und Ausbau erneuerbarer Energien.", "Risiken", "Naturkatastrophen, internationale Handelskonflikte und geopolitische Spannungen." ] }, { “typ”: “ueberschrift”, “text”: “Beispiel einer SWOT-Analyse für China” }, { “typ”: “tabelle”, “kopf”: "SWOT-Bereich", "Mögliche Faktoren", “zeilen”: \[ \[ "Stärken", "Große Industrieproduktion, bedeutende Rohstoffverarbeitung und leistungsfähige Infrastruktur." \], "Schwächen", "Alternde Bevölkerung, Immobilienkrise und hohe Abhängigkeit von bestimmten Energieimporten.", "Chancen", "Ausbau grüner Technologien, technologische Eigenständigkeit und wachsende Absatzmärkte.", "Risiken", "Internationale Handelskonflikte, Exportbeschränkungen und weitere Umweltprobleme." ] }, { “typ”: “ueberschrift”, “text”: “So erstellst du eine SWOT-Analyse” }, { “typ”: “schritte”, “schritte”: { "t": "Untersuchungsgegenstand bestimmen", "d": "Lege fest, ob du beispielsweise die USA, China oder eine bestimmte Wirtschaftsregion untersuchst." }, { "t": "Stärken herausarbeiten", "d": "Suche nach vorhandenen positiven Eigenschaften und Vorteilen." }, { "t": "Schwächen herausarbeiten", "d": "Suche nach vorhandenen Problemen und Nachteilen." }, { "t": "Chancen erkennen", "d": "Überlege, welche äußeren Entwicklungen zukünftig Vorteile bringen können." }, { "t": "Risiken erkennen", "d": "Untersuche äußere Entwicklungen, die zukünftig Nachteile verursachen können." }, { "t": "Ergebnisse bewerten", "d": "Erkläre, welche Faktoren besonders bedeutend sind und welche Auswirkungen sie auf die wirtschaftliche Entwicklung haben." } }, { “typ”: “ueberschrift”, “text”: “Häufige Fehler” }, { “typ”: “liste”, “punkte”: "Eine Chance mit einer Stärke verwechseln.", "Ein Risiko als Schwäche einordnen, obwohl es von außen kommt.", "Nur Stichwörter nennen, ohne die wirtschaftliche Bedeutung zu erklären.", "Eine SWOT-Analyse erstellen, ohne den Untersuchungsgegenstand zu beachten.", "Behauptungen ohne Bezug zu den vorhandenen Informationen aufstellen." }, { “typ”: “hinweis”, “art”: “tipp”, “inhalt”: “Frage dich bei jedem Faktor: Ist das eine bereits vorhandene Eigenschaft des Landes oder eine äußere Entwicklung? Damit kannst du die vier Bereiche meistens eindeutig zuordnen.” } ] }, { “id”: “analysespinnen”, “nr”: “6”, “titel”: “Analysespinnen und Netzdiagramme”, “bloecke”: \[ { "typ": "text", "inhalt": "Eine Analysespinne, auch Netzdiagramm oder Radardiagramm genannt, ist eine grafische Darstellung, mit der mehrere Eigenschaften eines Landes oder einer Region miteinander verglichen werden. Die einzelnen Kriterien werden auf verschiedenen Achsen dargestellt. So lassen sich Stärken, Schwächen und Unterschiede schnell erkennen." }, { "typ": "ueberschrift", "text": "Aufbau einer Analysespinne" }, { "typ": "liste", "punkte": \[ "In der Mitte befindet sich der Nullpunkt.", "Von der Mitte gehen mehrere Achsen nach außen.", "Jede Achse steht für ein bestimmtes Bewertungskriterium.", "Auf jeder Achse werden Werte auf einer einheitlichen Skala eingetragen.", "Die eingetragenen Punkte werden miteinander verbunden.", "Dadurch entsteht eine Fläche, die das Profil eines Landes oder einer Region zeigt." \] }, { “typ”: “ueberschrift”, “text”: “Beispielhafte Bewertungskriterien” }, { “typ”: “tabelle”, “kopf”: "Kriterium", "Was wird untersucht?", “zeilen”: \[ \[ "Wirtschaftskraft", "Wie leistungsfähig ist die Volkswirtschaft?" \], "Rohstoffausstattung", "Wie viele wichtige natürliche Ressourcen sind vorhanden?", "Bildung", "Wie gut ist das Bildungs- und Ausbildungssystem?", "Infrastruktur", "Wie gut sind Verkehrswege, Häfen und Kommunikationsnetze ausgebaut?", "Technologie", "Wie fortschrittlich sind Forschung, Entwicklung und Industrie?", "Umwelt", "Wie gut sind Umweltbedingungen und Ressourcennutzung?" ] }, { “typ”: “ueberschrift”, “text”: “Skala und Bewertung” }, { “typ”: “text”, “inhalt”: “Häufig wird eine Skala von 0 bis 5 verwendet. Ein höherer Wert bedeutet eine stärkere Ausprägung des jeweiligen Kriteriums. Wichtig ist, dass alle Achsen dieselbe Bewertungsrichtung und eine vergleichbare Skala verwenden.” }, { “typ”: “tabelle”, “kopf”: "Wert", "Bedeutung", “zeilen”: \[ \[ "0", "Sehr schwach beziehungsweise nicht vorhanden." \], "1", "Schwach.", "2", "Eher gering.", "3", "Mittel.", "4", "Stark.", "5", "Sehr stark." ] }, { “typ”: “ueberschrift”, “text”: “Analysespinne auswerten” }, { “typ”: “schritte”, “titel”: “Vorgehensweise”, “schritte”: { "t": "Achsen untersuchen", "d": "Lies die Kriterien und ihre Bedeutung genau." }, { "t": "Werte ablesen", "d": "Bestimme, welche Werte auf den einzelnen Achsen eingetragen wurden." }, { "t": "Hohe und niedrige Werte erkennen", "d": "Hohe Werte zeigen eine starke Ausprägung, niedrige Werte eine schwache Ausprägung." }, { "t": "Länder vergleichen", "d": "Vergleiche die Werte auf derselben Achse und achte auf deutliche Unterschiede." }, { "t": "Ergebnisse erklären", "d": "Begründe die Unterschiede mit konkreten wirtschaftlichen, natürlichen oder gesellschaftlichen Faktoren." }, { "t": "Gesamturteil formulieren", "d": "Fasse zusammen, welches Land bei welchen Kriterien Vorteile besitzt und wo Schwächen liegen." } }, { “typ”: “ueberschrift”, “text”: “Beispiel: USA und China” }, { “typ”: “text”, “inhalt”: “Die folgenden Zahlen sind nur ein Übungsdatensatz, keine gemessenen oder offiziellen Kennzahlen. Sie zeigen, wie ein Vergleich in einer Analysespinne aussehen kann.” }, { “typ”: “tabelle”, “titel”: “Fiktive Bewertungswerte von 0 bis 5”, “kopf”: "Kriterium", "USA", "China", “zeilen”: \[ \[ "Wirtschaftskraft", "5", "4" \], "Rohstoffverarbeitung", "4", "5", "Bildung und Forschung", "5", "4", "Industrieproduktion", "4", "5", "Technologische Innovation", "5", "4", "Umweltbedingungen", "3", "2" ], “mono”: 1, 2 }, { “typ”: “ueberschrift”, “text”: “Eine Analysespinne richtig beschreiben” }, { “typ”: “text”, “inhalt”: “Eine gute Beschreibung besteht aus drei Teilen: Zuerst beschreibst du die allgemeinen Ergebnisse. Anschließend nennst du konkrete Unterschiede mit Zahlen. Zum Schluss erklärst du, wodurch diese Unterschiede entstehen können.” }, { “typ”: “code”, “titel”: “Beispiel für eine Auswertung”, “code”: “Die USA erreichen bei der Wirtschaftskraft und bei Bildung und Forschung hohe Werte. China besitzt dagegen Vorteile bei der Rohstoffverarbeitung und der Industrieproduktion. Dies lässt sich unter anderem durch die starke industrielle Stellung Chinas erklären. Beide Länder verfügen über bedeutende technologische Fähigkeiten, unterscheiden sich jedoch in ihren wirtschaftlichen Schwerpunkten.”, “ausgabe”: “Die Beschreibung nennt Gemeinsamkeiten, Unterschiede und mögliche Ursachen.” }, { “typ”: “hinweis”, “art”: “achtung”, “inhalt”: “Eine größere Fläche in einer Analysespinne bedeutet nicht automatisch, dass ein Land insgesamt besser ist. Entscheidend sind die untersuchten Kriterien, ihre Gewichtung und die Zuverlässigkeit der Bewertungen.” }, { “typ”: “hinweis”, “art”: “tipp”, “inhalt”: “Verwende beim Beschreiben konkrete Werte und Vergleichsformulierungen wie höher als, niedriger als, besonders stark und besonders schwach.” } ] }, { “id”: “zusammenfassung”, “nr”: “7”, “titel”: “Gesamtwiederholung und Klassenarbeitswissen”, “bloecke”: \[ { "typ": "text", "inhalt": "In der Klassenarbeit solltest du die wirtschaftlichen Zusammenhänge verstehen und nicht nur Definitionen auswendig lernen. Besonders wichtig ist es, Fachbegriffe richtig zu verwenden, Vergleiche durchzuführen und Materialien wie Tabellen oder Analysespinnen auszuwerten." }, { "typ": "ueberschrift", "text": "Die wichtigsten Definitionen" }, { "typ": "tabelle", "kopf": \[ "Fachbegriff", "Definition" \], “zeilen”: \[ \[ "Globalisierung", "Zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft und Kultur." \], "Welthandel", "Grenzüberschreitender Austausch von Waren und Dienstleistungen.", "Import", "Einfuhr von Waren und Dienstleistungen.", "Export", "Ausfuhr von Waren und Dienstleistungen.", "Triadisierung", "Konzentration wirtschaftlicher Macht auf Nordamerika, Europa und Ostasien.", "Natürliche Ressourcen", "Natürliche Rohstoffe und Voraussetzungen eines Landes.", "Humankapital", "Wissen, Fähigkeiten, Bildung und Arbeitskräfte einer Bevölkerung.", "Ökonomische Ressourcen", "Wirtschaftliche Leistungsfähigkeit, Kapital und Infrastruktur.", "SWOT-Analyse", "Systematische Untersuchung von Stärken, Schwächen, Chancen und Risiken.", "Analysespinne", "Grafische Darstellung und Vergleich mehrerer Bewertungskriterien." ] }, { “typ”: “ueberschrift”, “text”: “Wichtige Zusammenhänge” }, { “typ”: “liste”, “punkte”: "Globalisierung fördert den internationalen Handel und die weltweite Arbeitsteilung.", "Der Welthandel führt zu wirtschaftlichen Abhängigkeiten zwischen Ländern.", "Die Triadisierung beschreibt die Konzentration wirtschaftlicher Macht auf drei bedeutende Weltregionen.", "Die USA besitzen große Stärken bei Energie, Landwirtschaft, Bildung, Technologie und Finanzwirtschaft.", "China besitzt große Stärken bei Industrieproduktion, Rohstoffverarbeitung, Infrastruktur und grünen Technologien.", "Beide Länder haben natürliche, gesellschaftliche und wirtschaftliche Schwächen.", "Mit einer SWOT-Analyse können interne Stärken und Schwächen sowie externe Chancen und Risiken untersucht werden.", "Eine Analysespinne ermöglicht einen übersichtlichen Vergleich mehrerer Kriterien." }, { “typ”: “ueberschrift”, “text”: “Checkliste vor der Klassenarbeit” }, { “typ”: “checkliste”, “titel”: “Das solltest du beherrschen”, “punkte”: "Ich kann Globalisierung erklären und Beispiele nennen.", "Ich kann mindestens vier Ursachen der Globalisierung erklären.", "Ich kann Chancen und Risiken der Globalisierung gegenüberstellen.", "Ich kann Import und Export unterscheiden.", "Ich kann die Handelsbilanz berechnen und interpretieren.", "Ich kann internationale Arbeitsteilung erklären.", "Ich kann Freihandel und Protektionismus vergleichen.", "Ich kann die drei Regionen der Triadisierung nennen.", "Ich kann Globalisierung und Triadisierung unterscheiden.", "Ich kann natürliche Ressourcen, Humankapital und ökonomische Ressourcen unterscheiden.", "Ich kann die Stärken und Schwächen der USA erklären.", "Ich kann die Stärken und Schwächen Chinas erklären.", "Ich kann die wirtschaftlichen Abhängigkeiten zwischen USA und China beschreiben.", "Ich kann die vier Bereiche einer SWOT-Analyse richtig zuordnen.", "Ich kann eine SWOT-Analyse selbstständig erstellen.", "Ich kann eine Analysespinne lesen, vergleichen und auswerten.", "Ich kann Aussagen mit Beispielen und Ursachen begründen." } ] } ], “fragen”: \[ { "id": "geo-q01", "typ": "kurz", "frage": "Was versteht man unter Globalisierung?", "loesungen": \[ "Die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft und Kultur.", "Zunehmende weltweite Verflechtung." \], “thema”: “Globalisierung”, “abschnitt”: “globalisierung”, “schwierigkeit”: 1, “tipp”: “Denke an die Beziehungen zwischen verschiedenen Ländern.”, “weg”: “Überlege, welche Bereiche über Ländergrenzen hinweg miteinander verbunden werden. Formuliere daraus eine Definition.”, “erklaerung”: “Globalisierung ist die zunehmende weltweite Verflechtung von Ländern, Menschen, Unternehmen und Volkswirtschaften. Sie betrifft unter anderem Wirtschaft, Politik, Kultur und Technologie.” }, { “id”: “geo-q02”, “typ”: “multi”, “frage”: “Welche Faktoren fördern die Globalisierung?”, “optionen”: "Fortschritte in der Kommunikationstechnologie", "Günstigere und schnellere Transportmöglichkeiten", "Vollständige Abschottung aller Länder", "Internationale Handelsabkommen", "Zunehmende internationale Arbeitsteilung", “richtig”: 0, 1, 3, 4, “thema”: “Globalisierung”, “abschnitt”: “globalisierung”, “schwierigkeit”: 1, “tipp”: “Überlege, was den Austausch zwischen Ländern erleichtert.”, “weg”: “Prüfe, welche Aussagen den internationalen Austausch ermöglichen oder vereinfachen.”, “erklaerung”: “Kommunikationstechnologie, Transportmöglichkeiten, Handelsabkommen und internationale Arbeitsteilung fördern die Globalisierung. Eine vollständige Abschottung würde internationale Verflechtungen dagegen einschränken.” }, { “id”: “geo-q03”, “typ”: “single”, “frage”: “Welche Aussage beschreibt eine globale Wertschöpfungskette am besten?”, “optionen”: "Ein Produkt wird ausschließlich in einem einzigen Land hergestellt.", "Verschiedene Produktionsschritte eines Produkts finden in mehreren Ländern statt.", "Ein Land produziert nur Waren für den eigenen Bedarf.", "Produkte werden ohne Rohstoffe hergestellt.", “richtig”: 1, “thema”: “Globalisierung”, “abschnitt”: “globalisierung”, “schwierigkeit”: 2, “tipp”: “Denke an ein Smartphone, dessen Bestandteile aus verschiedenen Ländern stammen.”, “weg”: “Vergleiche die Aussagen mit dem Prinzip der internationalen Aufteilung von Produktionsschritten.”, “erklaerung”: “Bei einer globalen Wertschöpfungskette werden verschiedene Produktionsschritte in unterschiedlichen Ländern durchgeführt. Die Rohstoffgewinnung, Bauteilproduktion, Montage und der Verkauf können an verschiedenen Standorten stattfinden.” }, { “id”: “geo-q04”, “typ”: “multi”, “frage”: “Welche Aussagen beschreiben mögliche Risiken der Globalisierung?”, “optionen”: "Abhängigkeit von internationalen Lieferketten", "Ausbreitung wirtschaftlicher Krisen über Ländergrenzen hinweg", "Automatische Verbesserung aller Arbeitsbedingungen", "Umweltbelastung durch weltweiten Transport", "Verlagerung von Arbeitsplätzen in Niedriglohnländer", “richtig”: 0, 1, 3, 4, “thema”: “Globalisierung”, “abschnitt”: “globalisierung”, “schwierigkeit”: 2, “tipp”: “Suche nach möglichen negativen Folgen weltweiter Verflechtung.”, “weg”: “Prüfe jede Aussage darauf, ob sie eine negative wirtschaftliche, soziale oder ökologische Folge beschreibt.”, “erklaerung”: “Globale Abhängigkeiten können Lieferprobleme und die Ausbreitung von Krisen verursachen. Außerdem können Transport und Produktion die Umwelt belasten und Arbeitsplätze verlagert werden. Eine automatische Verbesserung aller Arbeitsbedingungen gibt es nicht.” }, { “id”: “geo-q05”, “typ”: “single”, “frage”: “Was bedeutet Import?”, “optionen”: "Der Verkauf von Waren ins Ausland.", "Die Einfuhr von Waren aus dem Ausland.", "Die Herstellung von Waren im Inland.", "Die Verringerung der Produktion.", “richtig”: 1, “thema”: “Welthandel”, “abschnitt”: “welthandel”, “schwierigkeit”: 1, “tipp”: “Denke daran, ob die Ware in ein Land hinein oder hinaus bewegt wird.”, “weg”: “Unterscheide zwischen Einfuhr und Ausfuhr.”, “erklaerung”: “Import bedeutet die Einfuhr von Waren oder Dienstleistungen aus dem Ausland. Export bezeichnet dagegen die Ausfuhr.” }, { “id”: “geo-q06”, “typ”: “kurz”, “frage”: “Ein Land exportiert Waren im Wert von 800 Milliarden Euro und importiert Waren im Wert von 650 Milliarden Euro. Wie hoch ist die Handelsbilanz?”, “loesungen”: "150 Milliarden Euro", "+150 Milliarden Euro", "150 Mrd. Euro", "+150 Mrd. Euro", “thema”: “Welthandel”, “abschnitt”: “welthandel”, “schwierigkeit”: 2, “tipp”: “Verwende die Formel Exportwert minus Importwert.”, “weg”: “800 Milliarden Euro minus 650 Milliarden Euro ergibt 150 Milliarden Euro.”, “erklaerung”: “Die Handelsbilanz beträgt +150 Milliarden Euro. Da der Exportwert höher als der Importwert ist, besitzt das Land einen Handelsbilanzüberschuss.” }, { “id”: “geo-q07”, “typ”: “single”, “frage”: “Was kennzeichnet Protektionismus?”, “optionen”: "Der vollständige Abbau aller Handelshemmnisse.", "Der Schutz des eigenen Marktes vor ausländischer Konkurrenz.", "Die Abschaffung sämtlicher nationaler Unternehmen.", "Die Förderung ausschließlich des internationalen Tourismus.", “richtig”: 1, “thema”: “Welthandel”, “abschnitt”: “welthandel”, “schwierigkeit”: 2, “tipp”: “Achte auf den Schutz der heimischen Wirtschaft.”, “weg”: “Überlege, welche Maßnahmen ein Staat einsetzen kann, um ausländische Konkurrenz zu begrenzen.”, “erklaerung”: “Protektionismus bezeichnet die Abschirmung der heimischen Wirtschaft durch Maßnahmen wie Zölle, Importquoten und weitere Handelsbeschränkungen.” }, { “id”: “geo-q08”, “typ”: “multi”, “frage”: “Welche drei Regionen gehören zur klassischen Triade der Weltwirtschaft?”, “optionen”: "Nordamerika", "Südamerika", "Europa", "Ostasien", "Afrika", “richtig”: 0, 2, 3, “thema”: “Triadisierung”, “abschnitt”: “triadisierung”, “schwierigkeit”: 1, “tipp”: “Die drei Regionen gehören zu den wirtschaftlich bedeutendsten Räumen der Welt.”, “weg”: “Erinnere dich an die drei großen Wirtschaftszentren der klassischen Triade.”, “erklaerung”: “Die klassische Triade besteht aus Nordamerika, Europa und Ostasien. Diese drei Regionen besitzen einen besonders großen Einfluss auf die Weltwirtschaft.” }, { “id”: “geo-q09”, “typ”: “single”, “frage”: “Was ist der wichtigste Unterschied zwischen Globalisierung und Triadisierung?”, “optionen”: "Globalisierung beschreibt die weltweite Verflechtung, Triadisierung die Konzentration wirtschaftlicher Macht auf drei Regionen.", "Beide Begriffe bedeuten ausschließlich internationalen Warenhandel.", "Triadisierung beschreibt die vollständige wirtschaftliche Abschottung.", "Globalisierung betrifft nur Europa, Triadisierung nur Nordamerika.", “richtig”: 0, “thema”: “Triadisierung”, “abschnitt”: “triadisierung”, “schwierigkeit”: 2, “tipp”: “Ein Begriff beschreibt einen weltweiten Prozess, der andere eine räumliche Konzentration.”, “weg”: “Vergleiche die Definitionen beider Begriffe und achte auf den Unterschied zwischen weltweiter Vernetzung und räumlicher Konzentration.”, “erklaerung”: “Globalisierung beschreibt die zunehmende weltweite Verflechtung. Triadisierung beschreibt dagegen die besondere Konzentration wirtschaftlicher Macht auf Nordamerika, Europa und Ostasien.” }, { “id”: “geo-q10”, “typ”: “multi”, “frage”: “Welche Aussagen zu den natürlichen Ressourcen der USA sind richtig?”, “optionen”: "Die USA besitzen große Erdöl- und Erdgasvorkommen.", "Die Great Plains bieten große landwirtschaftlich nutzbare Flächen.", "Im Westen der USA gibt es keinerlei Wasserprobleme.", "Die USA verfügen über vielfältige Rohstoffe.", "Die USA sind vollständig unabhängig von allen seltenen Erden.", “richtig”: 0, 1, 3, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Vergleiche die Stärken und Schwächen der USA aus dem Unterrichtsmaterial.”, “weg”: “Prüfe die Aussagen zu Energie, Landwirtschaft, Rohstoffen und Wasserverfügbarkeit.”, “erklaerung”: “Die USA verfügen über große Erdöl- und Erdgasvorkommen, fruchtbare landwirtschaftliche Flächen und vielfältige Rohstoffe. Im Westen gibt es allerdings Wassermangel und Dürren. Außerdem besteht bei bestimmten seltenen Erden eine Abhängigkeit von China.” }, { “id”: “geo-q11”, “typ”: “multi”, “frage”: “Welche Aussagen beschreiben die Stärken Chinas bei natürlichen Ressourcen und deren Verarbeitung?”, “optionen”: "China verarbeitet einen sehr großen Anteil der weltweiten seltenen Erden.", "China besitzt fruchtbare Flussebenen im Osten.", "China verfügt über große Kohlevorkommen.", "China besitzt unbegrenzt Wasser und Ackerland pro Kopf.", "China ist vollständig unabhängig von Erdöl- und Gasimporten.", “richtig”: 0, 1, 2, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Denke an die seltenen Erden, die östlichen Flussebenen und die Kohlevorkommen.”, “weg”: “Trenne die vorhandenen natürlichen Vorteile von den im Arbeitsblatt genannten Schwächen.”, “erklaerung”: “China besitzt große Kohlevorkommen, fruchtbare Flussebenen im Osten und eine besonders starke Stellung bei der Verarbeitung seltener Erden. Gleichzeitig sind Wasser und Ackerland pro Kopf knapp und das Land ist von bestimmten Energieimporten abhängig.” }, { “id”: “geo-q12”, “typ”: “single”, “frage”: “Was bedeutet Brain Gain im Zusammenhang mit den USA?”, “optionen”: "Die Abwanderung aller hochqualifizierten Fachkräfte.", "Die Einwanderung qualifizierter Fachkräfte aus anderen Ländern.", "Die Verringerung der Bildungsinvestitionen.", "Die Verlagerung der gesamten Industrie nach China.", “richtig”: 1, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Denke an den Gewinn von Wissen und Fähigkeiten durch Zuwanderung.”, “weg”: “Überlege, welche Vorteile die Einwanderung von Wissenschaftlern und Fachkräften für ein Land haben kann.”, “erklaerung”: “Brain Gain bezeichnet den Zuwachs an hochqualifizierten Arbeitskräften durch Zuwanderung. Für die USA ist dies eine wichtige Stärke des Humankapitals.” }, { “id”: “geo-q13”, “typ”: “multi”, “frage”: “Welche Faktoren können Chinas wirtschaftliche Entwicklung langfristig erschweren?”, “optionen”: "Die alternde und schrumpfende Bevölkerung", "Die Immobilienkrise", "Die starke Stellung in der Industrieproduktion", "Regionale Stadt-Land- und Ost-West-Gefälle", "Eingeschränkter Zugang zu modernsten KI-Chips", “richtig”: 0, 1, 3, 4, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Unterscheide zwischen wirtschaftlichen Stärken und strukturellen Problemen.”, “weg”: “Suche nach demografischen, wirtschaftlichen, regionalen und technologischen Herausforderungen.”, “erklaerung”: “Die Alterung der Bevölkerung kann das Arbeitskräftepotenzial reduzieren. Immobilienkrise und regionale Ungleichheiten belasten die Entwicklung. Außerdem ist der Zugang zu modernsten KI-Chips eingeschränkt. Die starke industrielle Stellung ist dagegen eine wirtschaftliche Stärke.” }, { “id”: “geo-q14”, “typ”: “single”, “frage”: “Welche Zuordnung ist bei einer SWOT-Analyse richtig?”, “optionen”: "Stärken und Schwächen sind extern, Chancen und Risiken intern.", "Stärken und Chancen sind intern, Schwächen und Risiken extern.", "Stärken und Schwächen sind intern, Chancen und Risiken extern.", "Alle vier Bereiche sind ausschließlich externe Faktoren.", “richtig”: 2, “thema”: “SWOT-Analyse”, “abschnitt”: “swot”, “schwierigkeit”: 1, “tipp”: “Frage dich, ob ein Faktor innerhalb oder außerhalb des Untersuchungsgegenstands entsteht.”, “weg”: “Ordne Strengths und Weaknesses den internen Faktoren zu. Opportunities und Threats gehören zu den externen Faktoren.”, “erklaerung”: “Stärken und Schwächen sind interne Faktoren, da sie vorhandene Eigenschaften des untersuchten Landes oder Unternehmens beschreiben. Chancen und Risiken sind externe Faktoren, da sie von äußeren Entwicklungen beeinflusst werden.” }, { “id”: “geo-q15”, “typ”: “single”, “frage”: “Welche Aussage ist ein externes Risiko für die USA?”, “optionen”: "Die USA besitzen eine hohe Staatsverschuldung.", "Die USA verfügen über Spitzenuniversitäten.", "Internationale Handelskonflikte erschweren den Absatz amerikanischer Produkte.", "Die USA verfügen über große Erdgasvorkommen.", “richtig”: 2, “thema”: “SWOT-Analyse”, “abschnitt”: “swot”, “schwierigkeit”: 2, “tipp”: “Suche nach einer möglichen Gefahr, die von außerhalb der USA ausgeht.”, “weg”: “Die Staatsverschuldung, Universitäten und Rohstoffvorkommen sind interne Eigenschaften. Handelskonflikte entstehen durch äußere Beziehungen.”, “erklaerung”: “Internationale Handelskonflikte sind ein externes Risiko, weil sie durch Beziehungen zu anderen Staaten entstehen. Die Staatsverschuldung ist eine interne Schwäche. Spitzenuniversitäten und Erdgasvorkommen sind interne Stärken.” }, { “id”: “geo-q16”, “typ”: “multi”, “frage”: “Welche Aussagen über eine Analysespinne sind richtig?”, “optionen”: "Jede Achse steht für ein Bewertungskriterium.", "Eine einheitliche Skala erleichtert den Vergleich.", "Ein hoher Wert bedeutet bei jeder beliebigen Skala automatisch einen Vorteil.", "Mehrere Länder können miteinander verglichen werden.", "Die Ergebnisse sollten durch konkrete Informationen erklärt werden.", “richtig”: 0, 1, 3, 4, “thema”: “Analysespinnen”, “abschnitt”: “analysespinnen”, “schwierigkeit”: 2, “tipp”: “Denke an den Aufbau, die Bewertung und die Auswertung eines Netzdiagramms.”, “weg”: “Überprüfe, welche Aussagen den Aufbau und eine sachgerechte Interpretation beschreiben. Beachte, dass die Bedeutung hoher Werte von der Definition des Kriteriums abhängt.”, “erklaerung”: “Jede Achse steht für ein Kriterium. Eine einheitliche Skala ermöglicht Vergleiche. Mehrere Länder können gegenübergestellt werden. Die Ergebnisse müssen mit konkreten Informationen begründet werden. Ein hoher Wert ist nur dann ein Vorteil, wenn das Kriterium entsprechend definiert ist.” }, { “id”: “geo-q17”, “typ”: “kurz”, “frage”: “Wie nennt man die wirtschaftliche Konzentration auf Nordamerika, Europa und Ostasien?”, “loesungen”: "Triadisierung", "Triade", “thema”: “Triadisierung”, “abschnitt”: “triadisierung”, “schwierigkeit”: 1, “tipp”: “Der Begriff beginnt mit Tri.”, “weg”: “Denke an die drei großen Wirtschaftsräume der Weltwirtschaft.”, “erklaerung”: “Die Triadisierung bezeichnet die Konzentration wirtschaftlicher Macht auf Nordamerika, Europa und Ostasien.” }, { “id”: “geo-q18”, “typ”: “luecke”, “text”: “Die drei Regionen der klassischen Triade sind {{1}}, {{2}} und {{3}}.”, “luecken”: \[ \[ "Nordamerika" \], "Europa", "Ostasien" ], “frage”: “Ergänze die drei Regionen der klassischen Triade.”, “thema”: “Triadisierung”, “abschnitt”: “triadisierung”, “schwierigkeit”: 1, “tipp”: “Denke an die drei großen Wirtschaftszentren.”, “weg”: “Rufe die drei Regionen der klassischen Triade in Erinnerung und ordne sie den drei Lücken zu.”, “erklaerung”: “Die klassische Triade besteht aus Nordamerika, Europa und Ostasien.” }, { “id”: “geo-q19”, “typ”: “reihenfolge”, “frage”: “Ordne die Schritte einer sinnvollen SWOT-Analyse.”, “schritte”: "Untersuchungsgegenstand festlegen.", "Vorhandene Stärken identifizieren.", "Vorhandene Schwächen identifizieren.", "Äußere Chancen untersuchen.", "Äußere Risiken untersuchen.", "Ergebnisse bewerten und ein Gesamturteil formulieren.", “thema”: “SWOT-Analyse”, “abschnitt”: “swot”, “schwierigkeit”: 2, “tipp”: “Beginne mit der Festlegung dessen, was untersucht werden soll.”, “weg”: “Zuerst wird der Untersuchungsgegenstand bestimmt. Danach werden interne und externe Faktoren systematisch untersucht. Am Ende folgt die Bewertung.”, “erklaerung”: “Die richtige Reihenfolge ist: Untersuchungsgegenstand festlegen, Stärken und Schwächen bestimmen, Chancen und Risiken untersuchen und anschließend die Ergebnisse bewerten.” }, { “id”: “geo-q20”, “typ”: “kurz”, “frage”: “Wie heißt die Ressourcengruppe, die Bildung, Wissen, Fähigkeiten und Arbeitskräfte umfasst?”, “loesungen”: "Humankapital", "Humanressourcen", “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 1, “tipp”: “Es geht um die Menschen und ihre Fähigkeiten.”, “weg”: “Überlege, welche Ressourcengruppe die Qualifikationen der Bevölkerung beschreibt.”, “erklaerung”: “Humankapital umfasst das Wissen, die Fähigkeiten, die Bildung und das Arbeitskräftepotenzial einer Bevölkerung.” }, { “id”: “geo-q21”, “typ”: “single”, “frage”: “Welche Aussage beschreibt eine Stärke Chinas im Bereich der ökonomischen Ressourcen?”, “optionen”: "Die starke industrielle Produktion und die Bedeutung als Warenexporteur.", "Die hohe Abhängigkeit von Erdölimporten.", "Die Immobilienkrise.", "Die Einschränkung beim Zugang zu modernsten KI-Chips.", “richtig”: 0, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Denke an Chinas Rolle als Werkbank der Welt.”, “weg”: “Unterscheide die produktionsbezogenen Vorteile von wirtschaftlichen Problemen.”, “erklaerung”: “China besitzt eine starke industrielle Produktionsbasis und ist ein bedeutender Warenexporteur. Die anderen Aussagen beschreiben wirtschaftliche Schwächen.” }, { “id”: “geo-q22”, “typ”: “multi”, “frage”: “Welche Aussagen über die wirtschaftlichen Stärken der USA sind richtig?”, “optionen”: "Der US-Dollar ist eine wichtige internationale Leitwährung.", "Silicon Valley ist ein bedeutendes Technologiezentrum.", "Die USA verfügen über bedeutende KI-Unternehmen und Rechenzentren.", "Die USA besitzen keine bedeutenden Finanzzentren.", "Die USA sind wirtschaftlich vollständig von China unabhängig.", “richtig”: 0, 1, 2, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Achte auf Technologie, Finanzwirtschaft und internationale Bedeutung.”, “weg”: “Prüfe, welche Aussagen die wirtschaftlichen und technologischen Stärken der USA beschreiben.”, “erklaerung”: “Der US-Dollar ist eine internationale Leitwährung. Silicon Valley ist ein bedeutender Technologie- und Innovationsstandort. Die USA besitzen außerdem wichtige KI-Unternehmen und Rechenzentren. Wirtschaftliche Abhängigkeiten von China bestehen weiterhin.” }, { “id”: “geo-q23”, “typ”: “kurz”, “frage”: “Was bedeutet Desertifikation?”, “loesungen”: "Die fortschreitende Verschlechterung von Land in trockenen Gebieten bis hin zu wüstenähnlichen Bedingungen.", "Fortschreitende Verwüstung von Land.", "Verwüstung", “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Das Wort hat mit Wüsten zu tun.”, “weg”: “Überlege, was mit Böden und Vegetation in trockenen Gebieten passieren kann.”, “erklaerung”: “Desertifikation bezeichnet die fortschreitende Verschlechterung von Land in trockenen und semiariden Gebieten. Ursachen können beispielsweise Überweidung, Abholzung, falsche Bewässerung und Klimaveränderungen sein.” }, { “id”: “geo-q24”, “typ”: “single”, “frage”: “Welche Aussage über eine Analysespinne ist fachlich korrekt?”, “optionen”: "Sie ersetzt jede Erklärung durch eine Grafik.", "Sie stellt mehrere Kriterien grafisch dar und ermöglicht einen strukturierten Vergleich.", "Sie kann ausschließlich Bevölkerungszahlen darstellen.", "Sie darf keine Skala enthalten.", “richtig”: 1, “thema”: “Analysespinnen”, “abschnitt”: “analysespinnen”, “schwierigkeit”: 1, “tipp”: “Denke an die verschiedenen Achsen eines Netzdiagramms.”, “weg”: “Überlege, welche Informationen sich durch mehrere Achsen übersichtlich vergleichen lassen.”, “erklaerung”: “Eine Analysespinne stellt mehrere Bewertungskriterien grafisch dar. Sie unterstützt den Vergleich, ersetzt aber nicht die Erklärung der Ergebnisse.” }, { “id”: “geo-q25”, “typ”: “kurz”, “frage”: “Wie bezeichnet man den Wert, um den die Exporte eines Landes die Importe übersteigen?”, “loesungen”: "Handelsbilanzüberschuss", "Handelsbilanzueberschuss", “thema”: “Welthandel”, “abschnitt”: “welthandel”, “schwierigkeit”: 2, “tipp”: “Das Land verkauft wertmäßig mehr Waren ins Ausland, als es von dort einkauft.”, “weg”: “Vergleiche Exportwert und Importwert. Ist der Exportwert größer, liegt ein Überschuss vor.”, “erklaerung”: “Ein Handelsbilanzüberschuss liegt vor, wenn der Wert der Exporte größer als der Wert der Importe ist.” }, { “id”: “geo-q26”, “typ”: “single”, “frage”: “Warum kann die Alterung der Bevölkerung Chinas ein wirtschaftliches Problem darstellen?”, “optionen”: "Weil dadurch automatisch mehr junge Arbeitskräfte entstehen.", "Weil weniger Menschen im erwerbsfähigen Alter zur Verfügung stehen können und die Sozialausgaben steigen.", "Weil dadurch alle Rohstoffvorkommen verschwinden.", "Weil die Exporte dadurch grundsätzlich steigen müssen.", “richtig”: 1, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 2, “tipp”: “Denke an die Auswirkungen auf den Arbeitsmarkt und die Versorgung älterer Menschen.”, “weg”: “Überlege, wie eine steigende Zahl älterer Menschen die Zahl der Arbeitskräfte und die Ausgaben für Renten und Pflege beeinflussen kann.”, “erklaerung”: “Eine alternde Bevölkerung kann zu einem geringeren Arbeitskräfteangebot führen. Gleichzeitig steigen häufig die Ausgaben für Renten, Gesundheit und Pflege. Dadurch kann die wirtschaftliche Entwicklung belastet werden.” }, { “id”: “geo-q27”, “typ”: “multi”, “frage”: “Welche Beispiele gehören zu den natürlichen Ressourcen?”, “optionen”: "Erdöl", "Gut ausgebildete Ingenieure", "Fruchtbare Böden", "Kohle", "Spitzenuniversitäten", “richtig”: 0, 2, 3, “thema”: “Ressourcenausstattung USA und China”, “abschnitt”: “ressourcen”, “schwierigkeit”: 1, “tipp”: “Suche nach natürlichen Bestandteilen der Umwelt.”, “weg”: “Unterscheide Rohstoffe und natürliche Standortbedingungen von Wissen und Bildung.”, “erklaerung”: “Erdöl, fruchtbare Böden und Kohle sind natürliche Ressourcen. Ingenieure und Universitäten gehören zum Bereich Humankapital beziehungsweise Bildung.” }, { “id”: “geo-q28”, “typ”: “kurz”, “frage”: “Wie nennt man die Ausfuhr von Waren und Dienstleistungen in andere Länder?”, “loesungen”: "Export", "Ausfuhr", “thema”: “Welthandel”, “abschnitt”: “welthandel”, “schwierigkeit”: 1, “tipp”: “Die Waren verlassen das eigene Land.”, “weg”: “Unterscheide zwischen Import und Export.”, “erklaerung”: “Export bezeichnet die Ausfuhr von Waren und Dienstleistungen in andere Länder.” }, { “id”: “geo-q29”, “typ”: “luecke”, “text”: “Bei einer SWOT-Analyse stehen S für {{1}}, W für {{2}}, O für {{3}} und T für {{4}}.”, “luecken”: \[ \[ "Strengths", "Stärken" \], "Weaknesses", "Schwächen", "Opportunities", "Chancen", "Threats", "Risiken", "Bedrohungen" ], “frage”: “Ergänze die vier Bestandteile der SWOT-Analyse.”, “thema”: “SWOT-Analyse”, “abschnitt”: “swot”, “schwierigkeit”: 1, “tipp”: “Die vier Buchstaben stehen für englische Begriffe.”, “weg”: “Ordne jedem Buchstaben den passenden englischen Begriff und seine deutsche Bedeutung zu.”, “erklaerung”: “SWOT steht für Strengths (Stärken), Weaknesses (Schwächen), Opportunities (Chancen) und Threats (Risiken oder Bedrohungen).” }, { “id”: “geo-q30”, “typ”: “reihenfolge”, “frage”: “Ordne die Arbeitsschritte zur Auswertung einer Analysespinne.”, “schritte”: "Die Kriterien und Achsen der Analysespinne lesen.", "Die Werte auf den einzelnen Achsen ablesen.", "Hohe und niedrige Werte erkennen.", "Die Werte verschiedener Länder miteinander vergleichen.", "Unterschiede mit konkreten Ursachen erklären.", "Ein begründetes Gesamturteil formulieren.", “thema”: “Analysespinnen”, “abschnitt”: “analysespinnen”, “schwierigkeit”: 3, “tipp”: “Beginne mit dem Verständnis der Achsen, bevor du Werte interpretierst.”, “weg”: “Zuerst müssen die Kriterien verstanden werden. Danach werden Werte abgelesen und verglichen. Anschließend werden Ursachen erklärt und ein Gesamturteil formuliert.”, “erklaerung”: “Eine sinnvolle Auswertung beginnt mit dem Lesen der Kriterien. Danach folgen das Ablesen und Vergleichen der Werte, die Erklärung der Unterschiede und schließlich ein begründetes Gesamturteil.” } ], “vokabeln”: \[ { "id": "geo-vok-globalisierung", "kapitel": "1. Globalisierung", "beschreibung": "Grundlegende Fachbegriffe zur weltweiten Verflechtung.", "karten": \[ { "vorne": "Globalisierung", "hinten": "Zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft und Kultur.", "beispiel": "Ein Smartphone wird in mehreren Ländern produziert und weltweit verkauft." }, { "vorne": "Wertschöpfungskette", "hinten": "Abfolge aller Produktionsschritte, durch die ein Produkt entsteht und an Wert gewinnt.", "beispiel": "Rohstoffgewinnung, Bauteilproduktion, Montage und Verkauf." }, { "vorne": "Internationale Arbeitsteilung", "hinten": "Verschiedene Länder übernehmen unterschiedliche Aufgaben bei der Herstellung von Produkten.", "beispiel": "Ein Land gewinnt Rohstoffe, ein anderes stellt Bauteile her." }, { "vorne": "Lieferkette", "hinten": "Netzwerk von Unternehmen und Transportwegen, über das Rohstoffe, Bauteile und fertige Produkte bereitgestellt werden.", "beispiel": "Bauteile werden aus verschiedenen Ländern zu einer Fabrik geliefert." }, { "vorne": "Outsourcing", "hinten": "Auslagerung bestimmter Unternehmensaufgaben an externe Unternehmen oder Dienstleister.", "beispiel": "Ein Unternehmen lässt seine IT von einem externen Dienstleister betreuen." }, { "vorne": "Standortfaktor", "hinten": "Eigenschaft eines Ortes, die beeinflusst, ob sich dort ein Unternehmen ansiedelt.", "beispiel": "Günstige Energie, gute Verkehrswege oder qualifizierte Arbeitskräfte." } \] }, { “id”: “geo-vok-welthandel”, “kapitel”: “2. Welthandel”, “beschreibung”: “Wichtige Begriffe rund um internationalen Warenhandel.”, “karten”: { "vorne": "Welthandel", "hinten": "Grenzüberschreitender Austausch von Waren und Dienstleistungen zwischen Staaten." }, { "vorne": "Import", "hinten": "Einfuhr von Waren und Dienstleistungen aus dem Ausland.", "beispiel": "Deutschland importiert Erdöl." }, { "vorne": "Export", "hinten": "Ausfuhr von Waren und Dienstleistungen in andere Länder.", "beispiel": "Deutschland exportiert Maschinen." }, { "vorne": "Freihandel", "hinten": "Handel zwischen Staaten mit möglichst wenigen Handelshemmnissen." }, { "vorne": "Protektionismus", "hinten": "Schutz der heimischen Wirtschaft vor ausländischer Konkurrenz durch Maßnahmen wie Zölle und Importbeschränkungen." }, { "vorne": "Zoll", "hinten": "Abgabe auf Waren, die über eine Staatsgrenze eingeführt oder ausgeführt werden." }, { "vorne": "Handelsbilanz", "hinten": "Vergleich des Wertes der exportierten und importierten Waren eines Landes." }, { "vorne": "Handelsbilanzüberschuss", "hinten": "Situation, in der der Wert der Exporte größer als der Wert der Importe ist." }, { "vorne": "Handelsbilanzdefizit", "hinten": "Situation, in der der Wert der Importe größer als der Wert der Exporte ist." }, { "vorne": "Handelshemmnis", "hinten": "Maßnahme oder Bedingung, die den internationalen Handel erschwert.", "beispiel": "Zölle oder Importquoten." } }, { “id”: “geo-vok-triade”, “kapitel”: “3. Triadisierung”, “beschreibung”: “Die drei großen Wirtschaftsregionen und ihre Bedeutung.”, “karten”: { "vorne": "Triadisierung", "hinten": "Konzentration wirtschaftlicher Macht und Bedeutung auf Nordamerika, Europa und Ostasien." }, { "vorne": "Nordamerika", "hinten": "Wirtschaftsregion der klassischen Triade mit den USA, Kanada und Mexiko." }, { "vorne": "Europa", "hinten": "Eine der drei großen Wirtschaftsregionen mit bedeutenden Industrie-, Handels- und Finanzstandorten." }, { "vorne": "Ostasien", "hinten": "Wirtschaftsregion mit bedeutenden Industriestandorten wie China, Japan und Südkorea." }, { "vorne": "Wirtschaftszentrum", "hinten": "Region oder Stadt mit einer besonders hohen wirtschaftlichen Bedeutung und Konzentration von Unternehmen und Dienstleistungen." } }, { “id”: “geo-vok-ressourcen”, “kapitel”: “4. Ressourcenausstattung USA und China”, “beschreibung”: “Begriffe zu natürlichen, menschlichen und wirtschaftlichen Ressourcen.”, “karten”: { "vorne": "Ressourcenausstattung", "hinten": "Gesamtheit der natürlichen, menschlichen und wirtschaftlichen Voraussetzungen eines Landes." }, { "vorne": "Natürliche Ressourcen", "hinten": "Natürliche Rohstoffe und Standortbedingungen wie Erdöl, Erdgas, Wasser, Böden und Kohle." }, { "vorne": "Humankapital", "hinten": "Wissen, Fähigkeiten, Bildung und Qualifikationen der Bevölkerung." }, { "vorne": "Ökonomische Ressourcen", "hinten": "Wirtschaftliche Leistungsfähigkeit und Voraussetzungen wie Kapital, Infrastruktur, Unternehmen und Technologie." }, { "vorne": "Brain Gain", "hinten": "Zuwanderung hochqualifizierter Fachkräfte und der dadurch entstehende Wissens- und Kompetenzgewinn." }, { "vorne": "Fracking", "hinten": "Verfahren zur Förderung von Erdgas und Erdöl aus Gestein durch das Einpressen von Flüssigkeit unter hohem Druck." }, { "vorne": "Seltene Erden", "hinten": "Gruppe von 17 chemischen Elementen, die unter anderem für Elektronik, Magnete und moderne Technologien benötigt werden." }, { "vorne": "Desertifikation", "hinten": "Fortschreitende Verschlechterung von Land in trockenen Gebieten bis hin zu wüstenähnlichen Bedingungen." }, { "vorne": "Demografischer Wandel", "hinten": "Langfristige Veränderung der Bevölkerungsstruktur, beispielsweise durch Alterung und sinkende Geburtenzahlen." }, { "vorne": "Ein-Kind-Politik", "hinten": "Frühere staatliche Bevölkerungspolitik Chinas, die die meisten Familien über lange Zeit auf ein Kind beschränkte." }, { "vorne": "Infrastruktur", "hinten": "Grundlegende Einrichtungen eines Landes, beispielsweise Straßen, Schienen, Häfen, Energieversorgung und Kommunikationsnetze." }, { "vorne": "BIP", "hinten": "Bruttoinlandsprodukt: Gesamtwert aller innerhalb eines Landes in einem bestimmten Zeitraum produzierten Waren und Dienstleistungen." }, { "vorne": "BIP pro Kopf", "hinten": "Bruttoinlandsprodukt geteilt durch die Einwohnerzahl. Es dient als durchschnittlicher wirtschaftlicher Vergleichswert pro Einwohner." }, { "vorne": "Leitwährung", "hinten": "Währung, die international eine besonders wichtige Rolle als Handels-, Reserve- und Zahlungsmittel spielt.", "beispiel": "Der US-Dollar." }, { "vorne": "Deflation", "hinten": "Anhaltender Rückgang des allgemeinen Preisniveaus." }, { "vorne": "Rust Belt", "hinten": "Frühere Industrieregion im Nordosten und Mittleren Westen der USA, die teilweise unter dem Strukturwandel und dem Rückgang traditioneller Industrien leidet." }, { "vorne": "Immobilienkrise", "hinten": "Schwere Probleme auf dem Immobilienmarkt, beispielsweise durch sinkende Preise, hohe Schulden oder Zahlungsausfälle." } }, { “id”: “geo-vok-swot”, “kapitel”: “5. SWOT-Analyse”, “beschreibung”: “Die vier Bestandteile und ihre Bedeutung.”, “karten”: { "vorne": "SWOT-Analyse", "hinten": "Methode zur Untersuchung von Stärken, Schwächen, Chancen und Risiken eines Landes, Unternehmens oder einer Region." }, { "vorne": "Strengths", "hinten": "Stärken: vorhandene interne Vorteile und positive Eigenschaften." }, { "vorne": "Weaknesses", "hinten": "Schwächen: vorhandene interne Nachteile und Probleme." }, { "vorne": "Opportunities", "hinten": "Chancen: positive äußere Entwicklungen und zukünftige Möglichkeiten." }, { "vorne": "Threats", "hinten": "Risiken: äußere Gefahren und negative Entwicklungen." }, { "vorne": "Interne Faktoren", "hinten": "Faktoren, die innerhalb eines Landes oder Unternehmens liegen und teilweise beeinflusst werden können." }, { "vorne": "Externe Faktoren", "hinten": "Faktoren aus dem Umfeld, auf die ein Land oder Unternehmen nur begrenzt Einfluss hat." } }, { “id”: “geo-vok-analyse”, “kapitel”: “6. Analysespinnen”, “beschreibung”: “Fachbegriffe zur grafischen Auswertung und zum Vergleich.”, “karten”: { "vorne": "Analysespinne", "hinten": "Grafische Darstellung mehrerer Bewertungskriterien auf verschiedenen Achsen zur Gegenüberstellung von Eigenschaften." }, { "vorne": "Netzdiagramm", "hinten": "Andere Bezeichnung für eine Analysespinne oder ein Radardiagramm." }, { "vorne": "Bewertungskriterium", "hinten": "Eigenschaft, die bei einem Vergleich untersucht und bewertet wird.", "beispiel": "Wirtschaftskraft oder Bildungsniveau." }, { "vorne": "Skala", "hinten": "Festgelegte Einteilung von Werten, mit der eine Eigenschaft bewertet wird.", "beispiel": "Eine Skala von 0 bis 5." }, { "vorne": "Gesamturteil", "hinten": "Zusammenfassende Bewertung, die aus den untersuchten Kriterien und begründeten Vergleichen entsteht." } } ], “formeln”: { "titel": "Handelsbilanz", "formel": "Handelsbilanz = Exportwert - Importwert", "erklaerung": "Ein positiver Wert bedeutet einen Handelsbilanzüberschuss. Ein negativer Wert bedeutet ein Handelsbilanzdefizit." }, { "titel": "Handelsbilanzüberschuss", "formel": "Exportwert > Importwert", "erklaerung": "Ein Land exportiert Waren mit einem höheren Gesamtwert, als es importiert." }, { "titel": "Handelsbilanzdefizit", "formel": "Exportwert < Importwert", "erklaerung": "Ein Land importiert Waren mit einem höheren Gesamtwert, als es exportiert." }, { "titel": "BIP pro Kopf", "formel": "BIP pro Kopf = Bruttoinlandsprodukt / Einwohnerzahl", "erklaerung": "Das gesamte Bruttoinlandsprodukt wird durch die Einwohnerzahl geteilt. Das Ergebnis ist ein durchschnittlicher Wert pro Einwohner und kein tatsächliches Einkommen jedes Einzelnen." }, { "titel": "SWOT-Grundstruktur", "formel": "SWOT = Strengths + Weaknesses + Opportunities + Threats", "erklaerung": "Stärken und Schwächen sind interne Faktoren. Chancen und Risiken sind externe Faktoren." }, “quellen”: { "titel": "Vom Auftraggeber bereitgestelltes Unterrichtsmaterial: Weltwirtschaftsregionen – USA vs. China (Foto)" }, { "titel": "Fachliche Grundlagen und didaktische Aufbereitung: Globalisierung, Welthandel, Triadisierung, Ressourcenausstattung, SWOT-Analyse und Analysespinnen" } }, “IMP_lern_App/content/index.json”: { “version”: 1, “erzeugt”: “2026-12-15T16:52:00”, “inhalte”: { "datei": "geoKl10c2026.json", "id": "geokl10c2026", "titel": "Globalisierung und Weltwirtschaftsregionen", "untertitel": "Klassenarbeit Klasse 10c: Globalisierung, Welthandel, Triadisierung, USA und China sowie SWOT-Analysen und Analysespinnen.", "fach": "Geographie", "icon": "🌍", "farbe": "#2563eb" } } }
+{
+  "id": "geo-kl10c-2026",
+  "titel": "Globalisierung und Weltwirtschaft",
+  "untertitel": "Globalisierung, Welthandel, Triadisierung, Ressourcenausstattung der USA und Chinas sowie SWOT-Analysen",
+  "fach": "Geographie",
+  "icon": "🌍",
+  "farbe": "#2563eb",
+  "prioritaet": 10,
+  "abschnitte": [
+    {
+      "id": "globalisierung",
+      "nr": "1",
+      "titel": "Globalisierung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Globalisierung bezeichnet die zunehmende weltweite Verflechtung von Ländern, Unternehmen und Menschen. Die Staaten sind wirtschaftlich, politisch, gesellschaftlich und kulturell immer stärker miteinander verbunden. Entwicklungen in einem Land können dadurch Auswirkungen auf andere Länder haben."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Ursachen der Globalisierung"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Globalisierung wurde besonders durch technische Fortschritte und politische Veränderungen beschleunigt. Waren, Informationen und Menschen können heute schneller und einfacher über große Entfernungen transportiert werden."
+        },
+        {
+          "typ": "liste",
+          "geordnet": false,
+          "punkte": [
+            "**Technischer Fortschritt:** Container, moderne Schiffe, Flugzeuge und leistungsfähige Logistik erleichtern den weltweiten Transport.",
+            "**Digitalisierung:** Internet, Smartphones und Videokonferenzen ermöglichen weltweite Kommunikation in Echtzeit.",
+            "**Günstigere Transportkosten:** Der Transport großer Warenmengen ist effizienter geworden.",
+            "**Freihandel:** Der Abbau von Zöllen und Handelshemmnissen erleichtert den internationalen Handel.",
+            "**Internationale Unternehmen:** Unternehmen produzieren und verkaufen ihre Waren in verschiedenen Ländern.",
+            "**Politische Öffnung:** Internationale Zusammenarbeit und wirtschaftliche Beziehungen fördern den Austausch."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Merkmale der Globalisierung"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Waren werden weltweit produziert, transportiert und verkauft.",
+            "Unternehmen verteilen ihre Produktionsstandorte auf verschiedene Länder.",
+            "Kapital und Investitionen bewegen sich über Ländergrenzen hinweg.",
+            "Informationen und Nachrichten verbreiten sich weltweit in kurzer Zeit.",
+            "Menschen reisen, arbeiten und kommunizieren international.",
+            "Kulturen, Lebensweisen und Konsumgewohnheiten beeinflussen sich gegenseitig."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Beispiel: Herstellung eines Smartphones"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Ein Smartphone ist ein typisches Beispiel für Globalisierung. Die einzelnen Bestandteile stammen häufig aus unterschiedlichen Ländern. Die Entwicklung kann in den USA stattfinden, Rohstoffe werden beispielsweise in Afrika oder Südamerika gewonnen, elektronische Bauteile werden in Ostasien hergestellt und die Endmontage findet oft in China oder anderen asiatischen Ländern statt. Anschließend wird das Gerät weltweit verkauft."
+        },
+        {
+          "typ": "schritte",
+          "titel": "Internationale Produktionskette",
+          "schritte": [
+            {
+              "t": "Rohstoffgewinnung",
+              "d": "Metalle und andere Rohstoffe werden in verschiedenen Ländern abgebaut."
+            },
+            {
+              "t": "Bauteilproduktion",
+              "d": "Elektronische Komponenten werden in spezialisierten Fabriken hergestellt."
+            },
+            {
+              "t": "Endmontage",
+              "d": "Die einzelnen Bestandteile werden zu einem fertigen Smartphone zusammengesetzt."
+            },
+            {
+              "t": "Transport",
+              "d": "Das fertige Produkt wird über internationale Lieferketten verteilt."
+            },
+            {
+              "t": "Verkauf",
+              "d": "Das Smartphone wird in unterschiedlichen Ländern an Kunden verkauft."
+            }
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Chancen und Risiken der Globalisierung"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Chancen",
+            "Risiken"
+          ],
+          "zeilen": [
+            [
+              "Größere Auswahl an Produkten",
+              "Abhängigkeit von internationalen Lieferketten"
+            ],
+            [
+              "Neue Arbeitsplätze und Absatzmärkte",
+              "Verlagerung von Arbeitsplätzen ins Ausland"
+            ],
+            [
+              "Wirtschaftswachstum und Wohlstand",
+              "Ungleiche Verteilung des Wohlstands"
+            ],
+            [
+              "Internationaler Wissens- und Technologietransfer",
+              "Verbreitung von Umweltproblemen"
+            ],
+            [
+              "Günstigere Herstellung und Preise",
+              "Schlechte Arbeitsbedingungen in manchen Produktionsländern"
+            ],
+            [
+              "Kultureller Austausch",
+              "Verlust regionaler Traditionen und Besonderheiten"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "titel": "Wichtig für die Klassenarbeit",
+          "inhalt": "Globalisierung bedeutet nicht nur weltweiten Handel. Auch Politik, Kultur, Gesellschaft, Technologie und Kommunikation sind global miteinander verflochten."
+        }
+      ]
+    },
+    {
+      "id": "welthandel",
+      "nr": "2",
+      "titel": "Welthandel",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Welthandel ist der Austausch von Waren und Dienstleistungen zwischen verschiedenen Staaten. Länder handeln miteinander, weil sie unterschiedliche Rohstoffe, Produktionsmöglichkeiten, Technologien und wirtschaftliche Voraussetzungen besitzen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Import und Export"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Begriff",
+            "Bedeutung",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Import",
+              "Einfuhr von Waren und Dienstleistungen aus dem Ausland",
+              "Deutschland kauft Erdöl aus dem Ausland."
+            ],
+            [
+              "Export",
+              "Ausfuhr von Waren und Dienstleistungen ins Ausland",
+              "Deutschland verkauft Autos nach China."
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Ein Land importiert Produkte, die es selbst nicht ausreichend herstellen kann oder günstiger beziehungsweise besser im Ausland einkaufen kann. Es exportiert Produkte, bei deren Herstellung es besonders wettbewerbsfähig ist."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Warum handeln Länder miteinander?"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Unterschiedliche Ressourcenausstattung:** Länder verfügen über verschiedene Rohstoffe und natürliche Voraussetzungen.",
+            "**Arbeitsteilung:** Länder und Unternehmen spezialisieren sich auf bestimmte Produkte.",
+            "**Kostenunterschiede:** Produkte können in manchen Ländern günstiger hergestellt werden.",
+            "**Technologievorsprung:** Einige Länder besitzen besonders entwickelte Technologien.",
+            "**Absatzmärkte:** Unternehmen können ihre Waren weltweit verkaufen und mehr Kunden erreichen.",
+            "**Produktvielfalt:** Durch Handel stehen den Menschen mehr Waren zur Verfügung."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Handelsbilanz"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Handelsbilanz vergleicht den Wert der exportierten Waren mit dem Wert der importierten Waren innerhalb eines bestimmten Zeitraums."
+        },
+        {
+          "typ": "formel",
+          "formel": "Handelsbilanz = Exportwert - Importwert",
+          "hinweis": "Ein positiver Wert bedeutet einen Handelsbilanzüberschuss. Ein negativer Wert bedeutet ein Handelsbilanzdefizit."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Situation",
+            "Ergebnis"
+          ],
+          "zeilen": [
+            [
+              "Exporte sind höher als Importe",
+              "Handelsbilanzüberschuss"
+            ],
+            [
+              "Importe sind höher als Exporte",
+              "Handelsbilanzdefizit"
+            ],
+            [
+              "Exporte und Importe sind gleich hoch",
+              "Ausgeglichene Handelsbilanz"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Freihandel und Protektionismus"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Freihandel",
+            "Protektionismus"
+          ],
+          "zeilen": [
+            [
+              "Möglichst wenige Handelshemmnisse",
+              "Schutz der heimischen Wirtschaft"
+            ],
+            [
+              "Niedrige oder keine Zölle",
+              "Zölle auf ausländische Waren"
+            ],
+            [
+              "Stärkerer internationaler Wettbewerb",
+              "Bevorzugung heimischer Unternehmen"
+            ],
+            [
+              "Größere Produktauswahl und häufig günstigere Preise",
+              "Schutz bestimmter Arbeitsplätze und Branchen"
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Zölle sind Abgaben auf importierte Waren. Sie können ausländische Produkte verteuern und dadurch heimische Unternehmen schützen. Allerdings können Zölle auch zu höheren Preisen und Handelskonflikten führen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Probleme des Welthandels"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Wirtschaftliche Abhängigkeit von anderen Staaten.",
+            "Störungen von Lieferketten durch Krisen, Kriege oder Naturkatastrophen.",
+            "Umweltbelastung durch internationale Transporte.",
+            "Ungleiche Wettbewerbsbedingungen zwischen Ländern.",
+            "Abhängigkeit von wichtigen Rohstoffen und Technologien.",
+            "Handelskonflikte und gegenseitige Strafzölle."
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "titel": "Begriffe nicht verwechseln",
+          "punkte": [
+            "Import = Einfuhr.",
+            "Export = Ausfuhr.",
+            "Ein Handelsbilanzdefizit bedeutet nicht automatisch, dass ein Land insgesamt arm oder wirtschaftlich schwach ist.",
+            "Welthandel ist ein wichtiger Bestandteil der Globalisierung, aber nicht mit ihr gleichzusetzen."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "triadisierung",
+      "nr": "3",
+      "titel": "Triadisierung der Weltwirtschaft",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Triadisierung bezeichnet die Konzentration eines großen Teils der Weltwirtschaft auf drei besonders bedeutende Wirtschaftsregionen. Diese drei Regionen werden als wirtschaftliche Triade bezeichnet."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Die drei Zentren der Triade"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Nordamerika:** Vor allem die USA und Kanada. Bedeutend durch Technologie, Finanzmärkte, Forschung und große Unternehmen.",
+            "**Europa:** Besonders die Europäische Union. Bedeutend durch Industrie, Handel, Dienstleistungen und einen großen gemeinsamen Wirtschaftsraum.",
+            "**Ostasien:** Vor allem China, Japan und Südkorea. Bedeutend durch Industrie, Technologie, Produktion und internationalen Export."
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Diese drei Regionen besitzen einen großen Anteil an der weltweiten Produktion, dem internationalen Handel, den Investitionen und der technologischen Entwicklung. Sie sind untereinander eng verflochten."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Merkmale der Triadisierung"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Konzentration wirtschaftlicher Macht auf drei große Regionen.",
+            "Viele internationale Unternehmen haben dort ihren Hauptsitz.",
+            "Hohe Bedeutung für Forschung, Innovation und Technologie.",
+            "Große Anteile am Welthandel und an internationalen Investitionen.",
+            "Enge wirtschaftliche Verflechtungen zwischen den drei Zentren."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Triadisierung und Globalisierung"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Globalisierung",
+            "Triadisierung"
+          ],
+          "zeilen": [
+            [
+              "Weltweite Verflechtung von Ländern und Menschen",
+              "Konzentration wirtschaftlicher Bedeutung auf drei Regionen"
+            ],
+            [
+              "Umfasst grundsätzlich die ganze Welt",
+              "Beschreibt besonders wichtige Wirtschaftszentren"
+            ],
+            [
+              "Betrifft Wirtschaft, Kultur, Politik und Gesellschaft",
+              "Bezieht sich vor allem auf die Weltwirtschaft"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Ungleichheiten zwischen den Weltregionen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Nicht alle Weltregionen profitieren gleichermaßen von der Globalisierung. Viele Staaten in Afrika, Lateinamerika und anderen Regionen sind weniger stark in die Weltwirtschaft eingebunden oder nehmen überwiegend die Rolle von Rohstofflieferanten ein. Dadurch können wirtschaftliche Abhängigkeiten und Entwicklungsunterschiede entstehen."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Die wirtschaftliche Triade besteht aus Nordamerika, Europa und Ostasien. Die Triadisierung beschreibt die Konzentration wirtschaftlicher Macht auf diese drei Zentren."
+        }
+      ]
+    },
+    {
+      "id": "ressourcen-usa-china",
+      "nr": "4",
+      "titel": "Ressourcenausstattung USA und China",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Die USA und China gehören zu den wichtigsten Wirtschaftsmächten der Welt. Ihre wirtschaftliche Stärke beruht auf unterschiedlichen Voraussetzungen. Für einen Vergleich werden drei Ressourcengruppen betrachtet: Naturressourcen, Humanressourcen und ökonomische Ressourcen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Die drei Ressourcengruppen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Ressourcengruppe",
+            "Bedeutung",
+            "Beispiele"
+          ],
+          "zeilen": [
+            [
+              "Naturressourcen",
+              "Natürliche Voraussetzungen eines Landes",
+              "Bodenschätze, Wasser, Boden, Klima, Energie und geografische Lage"
+            ],
+            [
+              "Humanressourcen",
+              "Fähigkeiten und Potenzial der Bevölkerung",
+              "Bildung, Fachkräfte, Arbeitskräfte, Wissen und Forschung"
+            ],
+            [
+              "Ökonomische Ressourcen",
+              "Wirtschaftliche und finanzielle Voraussetzungen",
+              "Kapital, Infrastruktur, Unternehmen, Technologie und Märkte"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.1 Naturressourcen der USA"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Energie:** Die USA gehören zu den größten Erdöl- und Erdgasförderern der Welt. Fracking ermöglicht die Förderung aus schwer zugänglichen Gesteinsschichten.",
+            "**Energieversorgung:** Die große eigene Förderung verringert die Abhängigkeit von Energieimporten.",
+            "**Landwirtschaft:** Große und fruchtbare Flächen, insbesondere in den Great Plains, ermöglichen eine leistungsfähige Landwirtschaft.",
+            "**Agrarprodukte:** Die USA sind ein bedeutender Exporteur von landwirtschaftlichen Produkten.",
+            "**Rohstoffe:** Es gibt vielfältige Bodenschätze, beispielsweise Kohle und Erze.",
+            "**Lage:** Die Lage zwischen Atlantik und Pazifik erleichtert den Zugang zu internationalen Handelswegen."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Schwächen und Risiken der Naturressourcen der USA"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Wassermangel und wiederkehrende Dürren, insbesondere im Westen.",
+            "Naturgefahren wie Hurrikane, Tornados und Erdbeben.",
+            "Umweltbelastungen durch Rohstoffförderung und Fracking.",
+            "Abhängigkeit von China bei bestimmten seltenen Erden und deren Verarbeitung."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.2 Naturressourcen Chinas"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Seltene Erden:** China verarbeitet einen sehr großen Anteil der weltweiten seltenen Erden und stellt einen besonders großen Anteil der Hochleistungsmagnete her.",
+            "**Lage:** Im Osten Chinas liegen fruchtbare Flussebenen, die für die Landwirtschaft wichtig sind.",
+            "**Energie:** China verfügt über große Kohlevorkommen.",
+            "**Grüne Technologien:** China ist ein weltweit bedeutender Produzent von Elektroautos, Batterien und Windkraftanlagen."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Schwächen und Risiken der Naturressourcen Chinas"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Wenig landwirtschaftliche Nutzfläche und Wasser pro Kopf im Verhältnis zur großen Bevölkerung.",
+            "Ungünstige natürliche Voraussetzungen im Westen, beispielsweise Gebirge und Wüsten.",
+            "Abhängigkeit von importiertem Erdöl und Erdgas.",
+            "Umweltschäden durch Luft- und Bodenverschmutzung sowie Desertifikation.",
+            "Hoher Energiebedarf durch Industrie und Bevölkerung."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.3 Vergleich der Naturressourcen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "USA",
+            "China"
+          ],
+          "zeilen": [
+            [
+              "Große Erdöl- und Erdgasförderung",
+              "Hohe Bedeutung der Verarbeitung seltener Erden"
+            ],
+            [
+              "Große landwirtschaftliche Nutzflächen",
+              "Fruchtbare Flussebenen im Osten"
+            ],
+            [
+              "Vielfältige Bodenschätze",
+              "Große Kohlevorkommen"
+            ],
+            [
+              "Wassermangel und Dürren im Westen",
+              "Wenig Wasser und Ackerland pro Kopf"
+            ],
+            [
+              "Abhängigkeit von China bei bestimmten seltenen Erden",
+              "Abhängigkeit von Energieimporten"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Die USA besitzen besonders große Vorteile bei Energie und Landwirtschaft. China hat eine besonders wichtige Stellung bei der Verarbeitung seltener Erden und bei der Produktion grüner Technologien."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.4 Humanressourcen der USA"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Bildung:** Die USA verfügen über international bekannte Spitzenuniversitäten wie Harvard, Stanford und das MIT.",
+            "**Brain Gain:** Hochqualifizierte Menschen aus anderen Ländern kommen zum Studieren und Arbeiten in die USA.",
+            "**Innovation:** Viele Fachkräfte arbeiten in Forschung, Technologie und Unternehmensgründungen.",
+            "**Unternehmertum:** Die USA besitzen eine ausgeprägte Gründungs- und Innovationskultur."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Schwächen der Humanressourcen der USA"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Soziale Ungleichheit erschwert vielen Menschen den Zugang zu guten Bildungschancen.",
+            "Hochwertige Bildung kann sehr teuer sein.",
+            "Eine alternde Bevölkerung kann langfristig die Zahl der verfügbaren Arbeitskräfte verringern.",
+            "Nach den Angaben der Unterrichtsvergleichsgrafik gab es 2025 erstmals seit rund 50 Jahren mehr Auswanderung als Einwanderung. Das kann das Arbeitskräfteangebot beeinflussen."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.5 Humanressourcen Chinas"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Bevölkerung:** China besitzt eine sehr große Bevölkerung und damit grundsätzlich ein großes Arbeitskräftepotenzial.",
+            "**Bildung:** Das Bildungsniveau ist gestiegen.",
+            "**Fachkräfte:** Es gibt viele Ingenieurinnen, Ingenieure und technische Fachkräfte.",
+            "**Standortvorteil:** Lange Zeit waren vergleichsweise niedrige Löhne ein wichtiger Vorteil für die Industrie."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Schwächen der Humanressourcen Chinas"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Schrumpfende Bevölkerung:** Die Bevölkerungszahl geht zurück.",
+            "**Alterung:** Der Anteil älterer Menschen steigt, während weniger Kinder geboren werden.",
+            "**Ein-Kind-Politik:** Die frühere staatliche Begrenzung der Geburtenzahl hat langfristige demografische Folgen.",
+            "**Ungleichheiten:** Es bestehen Unterschiede zwischen Stadt und Land sowie zwischen Ost- und Westchina.",
+            "Eine alternde Bevölkerung kann zu Fachkräftemangel und steigenden Sozialausgaben führen."
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Unterrichtsvergleichsgrafik nennt für 2025 rund 7,92 Millionen Geburten, eine Geburtenrate von etwa 0,96 Kindern pro Frau und einen Bevölkerungsanteil von rund 23 Prozent über 60 Jahren. Diese Zahlen sind zeitgebundene Angaben aus dem Unterrichtsmaterial und keine zeitlosen Kennzahlen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.6 Vergleich der Humanressourcen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "USA",
+            "China"
+          ],
+          "zeilen": [
+            [
+              "Spitzenuniversitäten und internationale Anziehungskraft",
+              "Großes Arbeitskräftepotenzial"
+            ],
+            [
+              "Brain Gain und internationale Fachkräfte",
+              "Viele Ingenieurinnen, Ingenieure und technische Fachkräfte"
+            ],
+            [
+              "Innovations- und Unternehmertum",
+              "Steigendes Bildungsniveau"
+            ],
+            [
+              "Soziale Ungleichheit und teure Bildung",
+              "Bevölkerungsschrumpfung und Alterung"
+            ],
+            [
+              "Mögliche Verringerung des Arbeitskräfteangebots",
+              "Stadt-Land- und Ost-West-Gefälle"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Die USA profitieren besonders von Spitzenuniversitäten, Innovation und international zuwandernden Fachkräften. China besitzt ein großes industrielles Arbeitskräftepotenzial, muss aber mit einer alternden und schrumpfenden Bevölkerung umgehen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.7 Ökonomische Ressourcen der USA"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Wirtschaftsleistung:** Die USA besitzen eine der größten Volkswirtschaften der Welt.",
+            "**Technologie:** Die USA sind besonders stark in den Bereichen künstliche Intelligenz, Software und digitale Dienstleistungen.",
+            "**Rechenzentren:** Hohe Investitionen in Rechenzentren und digitale Infrastruktur stärken die technologische Position.",
+            "**Finanzmärkte:** New York und die Wall Street sind bedeutende Zentren des internationalen Finanzwesens.",
+            "**Unternehmen:** Das Silicon Valley ist ein wichtiger Standort für Technologieunternehmen und Start-ups.",
+            "**Währung:** Der US-Dollar ist eine zentrale internationale Leit- und Reservewährung."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Schwächen der ökonomischen Ressourcen der USA"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Sehr hohe Staatsverschuldung und hohe Zinsausgaben.",
+            "Starke Unterschiede zwischen wirtschaftlich erfolgreichen Regionen und strukturschwachen Gebieten.",
+            "Ein Teil der traditionellen Industrie hat Arbeitsplätze verloren, beispielsweise im Rust Belt.",
+            "Unterschiedliche Entwicklungsgeschwindigkeiten: Technologie- und KI-Branchen wachsen stark, während andere Branchen unter Druck stehen.",
+            "Handelsbilanzdefizite und Abhängigkeit von bestimmten Importen."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.8 Ökonomische Ressourcen Chinas"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Werkbank der Welt:** China ist ein bedeutender Produktionsstandort und der größte Warenexporteur der Welt.",
+            "**Industrie:** Große Produktionskapazitäten ermöglichen die Herstellung unterschiedlichster Waren.",
+            "**Infrastruktur:** Moderne Häfen, Straßen, Eisenbahnverbindungen und Industriegebiete unterstützen die Wirtschaft.",
+            "**Staatliche Planung:** Die Regierung kann langfristige wirtschaftliche und technologische Ziele festlegen.",
+            "**Technologie:** China investiert stark in Forschung, Entwicklung und technologische Unabhängigkeit.",
+            "**Grüne Technologien:** Das Land besitzt eine besonders starke Position bei Elektroautos, Batterien und Solar- sowie Windenergie."
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Der im Unterrichtsmaterial genannte 15. Fünfjahresplan für 2026 bis 2030 legt einen Schwerpunkt auf Forschung, Entwicklung und technologische Unabhängigkeit. Die Vergleichsgrafik nennt dafür ein geplantes Wachstum der Forschungsausgaben von etwa sieben Prozent pro Jahr."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Schwächen der ökonomischen Ressourcen Chinas"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Das Bruttoinlandsprodukt pro Kopf ist deutlich niedriger als in den USA.",
+            "Eine Immobilienkrise belastet Unternehmen, Haushalte und Banken.",
+            "Deflation und eine schwache Binnennachfrage können das Wirtschaftswachstum bremsen.",
+            "Die Wirtschaft ist stark vom Export abhängig.",
+            "Beschränkungen beim Zugang zu besonders modernen KI-Chips erschweren die technologische Entwicklung.",
+            "Staatliche Eingriffe und internationale Handelskonflikte können Unternehmen belasten."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.9 Vergleich der ökonomischen Ressourcen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "USA",
+            "China"
+          ],
+          "zeilen": [
+            [
+              "Eine der größten Volkswirtschaften der Welt",
+              "Wichtiger Produktionsstandort und größter Warenexporteur"
+            ],
+            [
+              "Starke KI- und Softwarebranche",
+              "Starke industrielle Produktion und grüne Technologien"
+            ],
+            [
+              "Dollar als internationale Leitwährung",
+              "Große moderne Infrastruktur und staatliche Planung"
+            ],
+            [
+              "Hohe Staatsverschuldung",
+              "Immobilienkrise und schwache Binnennachfrage"
+            ],
+            [
+              "Strukturschwächen in Teilen der traditionellen Industrie",
+              "Abhängigkeit vom Export und eingeschränkter Zugang zu modernen KI-Chips"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Die USA sind besonders stark bei Finanzmärkten, Software, KI und internationalen Technologieunternehmen. China ist besonders stark bei industrieller Produktion, Warenexporten und grünen Technologien."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4.10 Gesamtvergleich: USA gegen China"
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Zusammenfassung nach Ressourcengruppen",
+          "kopf": [
+            "Bereich",
+            "USA",
+            "China"
+          ],
+          "zeilen": [
+            [
+              "Naturressourcen",
+              "Energie, Landwirtschaft und vielfältige Rohstoffe",
+              "Seltene Erden, Kohle und bedeutende Position bei grünen Technologien"
+            ],
+            [
+              "Humanressourcen",
+              "Spitzenuniversitäten, Brain Gain und Innovationskraft",
+              "Großes Arbeitskräftepotenzial und viele technische Fachkräfte"
+            ],
+            [
+              "Ökonomische Ressourcen",
+              "Finanzmärkte, KI, Software und internationale Unternehmen",
+              "Industrie, Export, Infrastruktur und staatliche Planung"
+            ],
+            [
+              "Zentrale Schwächen",
+              "Staatsverschuldung, Ungleichheit und regionale Strukturprobleme",
+              "Alterung, Immobilienkrise und Exportabhängigkeit"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "titel": "Zahlen richtig einordnen",
+          "inhalt": "Die Zahlen aus der bereitgestellten Vergleichsgrafik sind teilweise Prognosen oder zeitgebundene Angaben. In einer Klassenarbeit solltest du vor allem die Zusammenhänge, Stärken, Schwächen und Unterschiede erklären können. Zahlen nur dann exakt nennen, wenn sie im Unterrichtsmaterial verlangt werden."
+        }
+      ]
+    },
+    {
+      "id": "swot-analysen",
+      "nr": "5",
+      "titel": "SWOT-Analysen und Analysespinnen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Mit einer SWOT-Analyse kann man die Stärken und Schwächen eines Landes oder Unternehmens sowie seine Chancen und Risiken systematisch untersuchen. SWOT ist eine Abkürzung aus dem Englischen."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Buchstabe",
+            "Englischer Begriff",
+            "Deutsche Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "S",
+              "Strengths",
+              "Stärken"
+            ],
+            [
+              "W",
+              "Weaknesses",
+              "Schwächen"
+            ],
+            [
+              "O",
+              "Opportunities",
+              "Chancen"
+            ],
+            [
+              "T",
+              "Threats",
+              "Risiken und Gefahren"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Die vier Bereiche der SWOT-Analyse"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Stärken:** Welche positiven Eigenschaften und Vorteile besitzt ein Land? Beispiel: große Rohstoffvorkommen oder eine starke Technologiebranche.",
+            "**Schwächen:** Welche Nachteile oder Probleme bestehen im Land? Beispiel: hohe Staatsverschuldung oder Wassermangel.",
+            "**Chancen:** Welche positiven Entwicklungen könnten in Zukunft entstehen? Beispiel: neue Absatzmärkte oder der Ausbau erneuerbarer Energien.",
+            "**Risiken:** Welche negativen Entwicklungen könnten in Zukunft eintreten? Beispiel: Handelskonflikte, Naturkatastrophen oder politische Krisen."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Interne und externe Faktoren"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Interne Faktoren",
+            "Externe Faktoren"
+          ],
+          "zeilen": [
+            [
+              "Stärken und Schwächen",
+              "Chancen und Risiken"
+            ],
+            [
+              "Eigenschaften, die das Land selbst besitzt oder beeinflussen kann",
+              "Einflüsse aus dem Umfeld, die von außen auf das Land wirken"
+            ],
+            [
+              "Beispiel: vorhandene Infrastruktur",
+              "Beispiel: internationale Handelskonflikte"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Stärken und Schwächen beschreiben die aktuelle Situation von innen. Chancen und Risiken beschreiben mögliche Entwicklungen durch äußere Einflüsse."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Beispiel: SWOT-Analyse der USA"
+        },
+        {
+          "typ": "tabelle",
+          "titel": "USA",
+          "kopf": [
+            "Stärken",
+            "Schwächen"
+          ],
+          "zeilen": [
+            [
+              "Große Erdöl- und Erdgasförderung",
+              "Wassermangel und Dürren im Westen"
+            ],
+            [
+              "Spitzenuniversitäten und Fachkräfte",
+              "Soziale Ungleichheit und teure Bildung"
+            ],
+            [
+              "Starke KI- und Technologiebranche",
+              "Hohe Staatsverschuldung"
+            ],
+            [
+              "Internationale Finanzmärkte und Dollar",
+              "Strukturprobleme in Teilen der Industrie"
+            ]
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "USA: Chancen und Risiken",
+          "kopf": [
+            "Chancen",
+            "Risiken"
+          ],
+          "zeilen": [
+            [
+              "Ausbau von KI und Zukunftstechnologien",
+              "Internationale Handelskonflikte"
+            ],
+            [
+              "Ausbau erneuerbarer Energien",
+              "Zunehmende Naturgefahren und Klimawandel"
+            ],
+            [
+              "Neue internationale Absatzmärkte",
+              "Abhängigkeit von wichtigen Rohstoffen"
+            ],
+            [
+              "Neue Innovationen und Unternehmensgründungen",
+              "Wachsende Staatsverschuldung"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Beispiel: SWOT-Analyse Chinas"
+        },
+        {
+          "typ": "tabelle",
+          "titel": "China",
+          "kopf": [
+            "Stärken",
+            "Schwächen"
+          ],
+          "zeilen": [
+            [
+              "Große industrielle Produktionskapazitäten",
+              "Schrumpfende und alternde Bevölkerung"
+            ],
+            [
+              "Starke Stellung bei seltenen Erden",
+              "Abhängigkeit von Energieimporten"
+            ],
+            [
+              "Moderne Infrastruktur",
+              "Ungleichheiten zwischen Ost und West"
+            ],
+            [
+              "Starke Produktion grüner Technologien",
+              "Immobilienkrise und schwache Binnennachfrage"
+            ]
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "China: Chancen und Risiken",
+          "kopf": [
+            "Chancen",
+            "Risiken"
+          ],
+          "zeilen": [
+            [
+              "Wachstum bei Elektroautos und erneuerbaren Energien",
+              "Internationale Handelskonflikte"
+            ],
+            [
+              "Technologische Unabhängigkeit durch Forschung",
+              "Beschränkter Zugang zu modernen KI-Chips"
+            ],
+            [
+              "Erschließung neuer Absatzmärkte",
+              "Weitere Alterung der Bevölkerung"
+            ],
+            [
+              "Ausbau der Binnenwirtschaft",
+              "Anhaltende Immobilien- und Wirtschaftskrise"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "titel": "So formulierst du eine SWOT-Analyse",
+          "punkte": [
+            "Nicht nur Stichwörter nennen, sondern die Bedeutung erklären.",
+            "Jeden Punkt einem der vier Bereiche eindeutig zuordnen.",
+            "Konkrete Beispiele aus den Natur-, Human- und ökonomischen Ressourcen verwenden.",
+            "Bei Chancen und Risiken deutlich machen, dass es um mögliche zukünftige Entwicklungen geht."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Analysespinnen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Eine Analysespinne, auch Netzdiagramm oder Spinnendiagramm genannt, stellt mehrere Eigenschaften eines Landes grafisch dar. Dadurch können verschiedene Länder miteinander verglichen werden."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Jede Achse steht für einen bestimmten Untersuchungsbereich. Die Werte werden auf einer Skala eingetragen. Je weiter ein Wert vom Mittelpunkt entfernt liegt, desto stärker ist die jeweilige Eigenschaft ausgeprägt."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Aufbau einer Analysespinne"
+        },
+        {
+          "typ": "schritte",
+          "titel": "So erstellst du eine Analysespinne",
+          "schritte": [
+            {
+              "t": "Untersuchungsbereiche festlegen",
+              "d": "Wähle passende Kriterien aus, beispielsweise Energieversorgung, Bildung, Technologie und Infrastruktur."
+            },
+            {
+              "t": "Einheitliche Skala bestimmen",
+              "d": "Verwende für alle Kriterien dieselbe Skala, beispielsweise von 1 bis 5."
+            },
+            {
+              "t": "Werte eintragen",
+              "d": "Bewerte jedes Land anhand der verfügbaren Informationen und trage die Werte auf den passenden Achsen ein."
+            },
+            {
+              "t": "Punkte verbinden",
+              "d": "Verbinde die eingetragenen Werte zu einer Fläche."
+            },
+            {
+              "t": "Vergleichen und auswerten",
+              "d": "Vergleiche die Formen der Diagramme und erkläre, wo die Stärken und Schwächen der Länder liegen."
+            }
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Beispiel für Kriterien einer Analysespinne"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Energieversorgung",
+            "Landwirtschaftliche Ressourcen",
+            "Bildungsniveau",
+            "Fachkräftepotenzial",
+            "Technologische Entwicklung",
+            "Infrastruktur",
+            "Wirtschaftskraft"
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "titel": "Typische Fehler",
+          "punkte": [
+            "Unterschiedliche Skalen für verschiedene Länder verwenden.",
+            "Werte ohne nachvollziehbare Grundlage eintragen.",
+            "Vergessen, die Achsen zu beschriften.",
+            "Eine größere Fläche automatisch mit einer insgesamt besseren Situation gleichsetzen.",
+            "Die Grafik nur beschreiben, ohne die Unterschiede zu erklären."
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Wichtig: Die Werte einer Analysespinne sind häufig Bewertungen und keine direkt gemessenen Tatsachen. Eine Skala von 1 bis 5 muss deshalb durch nachvollziehbare Kriterien begründet werden."
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Eine Analysespinne hilft beim visuellen Vergleich. Eine SWOT-Analyse hilft dabei, Stärken, Schwächen, Chancen und Risiken systematisch zu ordnen. Beide Methoden können sich ergänzen."
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "q-globalisierung-1",
+      "typ": "single",
+      "frage": "Was versteht man unter Globalisierung?",
+      "optionen": [
+        "Die zunehmende weltweite Verflechtung von Ländern, Unternehmen und Menschen.",
+        "Die vollständige Abschaffung aller Nationalstaaten.",
+        "Die ausschließliche Produktion von Waren innerhalb eines Landes.",
+        "Die Verringerung des internationalen Austauschs."
+      ],
+      "richtig": [
+        0
+      ],
+      "schwierigkeit": 1,
+      "thema": "Globalisierung",
+      "abschnitt": "globalisierung",
+      "tipp": "Denke an die weltweite Vernetzung in verschiedenen Lebensbereichen.",
+      "weg": "Prüfe, welche Antwort den weltweiten Austausch und die zunehmenden Verbindungen zwischen Ländern beschreibt.",
+      "erklaerung": "Globalisierung ist die zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft und Kultur. Länder und Menschen beeinflussen sich dadurch gegenseitig."
+    },
+    {
+      "id": "q-globalisierung-2",
+      "typ": "multi",
+      "frage": "Welche Faktoren fördern die Globalisierung?",
+      "optionen": [
+        "Digitalisierung und Internet",
+        "Moderne Transportmöglichkeiten",
+        "Vollständige Abschottung der Staaten",
+        "Abbau von Handelshemmnissen",
+        "Internationale Arbeitsteilung"
+      ],
+      "richtig": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "schwierigkeit": 2,
+      "thema": "Globalisierung",
+      "abschnitt": "globalisierung",
+      "tipp": "Überlege, was internationale Verbindungen erleichtert.",
+      "weg": "Prüfe jede Antwort danach, ob sie den Austausch von Waren, Informationen oder Dienstleistungen erleichtert.",
+      "erklaerung": "Digitalisierung, moderne Transportmöglichkeiten, weniger Handelshemmnisse und internationale Arbeitsteilung fördern die Globalisierung. Eine Abschottung der Staaten wirkt dagegen."
+    },
+    {
+      "id": "q-globalisierung-3",
+      "typ": "kurz",
+      "frage": "Wie nennt man die weltweite Aufteilung von Produktionsschritten auf verschiedene Länder?",
+      "loesungen": [
+        "Internationale Arbeitsteilung",
+        "Arbeitsteilung",
+        "Globale Arbeitsteilung"
+      ],
+      "schwierigkeit": 1,
+      "thema": "Globalisierung",
+      "abschnitt": "globalisierung",
+      "tipp": "Ein Produkt wird nicht unbedingt vollständig in einem einzigen Land hergestellt.",
+      "weg": "Überlege, wie verschiedene Länder unterschiedliche Produktionsschritte übernehmen.",
+      "erklaerung": "Die internationale Arbeitsteilung beschreibt die Verteilung wirtschaftlicher Aufgaben und Produktionsschritte auf verschiedene Länder."
+    },
+    {
+      "id": "q-welthandel-1",
+      "typ": "single",
+      "frage": "Was bedeutet Import?",
+      "optionen": [
+        "Der Verkauf von Waren ins Ausland.",
+        "Die Einfuhr von Waren aus dem Ausland.",
+        "Die Herstellung von Waren im Inland.",
+        "Die Besteuerung aller Unternehmen."
+      ],
+      "richtig": [
+        1
+      ],
+      "schwierigkeit": 1,
+      "thema": "Welthandel",
+      "abschnitt": "welthandel",
+      "tipp": "Import und Export beschreiben entgegengesetzte Handelsrichtungen.",
+      "weg": "Prüfe, ob die Ware in ein Land hineinkommt oder es verlässt.",
+      "erklaerung": "Import bedeutet Einfuhr. Waren und Dienstleistungen werden aus einem anderen Land bezogen."
+    },
+    {
+      "id": "q-welthandel-2",
+      "typ": "single",
+      "frage": "Ein Land exportiert Waren im Wert von 300 Milliarden Euro und importiert Waren im Wert von 250 Milliarden Euro. Wie hoch ist seine Handelsbilanz?",
+      "optionen": [
+        "50 Milliarden Euro Überschuss",
+        "50 Milliarden Euro Defizit",
+        "550 Milliarden Euro Überschuss",
+        "0 Euro"
+      ],
+      "richtig": [
+        0
+      ],
+      "schwierigkeit": 2,
+      "thema": "Welthandel",
+      "abschnitt": "welthandel",
+      "tipp": "Ziehe den Importwert vom Exportwert ab.",
+      "weg": "Handelsbilanz = Exportwert - Importwert. Rechne 300 - 250.",
+      "erklaerung": "300 Milliarden Euro minus 250 Milliarden Euro ergeben 50 Milliarden Euro. Da die Exporte höher sind als die Importe, besitzt das Land einen Handelsbilanzüberschuss."
+    },
+    {
+      "id": "q-welthandel-3",
+      "typ": "multi",
+      "frage": "Welche Aussagen zum Protektionismus sind richtig?",
+      "optionen": [
+        "Der Staat schützt die heimische Wirtschaft vor ausländischer Konkurrenz.",
+        "Zölle können importierte Waren verteuern.",
+        "Protektionismus bedeutet immer vollständig freien Handel.",
+        "Handelshemmnisse können internationale Handelskonflikte auslösen."
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "schwierigkeit": 2,
+      "thema": "Welthandel",
+      "abschnitt": "welthandel",
+      "tipp": "Denke an Zölle und den Schutz heimischer Unternehmen.",
+      "weg": "Prüfe, ob die Aussagen zu einer Einschränkung oder Erleichterung des internationalen Handels passen.",
+      "erklaerung": "Protektionismus schützt heimische Unternehmen durch Maßnahmen wie Zölle oder Importbeschränkungen. Dadurch können ausländische Waren teurer werden und Handelskonflikte entstehen. Freier Handel ist dagegen das Gegenteil von Protektionismus."
+    },
+    {
+      "id": "q-triadisierung-1",
+      "typ": "single",
+      "frage": "Aus welchen drei großen Wirtschaftsräumen besteht die wirtschaftliche Triade?",
+      "optionen": [
+        "Afrika, Südamerika und Australien",
+        "Nordamerika, Europa und Ostasien",
+        "Indien, Russland und Afrika",
+        "Europa, Südamerika und Antarktis"
+      ],
+      "richtig": [
+        1
+      ],
+      "schwierigkeit": 1,
+      "thema": "Triadisierung",
+      "abschnitt": "triadisierung",
+      "tipp": "Denke an die drei großen Zentren der Weltwirtschaft.",
+      "weg": "Überlege, welche drei Regionen besonders stark in Produktion, Handel und Technologie sind.",
+      "erklaerung": "Die wirtschaftliche Triade besteht aus Nordamerika, Europa und Ostasien. Diese drei Regionen besitzen eine besonders große Bedeutung für die Weltwirtschaft."
+    },
+    {
+      "id": "q-triadisierung-2",
+      "typ": "kurz",
+      "frage": "Wie nennt man die Konzentration eines großen Teils der Weltwirtschaft auf drei bedeutende Wirtschaftsregionen?",
+      "loesungen": [
+        "Triadisierung"
+      ],
+      "schwierigkeit": 1,
+      "thema": "Triadisierung",
+      "abschnitt": "triadisierung",
+      "tipp": "Der Begriff ist eng mit der wirtschaftlichen Triade verbunden.",
+      "weg": "Gesucht ist die Bezeichnung für die zunehmende Konzentration wirtschaftlicher Macht auf drei Zentren.",
+      "erklaerung": "Triadisierung bezeichnet die Konzentration eines großen Teils der Weltwirtschaft auf Nordamerika, Europa und Ostasien."
+    },
+    {
+      "id": "q-ressourcen-1",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Naturressourcen der USA sind richtig?",
+      "optionen": [
+        "Die USA verfügen über große Erdöl- und Erdgasvorkommen.",
+        "Die Great Plains besitzen große landwirtschaftlich nutzbare Flächen.",
+        "Die USA sind vollständig unabhängig von allen Rohstoffimporten.",
+        "Im Westen treten Wassermangel und Dürren auf."
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "schwierigkeit": 2,
+      "thema": "Ressourcenausstattung USA und China",
+      "abschnitt": "ressourcen-usa-china",
+      "tipp": "Unterscheide zwischen vorhandenen Rohstoffen und vollständiger Unabhängigkeit.",
+      "weg": "Vergleiche die Aussagen mit den natürlichen Voraussetzungen und den Schwächen der USA.",
+      "erklaerung": "Die USA besitzen große Erdöl- und Erdgasvorkommen sowie fruchtbare landwirtschaftliche Flächen in den Great Plains. Trotzdem sind sie bei bestimmten Rohstoffen, beispielsweise seltenen Erden, von anderen Ländern abhängig. Im Westen gibt es zudem Wassermangel und Dürren."
+    },
+    {
+      "id": "q-ressourcen-2",
+      "typ": "single",
+      "frage": "Welche besondere wirtschaftliche Bedeutung hat China bei seltenen Erden?",
+      "optionen": [
+        "China besitzt keine Industrie für seltene Erden.",
+        "China verarbeitet einen sehr großen Anteil der weltweiten seltenen Erden.",
+        "China importiert sämtliche seltenen Erden und verarbeitet sie nicht.",
+        "Seltene Erden werden ausschließlich in den USA verarbeitet."
+      ],
+      "richtig": [
+        1
+      ],
+      "schwierigkeit": 2,
+      "thema": "Ressourcenausstattung USA und China",
+      "abschnitt": "ressourcen-usa-china",
+      "tipp": "Achte besonders auf die Verarbeitung der Rohstoffe.",
+      "weg": "Unterscheide zwischen dem Abbau von Rohstoffen und ihrer Weiterverarbeitung.",
+      "erklaerung": "China besitzt eine besonders starke Stellung bei der Verarbeitung seltener Erden und der Herstellung von Hochleistungsmagneten. Dadurch ist das Land für viele internationale Industriezweige wichtig."
+    },
+    {
+      "id": "q-ressourcen-3",
+      "typ": "multi",
+      "frage": "Welche Aussagen zu den Humanressourcen der USA und Chinas treffen zu?",
+      "optionen": [
+        "Die USA profitieren von internationalen Fachkräften und Spitzenuniversitäten.",
+        "China besitzt ein großes industrielles Arbeitskräftepotenzial.",
+        "China hat keine Probleme mit der Alterung seiner Bevölkerung.",
+        "In China bestehen Unterschiede zwischen Stadt und Land sowie zwischen Ost und West.",
+        "Bildung und Fachkräfte spielen für die wirtschaftliche Entwicklung keine Rolle."
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "schwierigkeit": 2,
+      "thema": "Ressourcenausstattung USA und China",
+      "abschnitt": "ressourcen-usa-china",
+      "tipp": "Humanressourcen beziehen sich auf Menschen, Wissen und Fähigkeiten.",
+      "weg": "Prüfe die Aussagen anhand der Bildungssysteme, Bevölkerungsentwicklung und Arbeitskräftepotenziale.",
+      "erklaerung": "Die USA profitieren von Spitzenuniversitäten und international zuwandernden Fachkräften. China besitzt ein großes Arbeitskräftepotenzial und viele technische Fachkräfte. Gleichzeitig kämpft China mit einer alternden und schrumpfenden Bevölkerung sowie regionalen Ungleichheiten."
+    },
+    {
+      "id": "q-ressourcen-4",
+      "typ": "single",
+      "frage": "Was bezeichnet der Begriff Brain Gain?",
+      "optionen": [
+        "Die Abwanderung hochqualifizierter Fachkräfte aus einem Land.",
+        "Die Zuwanderung hochqualifizierter Fachkräfte in ein Land.",
+        "Den Verlust von Rohstoffen durch den Export.",
+        "Die Verringerung des Bildungsniveaus."
+      ],
+      "richtig": [
+        1
+      ],
+      "schwierigkeit": 1,
+      "thema": "Ressourcenausstattung USA und China",
+      "abschnitt": "ressourcen-usa-china",
+      "tipp": "Brain bedeutet Gehirn. Denke an Wissen und Fachkräfte.",
+      "weg": "Überlege, ob hochqualifizierte Menschen in ein Land hinein- oder aus einem Land herauswandern.",
+      "erklaerung": "Brain Gain bezeichnet den Gewinn an Wissen und Fähigkeiten durch die Zuwanderung hochqualifizierter Menschen."
+    },
+    {
+      "id": "q-ressourcen-5",
+      "typ": "single",
+      "frage": "Welche Aussage beschreibt eine ökonomische Stärke Chinas?",
+      "optionen": [
+        "China besitzt keine internationale Exportwirtschaft.",
+        "China verfügt über eine große industrielle Produktionskapazität und moderne Infrastruktur.",
+        "China hat keine Bedeutung bei Elektroautos und Batterien.",
+        "China besitzt keine staatliche Wirtschaftsplanung."
+      ],
+      "richtig": [
+        1
+      ],
+      "schwierigkeit": 2,
+      "thema": "Ressourcenausstattung USA und China",
+      "abschnitt": "ressourcen-usa-china",
+      "tipp": "Denke an die Bezeichnung Werkbank der Welt.",
+      "weg": "Prüfe, welche Aussage Chinas industrielle Bedeutung und wirtschaftliche Infrastruktur beschreibt.",
+      "erklaerung": "China besitzt große industrielle Produktionskapazitäten, eine moderne Infrastruktur und eine bedeutende Exportwirtschaft. Außerdem ist das Land ein wichtiger Hersteller von Elektroautos und Batterien."
+    },
+    {
+      "id": "q-ressourcen-6",
+      "typ": "kurz",
+      "frage": "Wie nennt man die wirtschaftliche und finanzielle Verschuldung eines Staates gegenüber seinen Gläubigern?",
+      "loesungen": [
+        "Staatsverschuldung"
+      ],
+      "schwierigkeit": 1,
+      "thema": "Ressourcenausstattung USA und China",
+      "abschnitt": "ressourcen-usa-china",
+      "tipp": "Der Begriff beschreibt die Schulden eines Staates.",
+      "weg": "Suche nach dem Fachbegriff für die gesamten Schulden eines Staates.",
+      "erklaerung": "Staatsverschuldung bezeichnet die Schulden eines Staates. Eine hohe Staatsverschuldung kann durch Zinszahlungen den finanziellen Handlungsspielraum einschränken."
+    },
+    {
+      "id": "q-swot-1",
+      "typ": "single",
+      "frage": "Wofür steht der Buchstabe S in einer SWOT-Analyse?",
+      "optionen": [
+        "Schulden",
+        "Strengths beziehungsweise Stärken",
+        "Strategien",
+        "Standorte"
+      ],
+      "richtig": [
+        1
+      ],
+      "schwierigkeit": 1,
+      "thema": "SWOT-Analysen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Die Abkürzung stammt aus dem Englischen.",
+      "weg": "Ordne den Buchstaben dem englischen Begriff zu.",
+      "erklaerung": "S steht für Strengths und bedeutet Stärken. Die SWOT-Analyse untersucht Stärken, Schwächen, Chancen und Risiken."
+    },
+    {
+      "id": "q-swot-2",
+      "typ": "multi",
+      "frage": "Welche Aussagen sind richtig?",
+      "optionen": [
+        "Stärken und Schwächen sind interne Faktoren.",
+        "Chancen und Risiken sind externe Faktoren.",
+        "Chancen beschreiben ausschließlich bereits vorhandene Schwächen.",
+        "Risiken können durch äußere Entwicklungen entstehen.",
+        "Eine SWOT-Analyse besteht nur aus Stärken und Schwächen."
+      ],
+      "richtig": [
+        0,
+        1,
+        3
+      ],
+      "schwierigkeit": 2,
+      "thema": "SWOT-Analysen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Unterscheide zwischen internen Eigenschaften und äußeren Einflüssen.",
+      "weg": "Prüfe, ob die Aussagen die vier Bereiche der SWOT-Analyse korrekt einordnen.",
+      "erklaerung": "Stärken und Schwächen sind interne Faktoren. Chancen und Risiken sind externe Faktoren. Eine SWOT-Analyse umfasst alle vier Bereiche."
+    },
+    {
+      "id": "q-swot-3",
+      "typ": "single",
+      "frage": "Ein Land besitzt große Erdölvorkommen. Welchem Bereich einer SWOT-Analyse wird dies normalerweise zugeordnet?",
+      "optionen": [
+        "Stärken",
+        "Schwächen",
+        "Chancen",
+        "Risiken"
+      ],
+      "richtig": [
+        0
+      ],
+      "schwierigkeit": 2,
+      "thema": "SWOT-Analysen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Es geht um eine bereits vorhandene Eigenschaft des Landes.",
+      "weg": "Überlege, ob die Rohstoffvorkommen eine interne Eigenschaft darstellen und ob sie einen Vorteil bieten.",
+      "erklaerung": "Große Erdölvorkommen sind eine vorhandene Ressource und können einen wirtschaftlichen Vorteil darstellen. Deshalb gehören sie zu den Stärken."
+    },
+    {
+      "id": "q-swot-4",
+      "typ": "single",
+      "frage": "Ein internationaler Handelskonflikt könnte die Exporte eines Landes stark verringern. Wie wird dies in einer SWOT-Analyse eingeordnet?",
+      "optionen": [
+        "Stärke",
+        "Schwäche",
+        "Chance",
+        "Risiko"
+      ],
+      "richtig": [
+        3
+      ],
+      "schwierigkeit": 2,
+      "thema": "SWOT-Analysen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Der Handelskonflikt entsteht durch einen äußeren Einfluss und könnte negative Folgen haben.",
+      "weg": "Prüfe, ob die Entwicklung von außen kommt und ob sie eine negative Wirkung haben könnte.",
+      "erklaerung": "Ein internationaler Handelskonflikt ist ein äußerer Einfluss. Da er negative wirtschaftliche Folgen haben kann, gehört er zu den Risiken."
+    },
+    {
+      "id": "q-swot-5",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Arbeitsschritte zur Erstellung einer SWOT-Analyse in die richtige Reihenfolge.",
+      "schritte": [
+        "Das Untersuchungsobjekt und das Thema festlegen.",
+        "Interne Stärken und Schwächen untersuchen.",
+        "Externe Chancen und Risiken untersuchen.",
+        "Die Ergebnisse den vier SWOT-Bereichen zuordnen.",
+        "Die Ergebnisse zusammenfassen und bewerten."
+      ],
+      "schwierigkeit": 2,
+      "thema": "SWOT-Analysen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Zuerst muss klar sein, was überhaupt untersucht wird.",
+      "weg": "Beginne mit der Festlegung des Untersuchungsobjekts. Untersuche anschließend interne und externe Faktoren und werte die Ergebnisse aus.",
+      "erklaerung": "Zunächst wird das Untersuchungsobjekt festgelegt. Danach werden interne Stärken und Schwächen sowie externe Chancen und Risiken gesammelt. Anschließend werden die Ergebnisse geordnet und bewertet."
+    },
+    {
+      "id": "q-spinne-1",
+      "typ": "single",
+      "frage": "Was stellt eine Achse in einer Analysespinne dar?",
+      "optionen": [
+        "Ein bestimmtes Untersuchungskriterium.",
+        "Immer den Gesamtwert des Landes.",
+        "Eine beliebige Zahl ohne Bedeutung.",
+        "Ausschließlich die Bevölkerungszahl."
+      ],
+      "richtig": [
+        0
+      ],
+      "schwierigkeit": 1,
+      "thema": "Analysespinnen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Jede Achse steht für einen eigenen Untersuchungsbereich.",
+      "weg": "Überlege, welche Bedeutung die einzelnen Linien eines Netzdiagramms haben.",
+      "erklaerung": "Jede Achse steht für ein bestimmtes Kriterium, beispielsweise Bildung, Infrastruktur oder Technologie. Die Werte zeigen, wie stark dieses Kriterium ausgeprägt ist."
+    },
+    {
+      "id": "q-spinne-2",
+      "typ": "multi",
+      "frage": "Welche Regeln sind beim Erstellen einer Analysespinne wichtig?",
+      "optionen": [
+        "Für alle verglichenen Länder dieselbe Skala verwenden.",
+        "Alle Achsen sinnvoll beschriften.",
+        "Werte ohne Grundlage zufällig eintragen.",
+        "Die Kriterien nachvollziehbar auswählen.",
+        "Die Ergebnisse anschließend vergleichen und erklären."
+      ],
+      "richtig": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "schwierigkeit": 2,
+      "thema": "Analysespinnen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Eine Analysespinne soll einen fairen und nachvollziehbaren Vergleich ermöglichen.",
+      "weg": "Prüfe, welche Schritte für eine aussagekräftige und vergleichbare Grafik notwendig sind.",
+      "erklaerung": "Eine gute Analysespinne verwendet eine einheitliche Skala, klar beschriftete Achsen und nachvollziehbar ausgewählte Kriterien. Die dargestellten Unterschiede müssen anschließend erklärt werden."
+    },
+    {
+      "id": "q-spinne-3",
+      "typ": "kurz",
+      "frage": "Wie nennt man eine grafische Darstellung, bei der mehrere Kriterien stern- oder netzförmig auf Achsen angeordnet werden?",
+      "loesungen": [
+        "Analysespinne",
+        "Netzdiagramm",
+        "Spinnendiagramm"
+      ],
+      "schwierigkeit": 1,
+      "thema": "Analysespinnen",
+      "abschnitt": "swot-analysen",
+      "tipp": "Die Darstellung erinnert an ein Spinnennetz.",
+      "weg": "Suche den Fachbegriff für diese Art von Diagramm.",
+      "erklaerung": "Eine Analysespinne wird auch Netzdiagramm oder Spinnendiagramm genannt. Sie eignet sich zum Vergleich mehrerer Eigenschaften."
+    }
+  ],
+  "vokabeln": [
+    {
+      "id": "vok-globalisierung",
+      "kapitel": "1. Globalisierung",
+      "beschreibung": "Grundbegriffe zur weltweiten Vernetzung.",
+      "karten": [
+        {
+          "vorne": "Globalisierung",
+          "hinten": "Zunehmende weltweite Verflechtung von Wirtschaft, Politik, Gesellschaft und Kultur.",
+          "beispiel": "Ein Smartphone wird in mehreren Ländern entwickelt, produziert und verkauft."
+        },
+        {
+          "vorne": "Internationale Arbeitsteilung",
+          "hinten": "Wirtschaftliche Aufgaben und Produktionsschritte werden auf verschiedene Länder verteilt.",
+          "beispiel": "Rohstoffe, Bauteile und Endmontage eines Produkts stammen aus verschiedenen Ländern."
+        },
+        {
+          "vorne": "Lieferkette",
+          "hinten": "Gesamtheit aller Schritte und Beteiligten, die zur Herstellung und Lieferung eines Produkts beitragen.",
+          "beispiel": "Rohstoffgewinnung, Produktion, Transport und Verkauf."
+        },
+        {
+          "vorne": "Freihandel",
+          "hinten": "Internationaler Handel mit möglichst wenigen staatlichen Handelshemmnissen.",
+          "beispiel": "Der Handel zwischen Ländern ohne zusätzliche Zölle."
+        },
+        {
+          "vorne": "Protektionismus",
+          "hinten": "Staatliche Maßnahmen zum Schutz der heimischen Wirtschaft vor ausländischer Konkurrenz.",
+          "beispiel": "Ein Staat erhebt Zölle auf importierte Waren."
+        }
+      ]
+    },
+    {
+      "id": "vok-welthandel",
+      "kapitel": "2. Welthandel",
+      "beschreibung": "Die wichtigsten Begriffe des internationalen Handels.",
+      "karten": [
+        {
+          "vorne": "Import",
+          "hinten": "Einfuhr von Waren oder Dienstleistungen aus dem Ausland.",
+          "beispiel": "Deutschland kauft Erdöl aus dem Ausland."
+        },
+        {
+          "vorne": "Export",
+          "hinten": "Ausfuhr von Waren oder Dienstleistungen in andere Länder.",
+          "beispiel": "Deutschland verkauft Maschinen ins Ausland."
+        },
+        {
+          "vorne": "Handelsbilanz",
+          "hinten": "Vergleich des Wertes der exportierten und importierten Waren eines Landes.",
+          "beispiel": "Exportwert minus Importwert."
+        },
+        {
+          "vorne": "Handelsbilanzüberschuss",
+          "hinten": "Der Wert der Exporte ist höher als der Wert der Importe.",
+          "beispiel": "Exporte: 300 Milliarden Euro, Importe: 250 Milliarden Euro."
+        },
+        {
+          "vorne": "Handelsbilanzdefizit",
+          "hinten": "Der Wert der Importe ist höher als der Wert der Exporte.",
+          "beispiel": "Exporte: 200 Milliarden Euro, Importe: 250 Milliarden Euro."
+        },
+        {
+          "vorne": "Zoll",
+          "hinten": "Eine staatliche Abgabe auf bestimmte Waren, die über eine Grenze eingeführt werden.",
+          "beispiel": "Ein Importzoll verteuert ein ausländisches Produkt."
+        },
+        {
+          "vorne": "Absatzmarkt",
+          "hinten": "Ein Markt, auf dem Unternehmen ihre Produkte oder Dienstleistungen verkaufen.",
+          "beispiel": "Ein Autohersteller verkauft seine Fahrzeuge in Europa und Asien."
+        }
+      ]
+    },
+    {
+      "id": "vok-triadisierung",
+      "kapitel": "3. Triadisierung",
+      "beschreibung": "Die drei großen Zentren der Weltwirtschaft.",
+      "karten": [
+        {
+          "vorne": "Triade",
+          "hinten": "Bezeichnung für die drei großen wirtschaftlichen Zentren Nordamerika, Europa und Ostasien.",
+          "beispiel": "USA, Europäische Union, China und Japan gehören zu den bedeutenden Wirtschaftsräumen dieser Regionen."
+        },
+        {
+          "vorne": "Triadisierung",
+          "hinten": "Konzentration eines großen Teils der Weltwirtschaft auf die drei großen Wirtschaftsregionen.",
+          "beispiel": "Ein großer Anteil von Handel, Technologie und Investitionen konzentriert sich auf Nordamerika, Europa und Ostasien."
+        },
+        {
+          "vorne": "Wirtschaftszentrum",
+          "hinten": "Eine Region mit besonders großer wirtschaftlicher Bedeutung.",
+          "beispiel": "New York ist ein bedeutendes internationales Finanzzentrum."
+        }
+      ]
+    },
+    {
+      "id": "vok-ressourcen",
+      "kapitel": "4. Ressourcenausstattung USA und China",
+      "beschreibung": "Wichtige Fachbegriffe zum Vergleich der beiden Wirtschaftsmächte.",
+      "karten": [
+        {
+          "vorne": "Naturressourcen",
+          "hinten": "Natürliche Voraussetzungen und Rohstoffe eines Landes.",
+          "beispiel": "Erdöl, Erdgas, Wasser, fruchtbare Böden und Bodenschätze."
+        },
+        {
+          "vorne": "Humanressourcen",
+          "hinten": "Das Potenzial der Bevölkerung durch Arbeitskraft, Wissen, Bildung und Fähigkeiten.",
+          "beispiel": "Gut ausgebildete Ingenieure und Fachkräfte."
+        },
+        {
+          "vorne": "Ökonomische Ressourcen",
+          "hinten": "Wirtschaftliche und finanzielle Voraussetzungen eines Landes.",
+          "beispiel": "Kapital, Infrastruktur, Unternehmen und Technologie."
+        },
+        {
+          "vorne": "Brain Gain",
+          "hinten": "Gewinn an hochqualifizierten Fachkräften durch Zuwanderung.",
+          "beispiel": "Eine Fachkraft zieht zum Arbeiten in die USA."
+        },
+        {
+          "vorne": "Brain Drain",
+          "hinten": "Abwanderung hochqualifizierter Fachkräfte aus einem Land.",
+          "beispiel": "Gut ausgebildete Menschen verlassen ihr Heimatland, um im Ausland zu arbeiten."
+        },
+        {
+          "vorne": "Fracking",
+          "hinten": "Verfahren zur Förderung von Erdgas und Erdöl aus tiefen Gesteinsschichten durch das Aufbrechen des Gesteins mit hohem Druck.",
+          "beispiel": "Fracking trägt zur Erdgas- und Erdölförderung in den USA bei."
+        },
+        {
+          "vorne": "Seltene Erden",
+          "hinten": "Gruppe von 17 chemischen Elementen, die unter anderem für Elektronik, Magnete und moderne Technologien benötigt werden.",
+          "beispiel": "Bestimmte seltene Erden werden für Hochleistungsmagnete in Elektromotoren verwendet."
+        },
+        {
+          "vorne": "Staatsverschuldung",
+          "hinten": "Gesamtheit der Schulden eines Staates gegenüber seinen Gläubigern.",
+          "beispiel": "Ein Staat nimmt Kredite auf und muss dafür Zinsen zahlen."
+        },
+        {
+          "vorne": "Binnennachfrage",
+          "hinten": "Nachfrage nach Waren und Dienstleistungen innerhalb eines Landes.",
+          "beispiel": "Menschen kaufen im eigenen Land Autos, Lebensmittel und Dienstleistungen."
+        },
+        {
+          "vorne": "Deflation",
+          "hinten": "Anhaltender Rückgang des allgemeinen Preisniveaus.",
+          "beispiel": "Sinkende Preise können dazu führen, dass Unternehmen weniger verdienen und Investitionen verschieben."
+        },
+        {
+          "vorne": "Rust Belt",
+          "hinten": "Industrieregion im Nordosten und Mittleren Westen der USA, die vom Niedergang traditioneller Industrien betroffen war.",
+          "beispiel": "Frühere Industriestandorte mit verlorenen Arbeitsplätzen in der Stahl- und Autoindustrie."
+        },
+        {
+          "vorne": "Infrastruktur",
+          "hinten": "Grundlegende Einrichtungen und Systeme, die das Funktionieren von Wirtschaft und Gesellschaft ermöglichen.",
+          "beispiel": "Straßen, Eisenbahnen, Häfen, Stromnetze und Internet."
+        }
+      ]
+    },
+    {
+      "id": "vok-swot",
+      "kapitel": "5. SWOT und Analysespinnen",
+      "beschreibung": "Begriffe zur systematischen Analyse und grafischen Darstellung.",
+      "karten": [
+        {
+          "vorne": "SWOT-Analyse",
+          "hinten": "Methode zur Untersuchung von Stärken, Schwächen, Chancen und Risiken.",
+          "beispiel": "Vergleich der wirtschaftlichen Voraussetzungen der USA und Chinas."
+        },
+        {
+          "vorne": "Strengths",
+          "hinten": "Englischer Begriff für Stärken. Positive interne Eigenschaften.",
+          "beispiel": "Große Rohstoffvorkommen."
+        },
+        {
+          "vorne": "Weaknesses",
+          "hinten": "Englischer Begriff für Schwächen. Negative interne Eigenschaften.",
+          "beispiel": "Hohe Staatsverschuldung."
+        },
+        {
+          "vorne": "Opportunities",
+          "hinten": "Englischer Begriff für Chancen. Mögliche positive externe Entwicklungen.",
+          "beispiel": "Neue internationale Absatzmärkte."
+        },
+        {
+          "vorne": "Threats",
+          "hinten": "Englischer Begriff für Risiken und Gefahren. Mögliche negative externe Entwicklungen.",
+          "beispiel": "Ein internationaler Handelskonflikt."
+        },
+        {
+          "vorne": "Analysespinne",
+          "hinten": "Grafische Darstellung mehrerer Eigenschaften eines Landes auf verschiedenen Achsen.",
+          "beispiel": "Vergleich der USA und Chinas anhand von Bildung, Technologie und Infrastruktur."
+        },
+        {
+          "vorne": "Netzdiagramm",
+          "hinten": "Andere Bezeichnung für ein Spinnen- oder Radardiagramm.",
+          "beispiel": "Mehrere Werte werden auf Achsen eingetragen und miteinander verbunden."
+        },
+        {
+          "vorne": "Interne Faktoren",
+          "hinten": "Eigenschaften innerhalb eines Untersuchungsobjekts, die dessen Situation beschreiben.",
+          "beispiel": "Vorhandene Fachkräfte und Infrastruktur."
+        },
+        {
+          "vorne": "Externe Faktoren",
+          "hinten": "Einflüsse aus dem äußeren Umfeld eines Untersuchungsobjekts.",
+          "beispiel": "Internationale Handelskonflikte und globale Wirtschaftskrisen."
+        }
+      ]
+    }
+  ],
+  "formeln": [
+    {
+      "titel": "Handelsbilanz",
+      "formel": "Handelsbilanz = Exportwert - Importwert",
+      "erklaerung": "Ist das Ergebnis positiv, liegt ein Handelsbilanzüberschuss vor. Ist es negativ, liegt ein Handelsbilanzdefizit vor."
+    }
+  ],
+  "quellen": [
+    {
+      "titel": "Bereitgestellte Unterrichtsgrafik: Weltwirtschaftsregionen – USA vs. China"
+    },
+    {
+      "titel": "Eigener Lernaufschrieb zu Globalisierung, Welthandel, Triadisierung und SWOT-Analysen"
+    }
+  ]
+}
