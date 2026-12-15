@@ -1,0 +1,1648 @@
+{
+  "id": "texterorterung-kl10",
+  "titel": "Texterörterung Klasse 10",
+  "untertitel": "Aufbau, Textverständnis, Argumentation, Grammatik, Konjunktiv und hilfreiche Schreibstrategien",
+  "fach": "Deutsch",
+  "icon": "📝",
+  "farbe": "#2563eb",
+  "prioritaet": 10,
+  "abschnitte": [
+    {
+      "id": "grundlagen",
+      "nr": "1",
+      "titel": "Grundlagen der Texterörterung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Eine **Texterörterung** ist eine schriftliche Auseinandersetzung mit einem vorgegebenen Text. Dabei beschäftigst du dich mit den Aussagen, Argumenten und der Position des Verfassers. Du gibst zunächst die wesentlichen Inhalte des Textes wieder und setzt dich anschließend kritisch damit auseinander.\n\nDas bedeutet: Du übernimmst nicht einfach die Meinung des Autors, sondern prüfst seine Aussagen, entwickelst eigene Argumente und begründest deine persönliche Position."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Was ist das Ziel?"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Den Text vollständig verstehen.",
+            "Die Hauptaussagen und die Position des Verfassers erkennen.",
+            "Die Argumentation des Autors nachvollziehen.",
+            "Die Aussagen kritisch überprüfen.",
+            "Eigene Argumente entwickeln und mit Beispielen belegen.",
+            "Zu einer begründeten eigenen Stellungnahme gelangen."
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Eine Texterörterung besteht nicht nur aus einer Inhaltsangabe. Der wichtigste Teil ist die begründete Auseinandersetzung mit den Aussagen des Textes."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Vorbereitung: Den Text erschließen"
+        },
+        {
+          "typ": "schritte",
+          "titel": "So gehst du vor dem Schreiben vor",
+          "schritte": [
+            {
+              "t": "Text vollständig lesen",
+              "d": "Lies den Text zunächst aufmerksam durch, um das Thema und den allgemeinen Zusammenhang zu verstehen."
+            },
+            {
+              "t": "Unbekannte Begriffe klären",
+              "d": "Versuche schwierige Wörter aus dem Zusammenhang zu verstehen und kläre wichtige unbekannte Begriffe."
+            },
+            {
+              "t": "Wichtige Stellen markieren",
+              "d": "Markiere die Hauptaussagen, Argumente, Beispiele und die Meinung des Verfassers."
+            },
+            {
+              "t": "Randnotizen machen",
+              "d": "Notiere neben den Textabschnitten kurze Stichwörter, die den jeweiligen Inhalt zusammenfassen."
+            },
+            {
+              "t": "Argumente herausarbeiten",
+              "d": "Unterscheide zwischen Behauptungen, Begründungen und Beispielen."
+            },
+            {
+              "t": "Eigene Position entwickeln",
+              "d": "Überlege, welchen Aussagen du zustimmst, welche du ablehnst und welche du differenziert beurteilst."
+            }
+          ]
+        },
+        {
+          "typ": "checkliste",
+          "titel": "Vor dem Schreiben",
+          "punkte": [
+            "Ich kenne das Thema des Textes.",
+            "Ich habe die Hauptaussagen erkannt.",
+            "Ich kenne die Position des Verfassers.",
+            "Ich habe die wichtigsten Argumente markiert.",
+            "Ich habe eigene Gedanken zur Fragestellung gesammelt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aufbau",
+      "nr": "2",
+      "titel": "Der Aufbau einer Texterörterung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Eine Texterörterung besitzt einen klaren Aufbau. Die bereitgestellte Übersicht unterscheidet sechs Bestandteile. Diese reichen von der thematischen Hinführung bis zum Schluss.\n\nWichtig ist, dass die einzelnen Bestandteile sinnvoll miteinander verbunden werden und einen nachvollziehbaren Gedankengang ergeben."
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Die sechs Bestandteile",
+          "kopf": [
+            "Nr.",
+            "Bestandteil",
+            "Inhalt"
+          ],
+          "zeilen": [
+            [
+              "1",
+              "Thematische Hinführung",
+              "Einführung in das allgemeine Thema."
+            ],
+            [
+              "2",
+              "Basissatz",
+              "Vorstellung des vorliegenden Textes."
+            ],
+            [
+              "3",
+              "Aufbau und Struktur",
+              "Kurze Beschreibung des Textaufbaus, gegebenenfalls Textsorte und Intention."
+            ],
+            [
+              "4",
+              "Inhalt",
+              "Wiedergabe der Sachinhalte, Hauptaussagen und Position des Verfassers."
+            ],
+            [
+              "5",
+              "Auseinandersetzung mit dem Text",
+              "Kritische Erörterung der Aussagen und Argumente."
+            ],
+            [
+              "6",
+              "Schluss",
+              "Persönliche Wertung, Ausblick, Lösungsvorschlag oder Bezug zur Einleitung."
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "1. Thematische Hinführung"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Einleitung beginnt mit einer allgemeinen Hinführung zum Thema. Du führst den Leser in die Problematik ein und zeigst, warum das Thema relevant ist.\n\nDu kannst beispielsweise einen aktuellen Bezug, eine allgemeine Beobachtung oder eine gesellschaftliche Entwicklung verwenden."
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Allgemeine Aussage zum Thema.",
+            "Aktueller oder gesellschaftlicher Bezug.",
+            "Eine interessante Beobachtung oder Fragestellung."
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Beginne nicht sofort mit deiner persönlichen Meinung. Die thematische Hinführung soll zunächst zum Thema hinleiten."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "2. Der Basissatz"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Im Basissatz stellst du den vorliegenden Text vor. Er enthält die wichtigsten Informationen über den Text und führt zur anschließenden Inhaltswiedergabe."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Bestandteil",
+            "Was gehört hinein?"
+          ],
+          "zeilen": [
+            [
+              "Textsorte",
+              "Zum Beispiel Zeitungsartikel, Kommentar oder Sachtext."
+            ],
+            [
+              "Titel",
+              "Der genaue Titel des Textes."
+            ],
+            [
+              "Autor",
+              "Der Name des Verfassers, falls angegeben."
+            ],
+            [
+              "Erscheinungsdatum",
+              "Das Veröffentlichungsdatum, falls angegeben."
+            ],
+            [
+              "Thema",
+              "Das zentrale Thema oder Problem des Textes."
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Ein Basissatz kann beispielsweise so aufgebaut sein: In dem Artikel „Titel“ von Autor, erschienen am Datum in Medium, beschäftigt sich der Verfasser mit der Frage, ob beziehungsweise inwiefern ... ."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "3. Aufbau, Struktur und Intention"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Hier beschreibst du kurz, wie der Text aufgebaut ist. Du kannst darauf eingehen, wie der Verfasser seine Gedanken entwickelt, welche Textsorte vorliegt und welche Absicht er verfolgt."
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Wie ist der Text gegliedert?",
+            "Wie entwickelt sich die Argumentation?",
+            "Welche Textsorte liegt vor?",
+            "Welche Wirkung möchte der Verfasser erreichen?",
+            "Möchte er informieren, überzeugen, kritisieren oder zum Handeln auffordern?"
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4. Inhaltswiedergabe"
+        },
+        {
+          "typ": "text",
+          "inhalt": "In diesem Teil gibst du die wichtigsten Sachinhalte, Hauptaussagen und die Position des Verfassers wieder. Du konzentrierst dich auf das Wesentliche und formulierst in eigenen Worten.\n\nDie Inhaltswiedergabe ist sachlich und enthält noch keine ausführliche eigene Bewertung."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "5. Auseinandersetzung mit dem Text"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Dieser Teil bildet den Schwerpunkt der Texterörterung. Du setzt dich kritisch mit den Aussagen und Argumenten des Verfassers auseinander. Du überprüfst, ob seine Begründungen überzeugend sind, und ergänzt eigene Gedanken.\n\nDu kannst zustimmen, widersprechen oder eine Aussage teilweise unterstützen. Wichtig ist immer eine nachvollziehbare Begründung."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "6. Der Schluss"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Der Schluss rundet deine Texterörterung ab. Du formulierst eine abschließende persönliche Wertung, kannst einen Ausblick geben oder einen Lösungsvorschlag entwickeln. Auch das Aufgreifen eines Elements aus der Einleitung ist möglich."
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Im Schluss sollten keine völlig neuen Argumente eingeführt werden. Fasse deine Gedanken sinnvoll zusammen und führe deine Erörterung zu einem klaren Ende."
+        },
+        {
+          "typ": "checkliste",
+          "titel": "Aufbau vollständig?",
+          "punkte": [
+            "Thematische Hinführung vorhanden.",
+            "Basissatz mit Textinformationen vorhanden.",
+            "Aufbau, Struktur und Intention berücksichtigt.",
+            "Inhaltswiedergabe der Hauptaussagen vorhanden.",
+            "Ausführliche Auseinandersetzung mit dem Text vorhanden.",
+            "Abschließende Wertung oder Ausblick vorhanden."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argumentation",
+      "nr": "3",
+      "titel": "Argumentieren und erörtern",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Beim Erörtern setzt du dich mit einer Frage oder Behauptung auseinander. Du untersuchst unterschiedliche Standpunkte und begründest deine eigene Position.\n\nEin gutes Argument besteht nicht nur aus einer Behauptung. Es muss nachvollziehbar erklärt und möglichst durch ein Beispiel oder einen Beleg gestützt werden."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Der Aufbau eines vollständigen Arguments"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Bestandteil",
+            "Bedeutung",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Behauptung",
+              "Was ist deine Aussage?",
+              "Schuluniformen können die Gemeinschaft stärken."
+            ],
+            [
+              "Begründung",
+              "Warum ist deine Aussage richtig?",
+              "Alle Schülerinnen und Schüler tragen ähnliche Kleidung, wodurch sichtbare Unterschiede weniger wichtig werden."
+            ],
+            [
+              "Beispiel",
+              "Woran lässt sich das erkennen?",
+              "Bei gemeinsamen Schulveranstaltungen steht dadurch stärker die Zugehörigkeit zur Schule im Mittelpunkt."
+            ]
+          ]
+        },
+        {
+          "typ": "formel",
+          "formel": "Behauptung + Begründung + Beispiel = vollständiges Argument",
+          "hinweis": "Diese Struktur hilft dir, deine Gedanken verständlich und überzeugend zu formulieren."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Verschiedene Arten der Auseinandersetzung"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Zustimmung:** Du unterstützt eine Aussage und erklärst, warum sie überzeugend ist.",
+            "**Widerspruch:** Du lehnst eine Aussage ab und begründest deine Gegenposition.",
+            "**Teilweise Zustimmung:** Du erkennst einen richtigen Gedanken an, weist aber auf Einschränkungen hin.",
+            "**Ergänzung:** Du bringst weitere Aspekte ein, die im Text nicht ausreichend berücksichtigt werden."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Argumente sinnvoll ordnen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Ordne deine Argumente so, dass deine Erörterung einen nachvollziehbaren Gedankengang besitzt. Häufig ist es sinnvoll, weniger überzeugende Argumente zuerst zu behandeln und mit dem stärksten Argument abzuschließen.\n\nWenn du unterschiedliche Seiten untersuchst, kannst du zunächst die Gegenposition darstellen und anschließend deine eigene Position entwickeln. Entscheidend ist, dass die Reihenfolge zur Aufgabenstellung passt."
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "punkte": [
+            "Schreibe nicht mehrere Argumente ohne Begründung hintereinander.",
+            "Verwende konkrete Beispiele.",
+            "Wiederhole nicht ständig denselben Gedanken.",
+            "Beziehe dich erkennbar auf die Aussagen des Ausgangstextes.",
+            "Erkläre auch, warum ein Argument überzeugend oder weniger überzeugend ist."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Sinnvolle Verknüpfungen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Funktion",
+            "Formulierungen"
+          ],
+          "zeilen": [
+            [
+              "Argument ergänzen",
+              "Außerdem, darüber hinaus, zusätzlich, ferner"
+            ],
+            [
+              "Begründen",
+              "Weil, da, denn, dies liegt daran, dass"
+            ],
+            [
+              "Beispiel nennen",
+              "Zum Beispiel, beispielsweise, dies zeigt sich daran, dass"
+            ],
+            [
+              "Gegensatz ausdrücken",
+              "Allerdings, hingegen, dagegen, im Gegensatz dazu"
+            ],
+            [
+              "Einschränken",
+              "Zwar, jedoch, allerdings, dennoch"
+            ],
+            [
+              "Folgerung ziehen",
+              "Deshalb, folglich, somit, daher"
+            ],
+            [
+              "Abschließen",
+              "Zusammenfassend, abschließend, insgesamt"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Verwende Verbindungswörter passend zu ihrer Funktion. Ein Text wirkt nicht automatisch besser, wenn möglichst viele davon vorkommen."
+        }
+      ]
+    },
+    {
+      "id": "inhaltswiedergabe",
+      "nr": "4",
+      "titel": "Inhaltswiedergabe und Textanalyse",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Bei der Inhaltswiedergabe stellst du die wesentlichen Aussagen des Ausgangstextes dar. Du schreibst sachlich, knapp und in eigenen Worten.\n\nDu sollst nicht jeden einzelnen Satz nacherzählen, sondern die zentralen Gedanken herausarbeiten. Dabei musst du darauf achten, die Meinung des Verfassers korrekt wiederzugeben."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Wichtige Regeln"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Im Präsens schreiben.",
+            "Eigene Formulierungen verwenden.",
+            "Unwichtige Einzelheiten weglassen.",
+            "Keine ausführlichen eigenen Meinungen einbauen.",
+            "Die Aussagen des Verfassers sachlich wiedergeben.",
+            "Die Reihenfolge der Gedanken nachvollziehbar darstellen."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Die Position des Verfassers erkennen"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Position des Verfassers beschreibt seine grundlegende Haltung zu einem Thema. Sie kann zustimmend, ablehnend, kritisch oder differenziert sein.\n\nAchte besonders auf Wertungen, Forderungen, Schlussfolgerungen und wiederkehrende Aussagen. Daraus kannst du ableiten, welche Meinung der Autor vertritt."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Indirekte Rede"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Wenn du die Aussagen des Verfassers wiedergibst, kannst du die **indirekte Rede** verwenden. Damit zeigst du, dass du fremde Aussagen wiedergibst und sie nicht als deine eigenen Aussagen ausgibst.\n\nFür die indirekte Rede wird im Deutschen besonders der **Konjunktiv I** verwendet."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Direkte Rede",
+            "Indirekte Rede"
+          ],
+          "zeilen": [
+            [
+              "Der Autor sagt: „Schüler brauchen mehr Freizeit.“",
+              "Der Autor sagt, Schüler bräuchten mehr Freizeit."
+            ],
+            [
+              "Die Autorin erklärt: „Sport ist wichtig.“",
+              "Die Autorin erklärt, Sport sei wichtig."
+            ],
+            [
+              "Der Verfasser behauptet: „Wir müssen handeln.“",
+              "Der Verfasser behauptet, wir müssten handeln."
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "merke",
+          "inhalt": "Die indirekte Rede gibt wieder, was eine andere Person gesagt oder geschrieben hat. Du übernimmst dadurch nicht automatisch deren Meinung."
+        }
+      ]
+    },
+    {
+      "id": "konjunktiv",
+      "nr": "5",
+      "titel": "Grammatik: Konjunktiv I und II",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Der Konjunktiv ist eine Verbform, die unter anderem zur Wiedergabe fremder Aussagen verwendet wird. Für die Texterörterung ist besonders wichtig, dass du die indirekte Rede richtig bilden kannst.\n\nMan unterscheidet den **Konjunktiv I** und den **Konjunktiv II**. Zusätzlich gibt es die Ersatzform mit „würde“."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "1. Konjunktiv I"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Der Konjunktiv I wird hauptsächlich für die indirekte Rede verwendet. Er wird im Präsens aus dem Verbstamm und den entsprechenden Endungen gebildet."
+        },
+        {
+          "typ": "formel",
+          "formel": "Verbstamm + e, est, e, en, et, en",
+          "hinweis": "Die Endungen gehören zu den Personalformen ich, du, er/sie/es, wir, ihr, sie."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Person",
+            "Indikativ Präsens",
+            "Konjunktiv I"
+          ],
+          "zeilen": [
+            [
+              "ich",
+              "komme",
+              "komme"
+            ],
+            [
+              "du",
+              "kommst",
+              "kommest"
+            ],
+            [
+              "er/sie/es",
+              "kommt",
+              "komme"
+            ],
+            [
+              "wir",
+              "kommen",
+              "kommen"
+            ],
+            [
+              "ihr",
+              "kommt",
+              "kommet"
+            ],
+            [
+              "sie",
+              "kommen",
+              "kommen"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Bei einigen Personalformen sind Indikativ und Konjunktiv I identisch. In solchen Fällen wird häufig der Konjunktiv II als Ersatzform verwendet, damit die indirekte Rede eindeutig bleibt."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Konjunktiv I in verschiedenen Zeiten"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Zeitform",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Präsens",
+              "Er sagt, er komme."
+            ],
+            [
+              "Vergangenheit",
+              "Er sagt, er sei gekommen."
+            ],
+            [
+              "Futur",
+              "Er sagt, er werde kommen."
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Die Vergangenheitsform wird mit dem Konjunktiv I von „haben“ oder „sein“ und dem Partizip II gebildet. Das Futur verwendet den Konjunktiv I von „werden“ und den Infinitiv."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "2. Konjunktiv II"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Der Konjunktiv II wird grundsätzlich vom Präteritum abgeleitet. Bei starken und gemischten Verben kommt häufig ein Umlaut hinzu.\n\nEr wird unter anderem verwendet, wenn der Konjunktiv I mit dem Indikativ übereinstimmt. Außerdem drückt er Wünsche, Vorstellungen und nicht reale Bedingungen aus."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Präteritum",
+            "Konjunktiv II"
+          ],
+          "zeilen": [
+            [
+              "ich kam",
+              "ich käme"
+            ],
+            [
+              "du kamst",
+              "du kämest"
+            ],
+            [
+              "er kam",
+              "er käme"
+            ],
+            [
+              "wir kamen",
+              "wir kämen"
+            ],
+            [
+              "ihr kamt",
+              "ihr kämet"
+            ],
+            [
+              "sie kamen",
+              "sie kämen"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "3. Die würde-Ersatzform"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Wenn sich die Formen von Konjunktiv I und Indikativ nicht unterscheiden oder die Konjunktiv-II-Form ungebräuchlich beziehungsweise altertümlich klingt, kann die Ersatzform mit „würde“ verwendet werden.\n\nSie besteht aus der passenden Konjunktiv-II-Form von „werden“ und dem Infinitiv des Vollverbs."
+        },
+        {
+          "typ": "formel",
+          "formel": "Konjunktiv II von werden + Infinitiv",
+          "hinweis": "Beispiel: Er sagt, er würde gerne mehr lernen."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Form",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Konjunktiv I",
+              "Sie sagt, sie komme."
+            ],
+            [
+              "Konjunktiv II",
+              "Sie sagt, sie käme."
+            ],
+            [
+              "würde-Ersatzform",
+              "Sie sagt, sie würde kommen."
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4. Die wichtigen Hilfsverben"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Person",
+            "sein K I",
+            "haben K I",
+            "werden K I"
+          ],
+          "zeilen": [
+            [
+              "ich",
+              "sei",
+              "habe",
+              "werde"
+            ],
+            [
+              "du",
+              "seiest",
+              "habest",
+              "werdest"
+            ],
+            [
+              "er/sie/es",
+              "sei",
+              "habe",
+              "werde"
+            ],
+            [
+              "wir",
+              "seien",
+              "haben",
+              "werden"
+            ],
+            [
+              "ihr",
+              "seiet",
+              "habet",
+              "werdet"
+            ],
+            [
+              "sie",
+              "seien",
+              "haben",
+              "werden"
+            ]
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Person",
+            "sein K II",
+            "haben K II",
+            "werden K II"
+          ],
+          "zeilen": [
+            [
+              "ich",
+              "wäre",
+              "hätte",
+              "würde"
+            ],
+            [
+              "du",
+              "wärest",
+              "hättest",
+              "würdest"
+            ],
+            [
+              "er/sie/es",
+              "wäre",
+              "hätte",
+              "würde"
+            ],
+            [
+              "wir",
+              "wären",
+              "hätten",
+              "würden"
+            ],
+            [
+              "ihr",
+              "wäret",
+              "hättet",
+              "würdet"
+            ],
+            [
+              "sie",
+              "wären",
+              "hätten",
+              "würden"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "inhalt": "Lerne besonders die Formen „sei“, „habe“, „werde“, „wäre“, „hätte“ und „würde“. Diese Formen benötigst du häufig bei der indirekten Rede."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "5. Indirekte Rede richtig bilden"
+        },
+        {
+          "typ": "schritte",
+          "titel": "Schritt für Schritt",
+          "schritte": [
+            {
+              "t": "Aussage erkennen",
+              "d": "Finde heraus, was eine andere Person gesagt oder geschrieben hat."
+            },
+            {
+              "t": "Einleitung formulieren",
+              "d": "Verwende beispielsweise: Der Autor erklärt, dass ... oder Die Verfasserin behauptet, ..."
+            },
+            {
+              "t": "Verb umformen",
+              "d": "Setze das Verb in den Konjunktiv I."
+            },
+            {
+              "t": "Übereinstimmung prüfen",
+              "d": "Vergleiche die Form mit dem Indikativ. Wenn beide identisch sind, verwende den Konjunktiv II."
+            },
+            {
+              "t": "Ersatzform prüfen",
+              "d": "Wenn eine Form ungewöhnlich klingt oder nicht eindeutig ist, kann die würde-Ersatzform sinnvoll sein."
+            }
+          ]
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Beispiele zur Umformung",
+          "kopf": [
+            "Direkte Rede",
+            "Indirekte Rede"
+          ],
+          "zeilen": [
+            [
+              "Er sagt: „Ich bin müde.“",
+              "Er sagt, er sei müde."
+            ],
+            [
+              "Sie sagt: „Ich habe keine Zeit.“",
+              "Sie sagt, sie habe keine Zeit."
+            ],
+            [
+              "Er sagt: „Ich komme morgen.“",
+              "Er sagt, er komme morgen."
+            ],
+            [
+              "Sie sagen: „Wir lernen gemeinsam.“",
+              "Sie sagen, sie lernten gemeinsam."
+            ],
+            [
+              "Er sagt: „Wir müssen etwas ändern.“",
+              "Er sagt, sie müssten etwas ändern."
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Achte bei der Umformung auf die Perspektive. Aus „ich“ kann beispielsweise „er“ oder „sie“ werden. Das Verb muss zur neuen Person passen."
+        }
+      ]
+    },
+    {
+      "id": "grammatik",
+      "nr": "6",
+      "titel": "Grammatik, Satzbau und Rechtschreibung",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Eine gute Texterörterung überzeugt nicht nur durch ihre Argumente. Auch Grammatik, Satzbau und Rechtschreibung sind wichtig. Deine Gedanken müssen verständlich, sprachlich korrekt und abwechslungsreich formuliert sein."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "1. Zeitformen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Bereich",
+            "Empfohlene Zeitform"
+          ],
+          "zeilen": [
+            [
+              "Inhaltswiedergabe",
+              "Präsens"
+            ],
+            [
+              "Beschreibung der Textaussagen",
+              "Präsens, bei indirekter Rede gegebenenfalls Konjunktiv"
+            ],
+            [
+              "Eigene Argumentation",
+              "Präsens"
+            ],
+            [
+              "Abschließende Bewertung",
+              "Präsens"
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "2. Kommasetzung"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Kommas strukturieren Sätze und machen Zusammenhänge verständlich. Besonders wichtig sind Kommas bei Nebensätzen, Infinitivgruppen und Aufzählungen."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Regel",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Nebensätze werden durch Kommas abgetrennt.",
+              "Der Autor erklärt, dass das Problem wichtig sei."
+            ],
+            [
+              "Eingeschobene Nebensätze werden durch Kommas abgegrenzt.",
+              "Der Text, der gestern veröffentlicht wurde, behandelt das Thema."
+            ],
+            [
+              "Aufzählungen werden durch Kommas getrennt.",
+              "Das Problem betrifft Schule, Familie und Gesellschaft."
+            ],
+            [
+              "Infinitivgruppen mit um, ohne, statt, außer oder als werden mit Komma abgetrennt.",
+              "Um die Situation zu verbessern, müssen alle zusammenarbeiten."
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "3. Nebensätze und Satzbau"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Bei Nebensätzen steht das konjugierte Verb normalerweise am Ende. Häufig werden Nebensätze durch Wörter wie „dass“, „weil“, „obwohl“, „wenn“ oder „damit“ eingeleitet.\n\nIm Hauptsatz steht das konjugierte Verb grundsätzlich an zweiter Satzgliedposition."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Satzart",
+            "Beispiel"
+          ],
+          "zeilen": [
+            [
+              "Hauptsatz",
+              "Der Autor kritisiert die Entwicklung."
+            ],
+            [
+              "Nebensatz",
+              "..., weil die Entwicklung problematisch sei."
+            ],
+            [
+              "Hauptsatz mit Nebensatz",
+              "Der Autor kritisiert die Entwicklung, weil sie problematisch sei."
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "achtung",
+          "inhalt": "Ein häufiger Fehler ist die falsche Verbposition im Nebensatz. Schreibe beispielsweise „..., weil das Problem immer größer wird“ und nicht „..., weil das Problem wird immer größer“."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "4. Abwechslungsreicher Satzbau"
+        },
+        {
+          "typ": "text",
+          "inhalt": "Vermeide es, viele kurze Hauptsätze direkt hintereinander zu schreiben. Verbinde deine Gedanken sinnvoll und verwende unterschiedliche Satzstrukturen.\n\nAchte aber darauf, dass deine Sätze nicht unnötig lang werden. Verständlichkeit ist wichtiger als komplizierte Formulierungen."
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Einfach",
+            "Abwechslungsreicher"
+          ],
+          "zeilen": [
+            [
+              "Das Problem ist groß. Viele Menschen sind betroffen.",
+              "Da viele Menschen betroffen sind, ist das Problem von großer Bedeutung."
+            ],
+            [
+              "Der Autor nennt ein Argument. Das Argument überzeugt.",
+              "Das vom Autor angeführte Argument ist überzeugend, da es nachvollziehbar begründet wird."
+            ],
+            [
+              "Es gibt Vorteile. Es gibt auch Nachteile.",
+              "Obwohl die Entwicklung einige Vorteile bietet, dürfen die möglichen Nachteile nicht unterschätzt werden."
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "5. Typische sprachliche Fehler"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Fehler",
+            "Bessere Formulierung"
+          ],
+          "zeilen": [
+            [
+              "Der Autor sagt, dass das gut ist.",
+              "Der Verfasser vertritt die Auffassung, dass diese Entwicklung vorteilhaft sei."
+            ],
+            [
+              "Ich finde das Argument gut.",
+              "Dieses Argument erscheint überzeugend, da ..."
+            ],
+            [
+              "Der Text handelt von vielen Sachen.",
+              "Der Text beschäftigt sich mit verschiedenen Aspekten des Themas."
+            ],
+            [
+              "Das ist schlecht.",
+              "Diese Entwicklung ist kritisch zu beurteilen, weil ..."
+            ],
+            [
+              "Der Autor meint halt, dass ...",
+              "Der Autor vertritt die Ansicht, dass ..."
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "art": "tipp",
+          "punkte": [
+            "Verwende eine sachliche und angemessene Sprache.",
+            "Vermeide Umgangssprache und Füllwörter.",
+            "Achte auf die richtige Verbform.",
+            "Überprüfe die Kommasetzung.",
+            "Vermeide unnötige Wortwiederholungen.",
+            "Formuliere lieber verständlich als künstlich kompliziert."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schluss",
+      "nr": "7",
+      "titel": "Schluss, Formulierungen und Schreibstrategien",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Ein überzeugender Schluss zeigt, dass du dich mit dem Thema auseinandergesetzt hast. Er soll deine Gedanken abrunden und eine klare abschließende Einschätzung vermitteln."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Möglichkeiten für einen gelungenen Schluss"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "**Persönliche Wertung:** Du formulierst deine abschließende Meinung und begründest sie kurz.",
+            "**Ausblick:** Du beschreibst, welche Bedeutung das Thema in Zukunft haben könnte.",
+            "**Lösungsvorschlag:** Du schlägst eine sinnvolle Möglichkeit vor, mit dem Problem umzugehen.",
+            "**Analogie:** Du stellst einen Bezug zu einer ähnlichen Situation her.",
+            "**Rückbezug:** Du greifst einen Gedanken aus deiner Einleitung wieder auf."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Nützliche Formulierungen"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Abschnitt",
+            "Formulierungsbeispiele"
+          ],
+          "zeilen": [
+            [
+              "Einleitung",
+              "In der heutigen Gesellschaft spielt ... eine wichtige Rolle. / Immer häufiger wird darüber diskutiert, ob ..."
+            ],
+            [
+              "Basissatz",
+              "In dem Artikel „...“ von ... geht es um ... ."
+            ],
+            [
+              "Inhaltswiedergabe",
+              "Der Verfasser stellt zunächst dar, dass ... . / Anschließend führt er aus, dass ... ."
+            ],
+            [
+              "Argumentation",
+              "Ein wichtiges Argument dafür ist ... . / Dies lässt sich daran erkennen, dass ... ."
+            ],
+            [
+              "Zustimmung",
+              "Dieser Ansicht kann zugestimmt werden, da ... ."
+            ],
+            [
+              "Widerspruch",
+              "Allerdings lässt sich dagegen einwenden, dass ... ."
+            ],
+            [
+              "Abwägung",
+              "Zwar ist zu berücksichtigen, dass ... , jedoch ... ."
+            ],
+            [
+              "Schluss",
+              "Abschließend lässt sich festhalten, dass ... . / Insgesamt überwiegen für mich ... ."
+            ]
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Tipps für eine bessere Note"
+        },
+        {
+          "typ": "liste",
+          "geordnet": true,
+          "punkte": [
+            "**Aufgabenstellung genau lesen:** Achte darauf, was genau von dir verlangt wird.",
+            "**Zeit sinnvoll einteilen:** Plane genügend Zeit für Lesen, Markieren, Schreiben und Überarbeiten ein.",
+            "**Vorher eine Gliederung erstellen:** Notiere die wichtigsten Gedanken, bevor du mit dem Schreiben beginnst.",
+            "**Am Text orientieren:** Deine Erörterung muss erkennbar auf den Ausgangstext eingehen.",
+            "**Eigene Argumente entwickeln:** Wiederhole nicht nur die Aussagen des Autors.",
+            "**Argumente vollständig ausführen:** Behauptung, Begründung und Beispiel gehören zusammen.",
+            "**Absätze verwenden:** Jeder neue Gedankengang sollte übersichtlich dargestellt werden.",
+            "**Verbindungswörter einsetzen:** Verbinde deine Gedanken logisch.",
+            "**Grammatik kontrollieren:** Besonders Konjunktiv, Zeitformen und Verbposition prüfen.",
+            "**Korrekturlesen:** Kontrolliere Rechtschreibung, Kommas und Ausdruck."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Häufige Fehler vermeiden"
+        },
+        {
+          "typ": "tabelle",
+          "kopf": [
+            "Häufiger Fehler",
+            "So machst du es besser"
+          ],
+          "zeilen": [
+            [
+              "Nur den Ausgangstext zusammenfassen.",
+              "Eine ausführliche eigene Auseinandersetzung ergänzen."
+            ],
+            [
+              "Die eigene Meinung ohne Begründung nennen.",
+              "Jede wichtige Bewertung nachvollziehbar begründen."
+            ],
+            [
+              "Argumente nur aufzählen.",
+              "Argumente erklären und durch Beispiele stützen."
+            ],
+            [
+              "Den Autor falsch wiedergeben.",
+              "Aussagen genau prüfen und sachlich wiedergeben."
+            ],
+            [
+              "Umgangssprache verwenden.",
+              "Eine sachliche und passende Ausdrucksweise nutzen."
+            ],
+            [
+              "Konjunktiv und Indikativ verwechseln.",
+              "Bei indirekter Rede die Verbformen kontrollieren."
+            ],
+            [
+              "Einen abrupten Schluss schreiben.",
+              "Die wichtigsten Gedanken sinnvoll abrunden."
+            ],
+            [
+              "Immer dieselben Satzanfänge verwenden.",
+              "Abwechslungsreiche Satzanfänge und Verknüpfungen nutzen."
+            ]
+          ]
+        },
+        {
+          "typ": "checkliste",
+          "titel": "Endkontrolle vor der Abgabe",
+          "punkte": [
+            "Alle Bestandteile des Aufbaus sind vorhanden.",
+            "Der Basissatz enthält die verfügbaren Textinformationen.",
+            "Die Inhaltswiedergabe ist sachlich und im Präsens geschrieben.",
+            "Die Position des Verfassers ist richtig wiedergegeben.",
+            "Ich habe mich kritisch mit den Aussagen auseinandergesetzt.",
+            "Meine Argumente enthalten Begründungen und Beispiele.",
+            "Meine Argumente sind sinnvoll angeordnet.",
+            "Ich habe Absätze und passende Verbindungswörter verwendet.",
+            "Die indirekte Rede ist grammatikalisch korrekt.",
+            "Die Kommasetzung und Verbposition stimmen.",
+            "Rechtschreibung und Ausdruck wurden überprüft.",
+            "Der Schluss rundet die Erörterung sinnvoll ab."
+          ]
+        }
+      ]
+    }
+  ],
+  "fragen": [
+    {
+      "id": "teq01",
+      "typ": "single",
+      "frage": "Welches Ziel verfolgt eine Texterörterung?",
+      "optionen": [
+        "Den Ausgangstext möglichst wortgetreu abzuschreiben.",
+        "Die Aussagen eines Textes zu untersuchen und sich begründet mit ihnen auseinanderzusetzen.",
+        "Ausschließlich die eigene Meinung ohne Bezug zum Text darzustellen.",
+        "Eine Geschichte passend zum Thema zu erfinden."
+      ],
+      "richtig": [1],
+      "schwierigkeit": 1,
+      "thema": "Grundlagen",
+      "abschnitt": "grundlagen",
+      "tipp": "Denke an die Verbindung zwischen Textverständnis und eigener Argumentation.",
+      "weg": "Überlege, welche Tätigkeiten eine Texterörterung umfasst. Dazu gehören die Wiedergabe der Aussagen und deren kritische Überprüfung.",
+      "erklaerung": "Richtig ist Antwort 2. In einer Texterörterung untersuchst du die Aussagen des Verfassers und entwickelst eine begründete eigene Position."
+    },
+    {
+      "id": "teq02",
+      "typ": "reihenfolge",
+      "frage": "Ordne die sechs Bestandteile einer Texterörterung in die richtige Reihenfolge.",
+      "schritte": [
+        "Thematische Hinführung",
+        "Basissatz",
+        "Aufbau und Struktur des Textes",
+        "Inhaltswiedergabe",
+        "Auseinandersetzung mit dem Text",
+        "Schluss"
+      ],
+      "schwierigkeit": 2,
+      "thema": "Aufbau",
+      "abschnitt": "aufbau",
+      "tipp": "Beginne mit der allgemeinen Einführung und ende mit der abschließenden Wertung.",
+      "weg": "Zuerst wird der Leser zum Thema hingeführt. Danach wird der Text vorgestellt, beschrieben und inhaltlich wiedergegeben. Anschließend folgt die Erörterung und zuletzt der Schluss.",
+      "erklaerung": "Die Reihenfolge entspricht dem Aufbau aus der bereitgestellten Übersicht: Hinführung, Basissatz, Struktur, Inhalt, Auseinandersetzung und Schluss."
+    },
+    {
+      "id": "teq03",
+      "typ": "multi",
+      "frage": "Welche Informationen gehören normalerweise in einen Basissatz?",
+      "optionen": [
+        "Titel des Textes",
+        "Name des Autors, falls angegeben",
+        "Erscheinungsdatum, falls angegeben",
+        "Die vollständige eigene Bewertung des Textes",
+        "Textsorte und Thema"
+      ],
+      "richtig": [0, 1, 2, 4],
+      "schwierigkeit": 1,
+      "thema": "Aufbau",
+      "abschnitt": "aufbau",
+      "tipp": "Der Basissatz stellt den Ausgangstext vor.",
+      "weg": "Prüfe, welche Angaben den Text identifizieren und seinen Inhalt einordnen. Eine ausführliche persönliche Bewertung gehört nicht zur Vorstellung des Textes.",
+      "erklaerung": "Titel, Autor, Erscheinungsdatum, Textsorte und Thema sind typische Bestandteile des Basissatzes. Die persönliche Bewertung gehört in die Auseinandersetzung."
+    },
+    {
+      "id": "teq04",
+      "typ": "single",
+      "frage": "Was ist die wichtigste Aufgabe der Inhaltswiedergabe?",
+      "optionen": [
+        "Die Aussagen des Verfassers sachlich und in eigenen Worten wiederzugeben.",
+        "Alle Aussagen des Verfassers zu widerlegen.",
+        "Die eigene Meinung möglichst ausführlich darzustellen.",
+        "Jeden Satz des Ausgangstextes zu zitieren."
+      ],
+      "richtig": [0],
+      "schwierigkeit": 1,
+      "thema": "Inhaltswiedergabe",
+      "abschnitt": "inhaltswiedergabe",
+      "tipp": "In diesem Abschnitt geht es zunächst darum, was im Text steht.",
+      "weg": "Unterscheide zwischen einer neutralen Wiedergabe und einer eigenen Bewertung.",
+      "erklaerung": "Die Inhaltswiedergabe fasst die wichtigsten Aussagen des Textes sachlich und in eigenen Worten zusammen. Eine ausführliche Bewertung erfolgt erst in der Auseinandersetzung."
+    },
+    {
+      "id": "teq05",
+      "typ": "single",
+      "frage": "Welche Zeitform wird bei einer normalen Inhaltswiedergabe verwendet?",
+      "optionen": [
+        "Präteritum",
+        "Perfekt",
+        "Präsens",
+        "Plusquamperfekt"
+      ],
+      "richtig": [2],
+      "schwierigkeit": 1,
+      "thema": "Grammatik",
+      "abschnitt": "grammatik",
+      "tipp": "Die Inhaltswiedergabe beschreibt die Aussagen des Textes unabhängig davon, wann er veröffentlicht wurde.",
+      "weg": "Überlege, welche Zeitform bei sachlichen Zusammenfassungen üblich ist.",
+      "erklaerung": "Die Inhaltswiedergabe wird normalerweise im Präsens geschrieben. Beispiel: Der Autor erklärt, dass das Problem wichtig sei."
+    },
+    {
+      "id": "teq06",
+      "typ": "single",
+      "frage": "Welche Form wird hauptsächlich für die indirekte Rede verwendet?",
+      "optionen": [
+        "Indikativ",
+        "Konjunktiv I",
+        "Imperativ",
+        "Infinitiv"
+      ],
+      "richtig": [1],
+      "schwierigkeit": 1,
+      "thema": "Konjunktiv",
+      "abschnitt": "konjunktiv",
+      "tipp": "Gesucht ist eine Verbform, mit der fremde Aussagen wiedergegeben werden.",
+      "weg": "Unterscheide zwischen der normalen Aussage im Indikativ und der grammatikalischen Form der indirekten Rede.",
+      "erklaerung": "Der Konjunktiv I wird hauptsächlich für die indirekte Rede verwendet. Er zeigt, dass eine fremde Aussage wiedergegeben wird."
+    },
+    {
+      "id": "teq07",
+      "typ": "kurz",
+      "frage": "Bilde den Konjunktiv I der dritten Person Singular von „sein“.",
+      "loesungen": [
+        "sei"
+      ],
+      "schwierigkeit": 1,
+      "thema": "Konjunktiv",
+      "abschnitt": "konjunktiv",
+      "tipp": "Es handelt sich um eine besonders wichtige Form des Hilfsverbs „sein“.",
+      "weg": "Schlage die Konjunktiv-I-Tabelle des Hilfsverbs „sein“ nach beziehungsweise leite die Form aus dem Verbstamm ab.",
+      "erklaerung": "Die richtige Form lautet „sei“. Beispiel: Der Autor erklärt, die Situation sei schwierig."
+    },
+    {
+      "id": "teq08",
+      "typ": "kurz",
+      "frage": "Bilde den Konjunktiv II der ersten Person Singular von „haben“.",
+      "loesungen": [
+        "hätte"
+      ],
+      "schwierigkeit": 1,
+      "thema": "Konjunktiv",
+      "abschnitt": "konjunktiv",
+      "tipp": "Denke an den Umlaut in der Konjunktiv-II-Form.",
+      "weg": "Bilde die Konjunktiv-II-Form des Hilfsverbs „haben“ und achte auf den Umlaut.",
+      "erklaerung": "Die richtige Form lautet „hätte“. Sie wird beispielsweise in einem irrealen Wunsch verwendet: Ich hätte gerne mehr Zeit."
+    },
+    {
+      "id": "teq09",
+      "typ": "single",
+      "frage": "Wann wird der Konjunktiv II in der indirekten Rede als Ersatzform verwendet?",
+      "optionen": [
+        "Wenn der Satz besonders lang ist.",
+        "Wenn der Konjunktiv I mit dem Indikativ übereinstimmt.",
+        "Wenn der Verfasser eine Frage stellt.",
+        "Wenn ein Satz im Futur steht."
+      ],
+      "richtig": [1],
+      "schwierigkeit": 2,
+      "thema": "Konjunktiv",
+      "abschnitt": "konjunktiv",
+      "tipp": "Es geht um die Unterscheidbarkeit der Verbformen.",
+      "weg": "Vergleiche die Formen des Indikativs und des Konjunktivs I. Wenn sie identisch sind, kann der Konjunktiv II die indirekte Rede eindeutiger machen.",
+      "erklaerung": "Der Konjunktiv II dient als Ersatzform, wenn der Konjunktiv I mit dem Indikativ übereinstimmt. Dadurch wird deutlicher, dass es sich um eine fremde Aussage handelt."
+    },
+    {
+      "id": "teq10",
+      "typ": "single",
+      "frage": "Welche Verbform ist eine korrekte würde-Ersatzform?",
+      "optionen": [
+        "Er würde kommen.",
+        "Er würden kommen.",
+        "Er würde kommt.",
+        "Er werden kommen."
+      ],
+      "richtig": [0],
+      "schwierigkeit": 1,
+      "thema": "Konjunktiv",
+      "abschnitt": "konjunktiv",
+      "tipp": "Achte auf die passende Personalform von „werden“ und den Infinitiv.",
+      "weg": "Verwende die Konjunktiv-II-Form von „werden“ und anschließend die Grundform des Vollverbs.",
+      "erklaerung": "Richtig ist „Er würde kommen“. Die Form „würde“ passt zur dritten Person Singular und „kommen“ steht im Infinitiv."
+    },
+    {
+      "id": "teq11",
+      "typ": "single",
+      "frage": "Welcher Satz ist grammatikalisch richtig?",
+      "optionen": [
+        "Der Autor erklärt, dass das Problem sei wichtig.",
+        "Der Autor erklärt, dass das Problem wichtig sei.",
+        "Der Autor erklärt, dass sei das Problem wichtig.",
+        "Der Autor erklärt dass, das Problem wichtig sei."
+      ],
+      "richtig": [1],
+      "schwierigkeit": 2,
+      "thema": "Grammatik",
+      "abschnitt": "grammatik",
+      "tipp": "Achte auf das Komma und die Verbposition im Nebensatz.",
+      "weg": "Nach „dass“ folgt ein Nebensatz. Das konjugierte Verb steht am Ende des Nebensatzes.",
+      "erklaerung": "Richtig ist Antwort 2. Das Komma trennt Haupt- und Nebensatz. Im Nebensatz steht das Verb „sei“ am Ende."
+    },
+    {
+      "id": "teq12",
+      "typ": "single",
+      "frage": "Wie ist ein vollständiges Argument aufgebaut?",
+      "optionen": [
+        "Beispiel, Schluss, Überschrift",
+        "Behauptung, Begründung, Beispiel",
+        "Meinung, Frage, Zitat",
+        "Einleitung, Inhaltsangabe, Schluss"
+      ],
+      "richtig": [1],
+      "schwierigkeit": 1,
+      "thema": "Argumentation",
+      "abschnitt": "argumentation",
+      "tipp": "Ein Argument besteht aus einer Aussage, ihrer Erklärung und einer Veranschaulichung.",
+      "weg": "Überlege, welche drei Elemente dafür sorgen, dass eine Behauptung nachvollziehbar und überzeugend wird.",
+      "erklaerung": "Ein vollständiges Argument besteht aus Behauptung, Begründung und Beispiel. Dadurch wird deutlich, was du behauptest, warum du es behauptest und woran man es erkennen kann."
+    },
+    {
+      "id": "teq13",
+      "typ": "multi",
+      "frage": "Welche Formulierungen eignen sich für eine sachliche Texterörterung?",
+      "optionen": [
+        "Der Verfasser vertritt die Auffassung, dass ...",
+        "Das ist doch totaler Quatsch.",
+        "Ein weiteres Argument dafür ist ...",
+        "Dies lässt sich daran erkennen, dass ...",
+        "Der Autor hat halt irgendwie recht."
+      ],
+      "richtig": [0, 2, 3],
+      "schwierigkeit": 1,
+      "thema": "Schreibstrategien",
+      "abschnitt": "schluss",
+      "tipp": "Achte auf einen sachlichen und angemessenen Ausdruck.",
+      "weg": "Prüfe, welche Formulierungen ohne Umgangssprache auskommen und einen nachvollziehbaren Gedankengang ausdrücken.",
+      "erklaerung": "Die Antworten 1, 3 und 4 sind sachliche Formulierungen. Die anderen Antworten enthalten Umgangssprache oder abwertende Aussagen."
+    },
+    {
+      "id": "teq14",
+      "typ": "single",
+      "frage": "Was sollte im Schluss einer Texterörterung stehen?",
+      "optionen": [
+        "Ein vollständig neues Hauptargument.",
+        "Eine abschließende Wertung, ein Ausblick oder ein Lösungsvorschlag.",
+        "Eine vollständige Wiederholung des Ausgangstextes.",
+        "Eine ausführliche Beschreibung der Textstruktur."
+      ],
+      "richtig": [1],
+      "schwierigkeit": 1,
+      "thema": "Aufbau",
+      "abschnitt": "schluss",
+      "tipp": "Der Schluss soll deine Erörterung abrunden.",
+      "weg": "Überlege, welche Inhalte am Ende eines argumentativen Textes sinnvoll sind.",
+      "erklaerung": "Der Schluss kann eine persönliche Wertung, einen Ausblick, einen Lösungsvorschlag oder einen Rückbezug zur Einleitung enthalten."
+    },
+    {
+      "id": "teq15",
+      "typ": "luecke",
+      "text": "Ein vollständiges Argument besteht aus einer {{1}}, einer {{2}} und einem {{3}}.",
+      "luecken": [
+        [
+          "Behauptung"
+        ],
+        [
+          "Begründung",
+          "Begruendung"
+        ],
+        [
+          "Beispiel"
+        ]
+      ],
+      "frage": "Ergänze die drei Bestandteile eines vollständigen Arguments.",
+      "schwierigkeit": 1,
+      "thema": "Argumentation",
+      "abschnitt": "argumentation",
+      "tipp": "Denke an die Struktur, die aus einer Aussage eine nachvollziehbare Begründung macht.",
+      "weg": "Zuerst wird etwas behauptet. Danach wird erklärt, warum es zutrifft. Abschließend veranschaulicht ein Beispiel die Aussage.",
+      "erklaerung": "Die drei gesuchten Bestandteile sind Behauptung, Begründung und Beispiel."
+    },
+    {
+      "id": "teq16",
+      "typ": "luecke",
+      "text": "Die Inhaltswiedergabe wird normalerweise im {{1}} geschrieben. Für die indirekte Rede verwendet man hauptsächlich den {{2}}.",
+      "luecken": [
+        [
+          "Präsens"
+        ],
+        [
+          "Konjunktiv I",
+          "Konjunktiv 1"
+        ]
+      ],
+      "frage": "Ergänze die passenden grammatikalischen Begriffe.",
+      "schwierigkeit": 2,
+      "thema": "Grammatik",
+      "abschnitt": "grammatik",
+      "tipp": "Es geht um die Zeitform der Zusammenfassung und die Form zur Wiedergabe fremder Aussagen.",
+      "weg": "Die Inhaltswiedergabe beschreibt Aussagen in der Gegenwart. Die indirekte Rede verwendet eine besondere Verbform.",
+      "erklaerung": "Die Inhaltswiedergabe wird im Präsens geschrieben. Für die indirekte Rede verwendet man hauptsächlich den Konjunktiv I."
+    },
+    {
+      "id": "teq17",
+      "typ": "reihenfolge",
+      "frage": "Ordne die Arbeitsschritte beim Erschließen eines Ausgangstextes sinnvoll.",
+      "schritte": [
+        "Den Text vollständig lesen.",
+        "Unbekannte Begriffe klären.",
+        "Wichtige Aussagen und Argumente markieren.",
+        "Randnotizen zu den Textabschnitten machen.",
+        "Die Position des Verfassers herausarbeiten.",
+        "Eigene Argumente und Bewertungen sammeln."
+      ],
+      "schwierigkeit": 2,
+      "thema": "Grundlagen",
+      "abschnitt": "grundlagen",
+      "tipp": "Beginne mit dem Gesamtverständnis des Textes, bevor du eigene Argumente entwickelst.",
+      "weg": "Zuerst musst du den Text verstehen. Anschließend arbeitest du seine Inhalte und Argumentation heraus und entwickelst darauf aufbauend eigene Gedanken.",
+      "erklaerung": "Die Reihenfolge führt vom ersten Lesen über die Analyse bis zur eigenen Auseinandersetzung. So kannst du deine Argumente auf den Text beziehen."
+    },
+    {
+      "id": "teq18",
+      "typ": "single",
+      "frage": "Welche Aussage zur Kommasetzung ist richtig?",
+      "optionen": [
+        "Nebensätze werden grundsätzlich ohne Komma geschrieben.",
+        "Vor einem Nebensatz mit „dass“ steht ein Komma.",
+        "Kommas stehen nur am Ende eines Textes.",
+        "Bei Aufzählungen dürfen keine Kommas stehen."
+      ],
+      "richtig": [1],
+      "schwierigkeit": 1,
+      "thema": "Grammatik",
+      "abschnitt": "grammatik",
+      "tipp": "Denke an die Trennung von Hauptsatz und Nebensatz.",
+      "weg": "Prüfe, welche Aussage der deutschen Kommaregel für Nebensätze entspricht.",
+      "erklaerung": "Vor einem Nebensatz mit „dass“ steht ein Komma. Beispiel: Der Autor erklärt, dass das Thema wichtig sei."
+    }
+  ],
+  "vokabeln": [
+    {
+      "id": "te-vokabeln-grundlagen",
+      "kapitel": "Grundlagen und Aufbau",
+      "beschreibung": "Die wichtigsten Fachbegriffe rund um die Texterörterung.",
+      "karten": [
+        {
+          "vorne": "Texterörterung",
+          "hinten": "Schriftliche Auseinandersetzung mit einem vorgegebenen Text, dessen Aussagen kritisch untersucht und bewertet werden.",
+          "beispiel": "Ein Zeitungsartikel über die Nutzung von Smartphones wird kritisch erörtert."
+        },
+        {
+          "vorne": "Thematische Hinführung",
+          "hinten": "Einleitung in das allgemeine Thema, bevor der konkrete Ausgangstext vorgestellt wird.",
+          "beispiel": "In der heutigen Gesellschaft spielt digitale Kommunikation eine wichtige Rolle."
+        },
+        {
+          "vorne": "Basissatz",
+          "hinten": "Satz zur Vorstellung des Ausgangstextes mit Angaben wie Titel, Autor, Textsorte, Erscheinungsdatum und Thema."
+        },
+        {
+          "vorne": "Textsorte",
+          "hinten": "Bezeichnung für die Art eines Textes, beispielsweise Kommentar, Bericht oder Sachtext."
+        },
+        {
+          "vorne": "Intention",
+          "hinten": "Die Absicht, die ein Verfasser mit seinem Text verfolgt.",
+          "beispiel": "Informieren, überzeugen, kritisieren oder zum Handeln auffordern."
+        },
+        {
+          "vorne": "Inhaltswiedergabe",
+          "hinten": "Sachliche und gekürzte Wiedergabe der wesentlichen Aussagen eines Textes in eigenen Worten."
+        },
+        {
+          "vorne": "Position des Verfassers",
+          "hinten": "Die grundlegende Meinung oder Haltung des Autors zu einem bestimmten Thema."
+        },
+        {
+          "vorne": "Auseinandersetzung",
+          "hinten": "Kritische Beschäftigung mit den Aussagen und Argumenten des Ausgangstextes."
+        },
+        {
+          "vorne": "Schluss",
+          "hinten": "Abschließender Teil einer Texterörterung mit persönlicher Wertung, Ausblick oder Lösungsvorschlag."
+        }
+      ]
+    },
+    {
+      "id": "te-vokabeln-argumentation",
+      "kapitel": "Argumentation",
+      "beschreibung": "Begriffe, die du zum Entwickeln und Bewerten von Argumenten benötigst.",
+      "karten": [
+        {
+          "vorne": "Behauptung",
+          "hinten": "Eine Aussage, die vertreten und anschließend begründet werden muss.",
+          "beispiel": "Schuluniformen stärken die Gemeinschaft."
+        },
+        {
+          "vorne": "Begründung",
+          "hinten": "Erklärung, warum eine Behauptung zutrifft oder überzeugend ist."
+        },
+        {
+          "vorne": "Beispiel",
+          "hinten": "Konkrete Veranschaulichung einer Behauptung und ihrer Begründung."
+        },
+        {
+          "vorne": "Argument",
+          "hinten": "Begründete Aussage, die eine bestimmte Position unterstützt."
+        },
+        {
+          "vorne": "Gegenargument",
+          "hinten": "Ein Argument, das gegen eine bestimmte Behauptung oder Position spricht."
+        },
+        {
+          "vorne": "Zustimmung",
+          "hinten": "Eine Aussage oder Position wird unterstützt und als überzeugend bewertet."
+        },
+        {
+          "vorne": "Widerspruch",
+          "hinten": "Eine Aussage oder Position wird abgelehnt und mit Gegenargumenten hinterfragt."
+        },
+        {
+          "vorne": "Abwägung",
+          "hinten": "Vergleich unterschiedlicher Argumente, um ihre Bedeutung und Überzeugungskraft einzuschätzen."
+        }
+      ]
+    },
+    {
+      "id": "te-vokabeln-grammatik",
+      "kapitel": "Grammatik und Konjunktiv",
+      "beschreibung": "Wichtige grammatikalische Begriffe für die Texterörterung.",
+      "karten": [
+        {
+          "vorne": "Indikativ",
+          "hinten": "Die normale Wirklichkeitsform eines Verbs.",
+          "beispiel": "Er kommt heute."
+        },
+        {
+          "vorne": "Konjunktiv I",
+          "hinten": "Verbform, die besonders zur Wiedergabe fremder Aussagen in der indirekten Rede verwendet wird.",
+          "beispiel": "Er sagt, er komme heute."
+        },
+        {
+          "vorne": "Konjunktiv II",
+          "hinten": "Verbform, die unter anderem als Ersatzform für den Konjunktiv I und für Wünsche oder nicht reale Situationen verwendet wird.",
+          "beispiel": "Er sagt, er käme heute."
+        },
+        {
+          "vorne": "Indirekte Rede",
+          "hinten": "Wiedergabe einer fremden Aussage, ohne sie direkt zu zitieren.",
+          "beispiel": "Sie sagt, sie sei müde."
+        },
+        {
+          "vorne": "würde-Ersatzform",
+          "hinten": "Ersatzform aus der Konjunktiv-II-Form von „werden“ und dem Infinitiv des Vollverbs.",
+          "beispiel": "Er würde kommen."
+        },
+        {
+          "vorne": "Präsens",
+          "hinten": "Zeitform der Gegenwart.",
+          "beispiel": "Der Autor erklärt seine Meinung."
+        },
+        {
+          "vorne": "Nebensatz",
+          "hinten": "Satz, der einem Hauptsatz untergeordnet ist. Das konjugierte Verb steht normalerweise am Ende.",
+          "beispiel": "..., weil das Thema wichtig ist."
+        },
+        {
+          "vorne": "Hauptsatz",
+          "hinten": "Ein selbstständiger Satz, in dem das konjugierte Verb grundsätzlich an zweiter Satzgliedposition steht.",
+          "beispiel": "Der Autor kritisiert die Entwicklung."
+        },
+        {
+          "vorne": "Infinitiv",
+          "hinten": "Grundform eines Verbs.",
+          "beispiel": "kommen, schreiben, lernen."
+        },
+        {
+          "vorne": "Partizip II",
+          "hinten": "Verbform, die unter anderem zur Bildung des Perfekts verwendet wird.",
+          "beispiel": "gekommen, geschrieben, gelernt."
+        }
+      ]
+    }
+  ],
+  "formeln": [
+    {
+      "titel": "Aufbau einer Texterörterung",
+      "formel": "Hinführung → Basissatz → Struktur → Inhaltswiedergabe → Auseinandersetzung → Schluss",
+      "erklaerung": "Die sechs Bestandteile bilden die grundlegende Struktur der Texterörterung."
+    },
+    {
+      "titel": "Vollständiges Argument",
+      "formel": "Behauptung + Begründung + Beispiel",
+      "erklaerung": "Eine Aussage wird aufgestellt, erklärt und durch ein konkretes Beispiel veranschaulicht."
+    },
+    {
+      "titel": "Konjunktiv I Präsens",
+      "formel": "Verbstamm + e, est, e, en, et, en",
+      "erklaerung": "Die Endungen werden an den Verbstamm angehängt. Beispiel: er komme."
+    },
+    {
+      "titel": "Konjunktiv II",
+      "formel": "Präteritumstamm + Konjunktiv-II-Endung",
+      "erklaerung": "Der Konjunktiv II wird vom Präteritum abgeleitet. Bei starken und gemischten Verben kommt häufig ein Umlaut hinzu."
+    },
+    {
+      "titel": "würde-Ersatzform",
+      "formel": "Konjunktiv II von werden + Infinitiv",
+      "erklaerung": "Beispiel: Sie würde lernen."
+    },
+    {
+      "titel": "Vergangenheit im Konjunktiv I",
+      "formel": "Konjunktiv I von haben oder sein + Partizip II",
+      "erklaerung": "Beispiel: Er sagt, er sei angekommen."
+    },
+    {
+      "titel": "Futur im Konjunktiv I",
+      "formel": "Konjunktiv I von werden + Infinitiv",
+      "erklaerung": "Beispiel: Er sagt, er werde kommen."
+    }
+  ],
+  "quellen": [
+    {
+      "titel": "Aufbau einer Texterörterung – bereitgestelltes Bild"
+    },
+    {
+      "titel": "Der Konjunktiv – Fachredaktion Deutsch, deutsch-bw.de, bereitgestelltes PDF"
+    }
+  ]
+}
