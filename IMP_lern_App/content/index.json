@@ -33,5 +33,12 @@
     "titel": "Texterörterung Klasse 10",
     "fach": "Deutsch",
     "thema": "Aufbau, Argumentation, Inhaltswiedergabe, Grammatik und sprachliche Gestaltung sicher beherrschen."
+  },
+  {
+    "datei": "globalisierung-und-weltwirtschaftsregionen.json",
+    "slug": "globalisierung-und-weltwirtschaftsregionen",
+    "titel": "Globalisierung und Weltwirtschaftsregionen",
+    "fach": "Geographie",
+    "thema": "Globalisierung, Welthandel, Triadisierung und wirtschaftliche Analyse"
   }
 ]
