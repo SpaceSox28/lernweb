@@ -1,473 +1,457 @@
+
 {
-  "id": "geokl10c2026",
-  "titel": "Globalisierung und Weltwirtschaftsregionen",
-  "untertitel": "Globalisierung, Welthandel, Triadisierung und wirtschaftliche Analyse",
-  "fach": "Geographie",
-  "icon": "globe",
+  "id": "gkkl10soziale-gerechtigkeit2026",
+  "titel": "Soziale Gerechtigkeit und Sozialversicherung",
+  "untertitel": "Soziale Gerechtigkeit, Sozialversicherung, Rentenreform und Karikaturanalyse",
+  "fach": "Gemeinschaftskunde",
+  "icon": "scale",
   "farbe": "#397A9B",
   "prioritaet": 1,
   "abschnitte": [
     {
-      "id": "globalisierung-grundlagen",
+      "id": "soziale-gerechtigkeit",
       "nr": 1,
-      "titel": "Globalisierung – Grundlagen",
+      "titel": "Dimensionen sozialer Gerechtigkeit",
       "bloecke": [
         {
           "typ": "text",
-          "titel": "Was bedeutet Globalisierung?",
-          "inhalt": "Globalisierung beschreibt die zunehmende weltweite Verflechtung von Menschen, Unternehmen, Staaten und Märkten. Waren, Dienstleistungen, Informationen, Kapital und Menschen bewegen sich über Ländergrenzen hinweg. Dadurch entstehen immer engere wirtschaftliche, politische, kulturelle und gesellschaftliche Beziehungen zwischen verschiedenen Teilen der Welt."
+          "titel": "Was bedeutet soziale Gerechtigkeit?",
+          "inhalt": "Soziale Gerechtigkeit beschreibt die faire Verteilung von Chancen, Möglichkeiten, Rechten, Pflichten und gesellschaftlichen Ressourcen. Sie soll sicherstellen, dass Menschen unabhängig von ihrer sozialen Herkunft angemessene Lebensbedingungen und Entwicklungsmöglichkeiten haben. Dabei gibt es unterschiedliche Vorstellungen davon, was gerecht ist."
         },
         {
           "typ": "ueberschrift",
-          "text": "Ursachen der Globalisierung"
+          "text": "Die wichtigsten Dimensionen sozialer Gerechtigkeit"
         },
         {
-          "typ": "liste",
-          "punkte": [
-            "Technischer Fortschritt: Computer, Internet und digitale Kommunikation ermöglichen einen schnellen Informationsaustausch.",
-            "Verbesserter Transport: Container, Flugzeuge und moderne Logistik machen den weltweiten Warenverkehr schneller und günstiger.",
-            "Politische Entscheidungen: Handelsabkommen und der Abbau von Handelshemmnissen erleichtern den internationalen Handel.",
-            "Internationale Unternehmen: Unternehmen produzieren und verkaufen ihre Waren in vielen verschiedenen Ländern.",
-            "Wirtschaftliche Interessen: Unternehmen suchen neue Absatzmärkte, günstige Produktionsstandorte und Rohstoffe."
-          ]
+          "typ": "text",
+          "titel": "1. Leistungsgerechtigkeit",
+          "inhalt": "Leistungsgerechtigkeit bedeutet, dass Menschen entsprechend ihrer erbrachten Leistung entlohnt oder belohnt werden. Wer mehr leistet, eine höhere Verantwortung übernimmt oder besondere Qualifikationen besitzt, kann entsprechend mehr erhalten. Problematisch ist, dass nicht alle Menschen die gleichen Voraussetzungen haben, um Leistung zu erbringen."
         },
         {
-          "typ": "ueberschrift",
-          "text": "Folgen der Globalisierung"
+          "typ": "text",
+          "titel": "2. Bedarfsgerechtigkeit",
+          "inhalt": "Bedarfsgerechtigkeit bedeutet, dass Menschen entsprechend ihren individuellen Bedürfnissen unterstützt werden. Wer mehr Unterstützung benötigt, soll diese erhalten. Ein Beispiel sind Sozialleistungen für Menschen, die ihren Lebensunterhalt nicht selbst sichern können."
+        },
+        {
+          "typ": "text",
+          "titel": "3. Chancengerechtigkeit",
+          "inhalt": "Chancengerechtigkeit bedeutet, dass alle Menschen möglichst gleiche Ausgangschancen erhalten sollen. Herkunft, Einkommen oder soziale Stellung der Eltern sollen nicht darüber entscheiden, welche Bildungs- und Berufsmöglichkeiten jemand hat. Ein Beispiel ist der Zugang zu Bildung unabhängig vom Einkommen der Eltern."
+        },
+        {
+          "typ": "text",
+          "titel": "4. Verteilungsgerechtigkeit",
+          "inhalt": "Verteilungsgerechtigkeit beschäftigt sich mit der gerechten Verteilung von Einkommen, Vermögen und gesellschaftlichen Ressourcen. Dabei geht es um die Frage, wie große Unterschiede zwischen Menschen begrenzt werden können und welche Verteilung als gerecht gilt."
+        },
+        {
+          "typ": "text",
+          "titel": "5. Generationengerechtigkeit",
+          "inhalt": "Generationengerechtigkeit bedeutet, dass die Interessen verschiedener Generationen berücksichtigt werden. Die heutige Generation soll nicht auf Kosten zukünftiger Generationen leben. Gleichzeitig sollen ältere Menschen angemessen versorgt werden, ohne jüngere Generationen übermäßig zu belasten. Besonders bei der gesetzlichen Rente spielt diese Dimension eine wichtige Rolle."
         },
         {
           "typ": "tabelle",
-          "kopf": [
-            "Chancen",
-            "Risiken"
-          ],
+          "kopf": ["Dimension", "Grundgedanke", "Beispiel"],
           "zeilen": [
-            [
-              "Größere Auswahl an Produkten",
-              "Stärkere Abhängigkeit von anderen Ländern"
-            ],
-            [
-              "Neue Arbeitsplätze in aufstrebenden Ländern",
-              "Schlechte Arbeitsbedingungen in manchen Produktionsstätten"
-            ],
-            [
-              "Wirtschaftliches Wachstum",
-              "Umweltbelastung durch Transport und Produktion"
-            ],
-            [
-              "Austausch von Wissen und Technologien",
-              "Verlagerung von Arbeitsplätzen"
-            ],
-            [
-              "Internationale Zusammenarbeit",
-              "Wachsende wirtschaftliche Ungleichheiten"
-            ]
+            ["Leistungsgerechtigkeit", "Belohnung entsprechend der erbrachten Leistung", "Unterschiedliche Bezahlung je nach Qualifikation und Leistung"],
+            ["Bedarfsgerechtigkeit", "Unterstützung entsprechend dem individuellen Bedarf", "Sozialleistungen für Menschen in finanzieller Not"],
+            ["Chancengerechtigkeit", "Möglichst gleiche Ausgangsmöglichkeiten", "Kostenloser Zugang zu Schulen"],
+            ["Verteilungsgerechtigkeit", "Faire Verteilung von Einkommen und Ressourcen", "Steuerliche Umverteilung"],
+            ["Generationengerechtigkeit", "Berücksichtigung heutiger und zukünftiger Generationen", "Finanzierbares Rentensystem"]
           ]
-        },
-        {
-          "typ": "hinweis",
-          "titel": "Merke",
-          "inhalt": "Globalisierung ist kein ausschließlich positiver oder negativer Prozess. Sie schafft wirtschaftliche Chancen, bringt aber auch soziale und ökologische Probleme mit sich."
-        }
-      ]
-    },
-    {
-      "id": "welthandel",
-      "nr": 2,
-      "titel": "Welthandel und internationale Arbeitsteilung",
-      "bloecke": [
-        {
-          "typ": "text",
-          "titel": "Was ist Welthandel?",
-          "inhalt": "Welthandel bezeichnet den Austausch von Waren und Dienstleistungen zwischen verschiedenen Staaten. Länder importieren Produkte, die sie selbst nicht oder nicht ausreichend herstellen können, und exportieren Produkte, die sie selbst produzieren."
-        },
-        {
-          "typ": "ueberschrift",
-          "text": "Import und Export"
-        },
-        {
-          "typ": "liste",
-          "punkte": [
-            "Import: Ein Land kauft Waren oder Dienstleistungen aus dem Ausland ein.",
-            "Export: Ein Land verkauft Waren oder Dienstleistungen ins Ausland.",
-            "Handelsbilanz: Sie stellt die Exporte und Importe eines Landes gegenüber.",
-            "Handelsüberschuss: Der Wert der Exporte ist größer als der Wert der Importe.",
-            "Handelsdefizit: Der Wert der Importe ist größer als der Wert der Exporte."
-          ]
-        },
-        {
-          "typ": "ueberschrift",
-          "text": "Internationale Arbeitsteilung"
-        },
-        {
-          "typ": "text",
-          "inhalt": "Bei der internationalen Arbeitsteilung werden einzelne Produktionsschritte oder ganze Produktionsbereiche auf verschiedene Länder verteilt. Ein Produkt kann beispielsweise in einem Land entwickelt, in einem zweiten Land hergestellt und in einem dritten Land zusammengesetzt werden. Unternehmen nutzen dabei unterschiedliche Standortvorteile."
-        },
-        {
-          "typ": "liste",
-          "punkte": [
-            "Günstige Löhne können die Produktionskosten senken.",
-            "Rohstoffe sind an bestimmten Standorten besonders gut verfügbar.",
-            "Gut ausgebildete Arbeitskräfte ermöglichen anspruchsvolle Tätigkeiten.",
-            "Eine gute Verkehrsinfrastruktur erleichtert den Transport.",
-            "Große Absatzmärkte bieten Unternehmen viele potenzielle Kunden."
-          ]
-        },
-        {
-          "typ": "hinweis",
-          "titel": "Beispiel",
-          "inhalt": "Ein Smartphone kann in einem Land entwickelt, in mehreren Ländern aus unterschiedlichen Bauteilen hergestellt und schließlich in einem weiteren Land zusammengesetzt werden."
-        },
-        {
-          "typ": "text",
-          "titel": "Globale Lieferketten",
-          "inhalt": "Eine Lieferkette umfasst alle Schritte von der Gewinnung der Rohstoffe über die Herstellung und den Transport bis zum Verkauf eines Produkts. Werden einzelne Teile der Lieferkette unterbrochen, kann dies die gesamte Produktion beeinflussen. Beispiele sind Naturkatastrophen, politische Konflikte oder Transportprobleme."
-        }
-      ]
-    },
-    {
-      "id": "triadisierung",
-      "nr": 3,
-      "titel": "Triadisierung der Weltwirtschaft",
-      "bloecke": [
-        {
-          "typ": "text",
-          "titel": "Was bedeutet Triadisierung?",
-          "inhalt": "Mit Triadisierung wird die starke wirtschaftliche Bedeutung und Verflechtung von drei großen Weltwirtschaftsräumen bezeichnet. Diese sind Nordamerika, Europa und Ostasien. Sie gehören zu den wichtigsten Zentren des Welthandels, der Industrie, der Finanzwirtschaft und der technologischen Entwicklung."
-        },
-        {
-          "typ": "liste",
-          "punkte": [
-            "Nordamerika: Besonders die USA sind ein bedeutender Wirtschafts-, Finanz- und Technologiestandort.",
-            "Europa: Die Europäische Union ist ein wichtiger Wirtschaftsraum mit einem großen Binnenmarkt und bedeutenden Industriestandorten.",
-            "Ostasien: Vor allem China, Japan und Südkorea sind wichtige Industrie-, Handels- und Technologiestandorte."
-          ]
-        },
-        {
-          "typ": "ueberschrift",
-          "text": "Merkmale der drei Wirtschaftsräume"
-        },
-        {
-          "typ": "tabelle",
-          "kopf": [
-            "Wirtschaftsraum",
-            "Bedeutende Merkmale"
-          ],
-          "zeilen": [
-            [
-              "Nordamerika",
-              "Großer Absatzmarkt, bedeutende Finanzzentren, Technologieunternehmen und Rohstoffvorkommen"
-            ],
-            [
-              "Europa",
-              "Starke Industrie, Dienstleistungen, Forschung und enger wirtschaftlicher Austausch"
-            ],
-            [
-              "Ostasien",
-              "Wichtige Produktionsstandorte, Exportwirtschaft und technologische Entwicklung"
-            ]
-          ]
-        },
-        {
-          "typ": "text",
-          "titel": "Bedeutung für die Weltwirtschaft",
-          "inhalt": "Die drei Wirtschaftsräume beeinflussen einen großen Teil der weltweiten Wirtschaftsaktivitäten. Zwischen ihnen bestehen intensive Handels- und Investitionsbeziehungen. Gleichzeitig gewinnen weitere Regionen, beispielsweise Indien und Teile Südostasiens, wirtschaftlich an Bedeutung."
         },
         {
           "typ": "hinweis",
           "titel": "Wichtig für die Klassenarbeit",
-          "inhalt": "Die Triade besteht aus Nordamerika, Europa und Ostasien. Nicht alle Länder dieser Regionen sind gleich wirtschaftlich entwickelt. Die Triadisierung beschreibt die Konzentration wirtschaftlicher Bedeutung auf diese drei großen Räume."
+          "inhalt": "Die verschiedenen Gerechtigkeitsdimensionen können miteinander in Konflikt geraten. Eine hohe Belohnung für Leistung kann beispielsweise zu größeren Einkommensunterschieden führen. Eine starke Umverteilung kann dagegen von manchen als ungerecht gegenüber Menschen empfunden werden, die besonders viel leisten. Du solltest die Dimensionen erklären und anhand von Beispielen unterscheiden können."
         }
       ]
     },
     {
-      "id": "ressourcenausstattung-usa-china",
-      "nr": 4,
-      "titel": "Ressourcenausstattung: USA und China",
+      "id": "sozialversicherung",
+      "nr": 2,
+      "titel": "Die fünf Zweige der deutschen Sozialversicherung",
       "bloecke": [
         {
           "typ": "text",
-          "titel": "Was ist Ressourcenausstattung?",
-          "inhalt": "Die Ressourcenausstattung beschreibt, über welche natürlichen, wirtschaftlichen und menschlichen Ressourcen ein Land verfügt. Dazu gehören Rohstoffe, Energie, Wasser, landwirtschaftliche Flächen, Arbeitskräfte, Wissen, Kapital und Infrastruktur. Diese Faktoren beeinflussen die wirtschaftlichen Möglichkeiten eines Landes."
+          "titel": "Was ist die Sozialversicherung?",
+          "inhalt": "Die deutsche Sozialversicherung ist ein wichtiger Bestandteil des Sozialstaates. Sie schützt Menschen vor bestimmten Lebensrisiken und soll ihre wirtschaftliche Existenz absichern. Arbeitnehmer und Arbeitgeber finanzieren die Sozialversicherung grundsätzlich gemeinsam durch Beiträge. Die Sozialversicherung besteht aus fünf Zweigen."
         },
         {
           "typ": "ueberschrift",
-          "text": "USA"
+          "text": "Die fünf Zweige"
         },
         {
-          "typ": "liste",
-          "punkte": [
-            "Große landwirtschaftlich nutzbare Flächen und bedeutende Agrarproduktion.",
-            "Große Vorkommen an Erdöl, Erdgas und Kohle.",
-            "Gut entwickelte Verkehrs- und digitale Infrastruktur.",
-            "Viele bedeutende Forschungs- und Bildungseinrichtungen.",
-            "Hohe Bedeutung von Dienstleistungen, Technologie und Finanzwirtschaft.",
-            "Großer Binnenmarkt mit hoher Kaufkraft."
-          ]
+          "typ": "text",
+          "titel": "1. Krankenversicherung",
+          "inhalt": "Die gesetzliche Krankenversicherung schützt Versicherte bei Krankheit. Sie übernimmt beispielsweise Kosten für Arztbesuche, Krankenhausaufenthalte, Medikamente und medizinische Behandlungen. Ziel ist es, die Gesundheit zu erhalten, Krankheiten zu behandeln und finanzielle Belastungen durch medizinische Versorgung zu begrenzen."
         },
         {
-          "typ": "ueberschrift",
-          "text": "China"
+          "typ": "text",
+          "titel": "2. Pflegeversicherung",
+          "inhalt": "Die Pflegeversicherung unterstützt Menschen, die aufgrund von Krankheit, Alter oder Behinderung dauerhaft auf Hilfe angewiesen sind. Sie beteiligt sich beispielsweise an den Kosten für ambulante Pflege, Pflegehilfsmittel oder stationäre Pflege. Sie deckt nicht in jedem Fall sämtliche Pflegekosten ab."
         },
         {
-          "typ": "liste",
-          "punkte": [
-            "Große Bevölkerung und umfangreiches Arbeitskräftepotenzial.",
-            "Bedeutende Industrie- und Produktionsstandorte.",
-            "Große Vorkommen verschiedener Rohstoffe, darunter Kohle und seltene Erden.",
-            "Stark ausgebaute Infrastruktur und wichtige Seehäfen.",
-            "Großer Binnenmarkt und zunehmende Bedeutung von Forschung und Technologie.",
-            "Ungleich verteilte Wasserressourcen und regionale Unterschiede."
-          ]
+          "typ": "text",
+          "titel": "3. Rentenversicherung",
+          "inhalt": "Die gesetzliche Rentenversicherung sichert Menschen vor allem im Alter finanziell ab. Sie zahlt Altersrenten und kann außerdem bei Erwerbsminderung oder an Hinterbliebene Leistungen erbringen. Die Beiträge werden überwiegend nach dem Umlageverfahren finanziert."
         },
         {
-          "typ": "ueberschrift",
-          "text": "Vergleich USA und China"
+          "typ": "text",
+          "titel": "4. Arbeitslosenversicherung",
+          "inhalt": "Die Arbeitslosenversicherung schützt Arbeitnehmer vor den finanziellen Folgen von Arbeitslosigkeit. Sie finanziert unter bestimmten Voraussetzungen Arbeitslosengeld und unterstützt Menschen bei der Suche nach einer neuen Beschäftigung. Außerdem werden Maßnahmen zur beruflichen Weiterbildung und Vermittlung unterstützt."
+        },
+        {
+          "typ": "text",
+          "titel": "5. Unfallversicherung",
+          "inhalt": "Die gesetzliche Unfallversicherung schützt Beschäftigte bei Arbeitsunfällen, Wegeunfällen und Berufskrankheiten. Sie übernimmt unter anderem Kosten für medizinische Behandlung, Rehabilitation und gegebenenfalls Rentenleistungen. Die Beiträge werden grundsätzlich von den Arbeitgebern getragen."
         },
         {
           "typ": "tabelle",
-          "kopf": [
-            "Bereich",
-            "USA",
-            "China"
-          ],
+          "kopf": ["Zweig", "Wovor schützt er?", "Beispiel"],
           "zeilen": [
-            [
-              "Bevölkerung",
-              "Große Bevölkerung, aber deutlich kleiner als China",
-              "Sehr große Bevölkerung"
-            ],
-            [
-              "Landwirtschaft",
-              "Sehr leistungsfähige und exportorientierte Landwirtschaft",
-              "Große Agrarproduktion, aber begrenzte Anbauflächen pro Einwohner"
-            ],
-            [
-              "Rohstoffe",
-              "Große Vorkommen an Erdöl, Erdgas und Kohle",
-              "Große Kohlevorkommen und wichtige Vorkommen seltener Erden"
-            ],
-            [
-              "Industrie",
-              "Hoch entwickelte Industrie und Technologie",
-              "Sehr große industrielle Produktionskapazitäten"
-            ],
-            [
-              "Technologie",
-              "Starke Forschung und viele führende Technologieunternehmen",
-              "Stark wachsender Technologie- und Forschungsbereich"
-            ],
-            [
-              "Wasser",
-              "Regional unterschiedliche Wasserverfügbarkeit",
-              "Deutliche regionale Unterschiede und Wasserknappheit in Teilen des Landes"
-            ]
+            ["Krankenversicherung", "Krankheit", "Arztbesuch und Medikamente"],
+            ["Pflegeversicherung", "Pflegebedürftigkeit", "Unterstützung bei häuslicher Pflege"],
+            ["Rentenversicherung", "Alter und Erwerbsminderung", "Monatliche Altersrente"],
+            ["Arbeitslosenversicherung", "Arbeitslosigkeit", "Arbeitslosengeld"],
+            ["Unfallversicherung", "Arbeits- und Wegeunfälle sowie Berufskrankheiten", "Behandlung nach einem Arbeitsunfall"]
           ]
         },
         {
           "typ": "hinweis",
-          "titel": "Vergleich richtig durchführen",
-          "inhalt": "Bei einem Vergleich solltest du beide Länder anhand derselben Kriterien untersuchen. Nenne Gemeinsamkeiten und Unterschiede und erkläre anschließend, welche wirtschaftlichen Folgen sich daraus ergeben."
+          "titel": "Merksatz",
+          "inhalt": "Die fünf Zweige sind Krankenversicherung, Pflegeversicherung, Rentenversicherung, Arbeitslosenversicherung und Unfallversicherung. Du solltest zu jedem Zweig das abgesicherte Risiko und mindestens ein Beispiel nennen können."
         }
       ]
     },
     {
-      "id": "swot-analyse",
-      "nr": 5,
-      "titel": "SWOT-Analyse",
+      "id": "prinzipien-sozialversicherung",
+      "nr": 3,
+      "titel": "Prinzipien der Sozialversicherung",
       "bloecke": [
         {
           "typ": "text",
-          "titel": "Was ist eine SWOT-Analyse?",
-          "inhalt": "Eine SWOT-Analyse ist eine Methode, mit der die Situation eines Unternehmens, eines Landes oder eines Wirtschaftsstandortes systematisch untersucht wird. SWOT steht für Strengths, Weaknesses, Opportunities und Threats. Auf Deutsch bedeutet das Stärken, Schwächen, Chancen und Risiken."
+          "titel": "Grundlagen",
+          "inhalt": "Die Sozialversicherung funktioniert nach bestimmten Prinzipien. Diese erklären, wer Beiträge zahlt, wie die Leistungen finanziert werden und warum Menschen auch dann Unterstützung erhalten, wenn sie selbst nur geringe Beiträge gezahlt haben."
+        },
+        {
+          "typ": "text",
+          "titel": "1. Solidaritätsprinzip",
+          "inhalt": "Das Solidaritätsprinzip bedeutet, dass die Versicherten füreinander einstehen. Menschen mit höherem Einkommen zahlen in der gesetzlichen Sozialversicherung grundsätzlich höhere Beiträge als Menschen mit niedrigerem Einkommen. Die Leistungen richten sich dabei nicht immer nach der Höhe der eingezahlten Beiträge. Gesunde unterstützen Kranke und Menschen mit höherem Einkommen tragen zur Finanzierung der Versorgung anderer Versicherter bei."
+        },
+        {
+          "typ": "text",
+          "titel": "2. Äquivalenzprinzip",
+          "inhalt": "Das Äquivalenzprinzip beschreibt den Zusammenhang zwischen den eingezahlten Beiträgen und den späteren Leistungen. Wer mehr einzahlt, erhält unter bestimmten Voraussetzungen auch höhere Leistungen. Besonders deutlich wird dieses Prinzip in der gesetzlichen Rentenversicherung: Die Höhe der späteren Rente hängt unter anderem von den erworbenen Entgeltpunkten ab."
+        },
+        {
+          "typ": "text",
+          "titel": "3. Versicherungsprinzip",
+          "inhalt": "Das Versicherungsprinzip bedeutet, dass Versicherte durch regelmäßige Beiträge gegen bestimmte Risiken abgesichert werden. Tritt ein versichertes Ereignis ein, können sie Leistungen erhalten. Beispiele sind Krankheit, Pflegebedürftigkeit, Arbeitslosigkeit und Alter."
+        },
+        {
+          "typ": "text",
+          "titel": "4. Umlageverfahren",
+          "inhalt": "Beim Umlageverfahren werden die laufenden Einnahmen unmittelbar zur Finanzierung der aktuellen Ausgaben verwendet. Bei der gesetzlichen Rentenversicherung bedeutet das: Die Beiträge der heutigen Beschäftigten finanzieren hauptsächlich die Renten der heutigen Rentner. Die Beschäftigten erwerben dadurch eigene Rentenansprüche für ihre spätere Altersversorgung."
+        },
+        {
+          "typ": "text",
+          "titel": "5. Generationenvertrag",
+          "inhalt": "Der Generationenvertrag ist das Grundprinzip der gegenseitigen Unterstützung zwischen den Generationen. Die jüngere Generation finanziert mit ihren Beiträgen die Renten der älteren Generation. Wenn die heutige jüngere Generation später selbst in Rente geht, soll die dann arbeitende Generation ihre Renten finanzieren."
+        },
+        {
+          "typ": "text",
+          "titel": "6. Solidarische Finanzierung durch Arbeitnehmer und Arbeitgeber",
+          "inhalt": "Bei den meisten Zweigen der Sozialversicherung werden die Beiträge grundsätzlich von Arbeitnehmern und Arbeitgebern gemeinsam getragen. Die gesetzliche Unfallversicherung ist eine wichtige Ausnahme: Ihre Beiträge werden grundsätzlich allein von den Arbeitgebern bezahlt."
         },
         {
           "typ": "tabelle",
-          "kopf": [
-            "Begriff",
-            "Bedeutung",
-            "Leitfrage"
-          ],
+          "kopf": ["Prinzip", "Bedeutung", "Beispiel"],
           "zeilen": [
-            [
-              "Strengths (Stärken)",
-              "Interne Vorteile und positive Eigenschaften",
-              "Was kann der Standort besonders gut?"
-            ],
-            [
-              "Weaknesses (Schwächen)",
-              "Interne Nachteile und Probleme",
-              "Welche Nachteile hat der Standort?"
-            ],
-            [
-              "Opportunities (Chancen)",
-              "Externe Entwicklungen mit positiven Auswirkungen",
-              "Welche Möglichkeiten ergeben sich in Zukunft?"
-            ],
-            [
-              "Threats (Risiken)",
-              "Externe Entwicklungen mit negativen Auswirkungen",
-              "Welche Gefahren könnten entstehen?"
-            ]
+            ["Solidaritätsprinzip", "Versicherte unterstützen sich gegenseitig.", "Menschen mit höherem Einkommen zahlen höhere Beiträge."],
+            ["Äquivalenzprinzip", "Beiträge und Leistungen stehen in einem Zusammenhang.", "Höhere Rentenbeiträge können zu höheren Rentenansprüchen führen."],
+            ["Versicherungsprinzip", "Beiträge sichern gegen bestimmte Lebensrisiken ab.", "Arbeitslosengeld bei erfüllten Voraussetzungen."],
+            ["Umlageverfahren", "Aktuelle Einnahmen finanzieren aktuelle Ausgaben.", "Beschäftigte finanzieren die heutigen Renten."],
+            ["Generationenvertrag", "Jüngere und ältere Generationen unterstützen sich gegenseitig.", "Die arbeitende Generation finanziert die Renten der älteren Generation."]
           ]
+        },
+        {
+          "typ": "hinweis",
+          "titel": "Unterscheidung",
+          "inhalt": "Solidaritätsprinzip und Äquivalenzprinzip beschreiben unterschiedliche Vorstellungen: Beim Solidaritätsprinzip steht die gegenseitige Unterstützung im Vordergrund. Beim Äquivalenzprinzip ist der Zusammenhang zwischen Beitrag und Leistung besonders wichtig. Die gesetzliche Sozialversicherung verbindet diese Prinzipien je nach Versicherungszweig unterschiedlich."
+        }
+      ]
+    },
+    {
+      "id": "rentenreform-probleme",
+      "nr": 4,
+      "titel": "Probleme der Rentenreform",
+      "bloecke": [
+        {
+          "typ": "text",
+          "titel": "Wie funktioniert die gesetzliche Rente?",
+          "inhalt": "Die gesetzliche Rentenversicherung in Deutschland wird überwiegend durch das Umlageverfahren finanziert. Die Beiträge der aktuell Beschäftigten werden hauptsächlich verwendet, um die Renten der heutigen Rentner zu bezahlen. Dieses System funktioniert besonders gut, wenn ausreichend viele Menschen arbeiten und Beiträge einzahlen. Veränderungen in der Bevölkerungsstruktur können das System deshalb unter Druck setzen."
         },
         {
           "typ": "ueberschrift",
-          "text": "Interne und externe Faktoren"
+          "text": "Die wichtigsten Probleme"
         },
         {
-          "typ": "liste",
-          "punkte": [
-            "Stärken und Schwächen sind interne Faktoren. Sie beschreiben Eigenschaften des untersuchten Landes oder Standortes.",
-            "Chancen und Risiken sind externe Faktoren. Sie entstehen durch Entwicklungen und Einflüsse außerhalb des untersuchten Landes oder Standortes."
-          ]
+          "typ": "text",
+          "titel": "1. Demografischer Wandel",
+          "inhalt": "Die Bevölkerung wird im Durchschnitt älter. Gleichzeitig erreichen geburtenstarke Jahrgänge das Rentenalter, während vergleichsweise kleinere Jahrgänge in das Berufsleben eintreten. Dadurch müssen immer weniger Beitragszahler für immer mehr Rentner aufkommen."
+        },
+        {
+          "typ": "text",
+          "titel": "2. Steigende Lebenserwartung",
+          "inhalt": "Menschen leben im Durchschnitt länger und beziehen dadurch häufig über einen längeren Zeitraum Rente. Das erhöht die Gesamtausgaben der Rentenversicherung. Gleichzeitig verbringen Menschen einen größeren Teil ihres Lebens im Ruhestand."
+        },
+        {
+          "typ": "text",
+          "titel": "3. Verhältnis zwischen Beitragszahlern und Rentnern",
+          "inhalt": "Wenn die Zahl der Rentner im Verhältnis zur Zahl der Beschäftigten steigt, muss die Finanzierung angepasst werden. Mögliche Folgen sind steigende Beitragssätze, höhere staatliche Zuschüsse, ein niedrigeres Rentenniveau oder Veränderungen beim Renteneintrittsalter."
+        },
+        {
+          "typ": "text",
+          "titel": "4. Generationengerechtigkeit",
+          "inhalt": "Eine Rentenreform muss die Interessen verschiedener Generationen berücksichtigen. Ältere Menschen benötigen eine ausreichende Altersversorgung. Jüngere Menschen müssen gleichzeitig die Beiträge finanzieren und sollen nicht übermäßig belastet werden. Es entsteht ein Konflikt zwischen der Sicherung heutiger Renten und der finanziellen Belastung zukünftiger Generationen."
+        },
+        {
+          "typ": "text",
+          "titel": "5. Altersarmut",
+          "inhalt": "Menschen, die während ihres Berufslebens wenig verdient, lange nicht gearbeitet oder nur wenige Rentenbeiträge gezahlt haben, erhalten häufig eine niedrige Rente. Dadurch kann Altersarmut entstehen. Besonders betroffen sein können Menschen mit unterbrochenen Erwerbsbiografien, langjähriger Teilzeitarbeit oder niedrigen Löhnen."
+        },
+        {
+          "typ": "text",
+          "titel": "6. Finanzierung und Rentenniveau",
+          "inhalt": "Das Rentenniveau beschreibt das Verhältnis einer standardisierten Rente zum durchschnittlichen Arbeitsentgelt. Es ist nicht mit der individuellen Rentenhöhe gleichzusetzen. Eine Reform muss klären, wie die Renten ausreichend hoch bleiben können, ohne dass die Beiträge und die Belastung des Staatshaushalts zu stark steigen."
         },
         {
           "typ": "ueberschrift",
-          "text": "Beispiel: SWOT-Analyse eines Industriestandortes"
+          "text": "Mögliche Lösungsansätze"
         },
         {
           "typ": "tabelle",
-          "kopf": [
-            "Stärken",
-            "Schwächen"
-          ],
+          "kopf": ["Maßnahme", "Möglicher Vorteil", "Möglicher Nachteil"],
           "zeilen": [
-            [
-              "Gut ausgebaute Infrastruktur",
-              "Hohe Produktionskosten"
-            ],
-            [
-              "Gut ausgebildete Fachkräfte",
-              "Fachkräftemangel in bestimmten Bereichen"
-            ],
-            [
-              "Nähe zu Absatzmärkten",
-              "Hohe Abhängigkeit von Rohstoffimporten"
-            ]
+            ["Höhere Beiträge", "Mehr Einnahmen für die Rentenversicherung", "Höhere Belastung für Beschäftigte und Arbeitgeber"],
+            ["Höhere staatliche Zuschüsse", "Entlastung der Beitragszahler", "Belastung des Staatshaushalts und möglicher Bedarf an höheren Steuern"],
+            ["Höheres Renteneintrittsalter", "Längere Beitragszeiten und kürzere Rentenbezugsdauer", "Belastung für Menschen in körperlich anstrengenden Berufen"],
+            ["Mehr Erwerbstätigkeit", "Mehr Beitragszahler und Einnahmen", "Benötigt passende Arbeitsplätze und bessere Rahmenbedingungen"],
+            ["Zuwanderung von Arbeitskräften", "Kann die Zahl der Beitragszahler erhöhen", "Integration in den Arbeitsmarkt und Qualifikation sind entscheidend"],
+            ["Kapitalgedeckte Altersvorsorge", "Zusätzliche Finanzierung über Kapitalanlagen", "Abhängigkeit von Kapitalmarktentwicklung und Anlagerisiken"]
           ]
         },
         {
+          "typ": "text",
+          "titel": "Das Spannungsfeld der Rentenpolitik",
+          "inhalt": "Die Rentenpolitik muss mehrere Ziele miteinander verbinden: ausreichende Renten, bezahlbare Beiträge, finanzielle Stabilität und Generationengerechtigkeit. Maßnahmen, die einer Generation helfen, können andere Generationen stärker belasten. Deshalb gibt es unterschiedliche politische Vorschläge und Interessen."
+        },
+        {
+          "typ": "hinweis",
+          "titel": "Typische Klassenarbeitsfrage",
+          "inhalt": "Erläutere, warum der demografische Wandel die gesetzliche Rentenversicherung belastet. Verwende dabei die Begriffe Umlageverfahren, Beitragszahler, Rentner und Generationenvertrag."
+        }
+      ]
+    },
+    {
+      "id": "aktuelle-rentenfrage",
+      "nr": 5,
+      "titel": "Aktuelle Frage zur Rente – Stand Dezember 2026",
+      "bloecke": [
+        {
+          "typ": "text",
+          "titel": "Warum wird aktuell über eine Rentenreform diskutiert?",
+          "inhalt": "Die gesetzliche Rentenversicherung steht wegen des demografischen Wandels und der langfristigen Finanzierung unter Druck. Die Bundesregierung arbeitet deshalb an einer umfassenden Reform der Altersvorsorge. Ziel ist es, die gesetzliche Rente langfristig zu stabilisieren und die Altersversorgung weiterzuentwickeln."
+        },
+        {
+          "typ": "text",
+          "titel": "Aktueller politischer Stand",
+          "inhalt": "Stand 20. Dezember 2026: Die geplante große Rentenreform soll nach Angaben der Bundesregierung erst 2027 als Gesamtpaket ins Kabinett eingebracht werden. Der ursprünglich angestrebte Beschluss vor Weihnachten 2026 wurde verschoben. Ein Kabinettsbeschluss wäre noch nicht gleichbedeutend mit einem endgültig verabschiedeten Gesetz. Die Vorschläge müssen noch das Gesetzgebungsverfahren durchlaufen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Wichtige diskutierte Reformideen"
+        },
+        {
+          "typ": "text",
+          "titel": "1. Kapitalgedeckte Rentenkomponente",
+          "inhalt": "Die gesetzliche Rente soll durch eine zusätzliche kapitalgedeckte Komponente ergänzt werden. Dabei sollen zusätzliche Beiträge in einem Fonds am Kapitalmarkt angelegt werden. Die Erträge aus den Anlagen könnten später zusätzliche Rentenleistungen ermöglichen. Die geplante Kapitalrente soll nach den aktuellen Plänen am 1. Januar 2028 starten. Die konkrete gesetzliche Ausgestaltung ist zum Stichtag noch nicht abgeschlossen."
+        },
+        {
+          "typ": "text",
+          "titel": "2. Renteneintrittsalter",
+          "inhalt": "Diskutiert wird, ob das Renteneintrittsalter langfristig stärker an die steigende Lebenserwartung angepasst werden soll. Eine spätere Verrentung könnte die Finanzlage der Rentenversicherung entlasten. Kritiker weisen darauf hin, dass nicht alle Menschen bis zu einem höheren Alter arbeiten können, beispielsweise aufgrund körperlich anstrengender Berufe oder gesundheitlicher Belastungen."
+        },
+        {
+          "typ": "text",
+          "titel": "3. Abschlagsfreie Rente nach 45 Versicherungsjahren",
+          "inhalt": "Für besonders langjährig Versicherte gibt es die Möglichkeit, nach mindestens 45 Versicherungsjahren früher ohne Abschläge in Rente zu gehen. Im Rahmen der geplanten Reform werden Einschränkungen dieser Möglichkeit diskutiert. Nach den Ende 2026 bekannt gewordenen Eckpunkten soll der abschlagsfreie Renteneintritt künftig nur noch ein Jahr statt bisher zwei Jahre vor der jeweiligen Regelaltersgrenze möglich sein. Die endgültige gesetzliche Regelung steht noch aus."
+        },
+        {
+          "typ": "text",
+          "titel": "4. Generationengerechtigkeit",
+          "inhalt": "Eine zentrale Frage lautet, wie die Renten für heutige und zukünftige Generationen finanziert werden können. Eine Sicherung der Renten kann höhere Beiträge oder staatliche Zuschüsse erforderlich machen. Diese Kosten müssen auch von jüngeren Menschen und zukünftigen Beitragszahlern getragen werden."
+        },
+        {
           "typ": "tabelle",
-          "kopf": [
-            "Chancen",
-            "Risiken"
-          ],
+          "kopf": ["Diskussionspunkt", "Mögliches Ziel", "Möglicher Konflikt"],
           "zeilen": [
-            [
-              "Neue Technologien und Innovationen",
-              "Internationale Konkurrenz"
-            ],
-            [
-              "Wachsende Nachfrage nach bestimmten Produkten",
-              "Steigende Energiepreise"
-            ],
-            [
-              "Neue Handelsabkommen",
-              "Politische Konflikte und Lieferkettenprobleme"
-            ]
+            ["Kapitalgedeckte Rente", "Zusätzliche Altersvorsorge aufbauen", "Anlagerisiken und zusätzliche Beiträge"],
+            ["Späterer Renteneintritt", "Finanzierung stabilisieren", "Längere Arbeitszeit und Belastung älterer Beschäftigter"],
+            ["Änderung der Rente nach 45 Versicherungsjahren", "Ausgaben begrenzen und Arbeitszeiten berücksichtigen", "Nachteile für besonders langjährig Beschäftigte"],
+            ["Sicherung des Rentenniveaus", "Lebensstandard im Alter schützen", "Höhere Kosten für Beitragszahler und Staat"]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "titel": "Achtung: Vorschläge sind noch kein geltendes Recht",
+          "inhalt": "Die genannten Reformideen beschreiben den politischen Diskussions- und Planungsstand vom 20. Dezember 2026. Sie dürfen nicht mit bereits geltenden gesetzlichen Regelungen verwechselt werden. Für die Klassenarbeit ist es wichtig, zwischen bestehenden Regeln, politischen Vorschlägen und möglichen Folgen zu unterscheiden."
+        },
+        {
+          "typ": "text",
+          "titel": "Aktuelle politische Streitfrage",
+          "inhalt": "Wie kann die gesetzliche Rente langfristig finanziert werden, ohne ältere Menschen finanziell zu überfordern und jüngere Generationen zu stark zu belasten? Diese Frage betrifft die Generationengerechtigkeit und die soziale Gerechtigkeit insgesamt."
+        },
+        {
+          "typ": "text",
+          "titel": "Diskussionsaufgabe",
+          "inhalt": "Sollte das Renteneintrittsalter an die steigende Lebenserwartung angepasst werden? Untersuche mögliche Vorteile und Nachteile für Rentner, Beschäftigte, Arbeitgeber und den Staat. Formuliere anschließend eine sachlich begründete Position."
+        }
+      ]
+    },
+    {
+      "id": "karikaturanalyse",
+      "nr": 6,
+      "titel": "Methodenschwerpunkt: Karikaturanalyse",
+      "bloecke": [
+        {
+          "typ": "text",
+          "titel": "Was ist eine Karikatur?",
+          "inhalt": "Eine Karikatur ist eine bewusst übertriebene oder vereinfachte Darstellung einer Person, Situation oder gesellschaftlichen Entwicklung. Sie soll auf Probleme aufmerksam machen, Kritik üben oder zum Nachdenken anregen. In der Politik werden Karikaturen häufig verwendet, um politische Entscheidungen, gesellschaftliche Konflikte oder Missstände darzustellen."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Die drei Schritte einer Karikaturanalyse"
+        },
+        {
+          "typ": "schritte",
+          "titel": "1. Beschreibung",
+          "schritte": [
+            "Beschreibe zunächst sachlich, was auf der Karikatur zu sehen ist.",
+            "Nenne die dargestellten Personen, Gegenstände und Symbole.",
+            "Beschreibe auffällige Größenverhältnisse, Übertreibungen und die räumliche Anordnung.",
+            "Lies vorhandene Texte, Sprechblasen oder Beschriftungen.",
+            "Deute die Karikatur in diesem Schritt noch nicht."
           ]
         },
         {
           "typ": "schritte",
-          "titel": "Vorgehen bei einer SWOT-Analyse",
+          "titel": "2. Analyse und Deutung",
           "schritte": [
-            "Untersuchungsgegenstand festlegen: Welches Land oder welcher Standort wird untersucht?",
-            "Stärken sammeln: Welche internen Vorteile besitzt der Standort?",
-            "Schwächen sammeln: Welche internen Nachteile bestehen?",
-            "Chancen untersuchen: Welche äußeren Entwicklungen können Vorteile bringen?",
-            "Risiken untersuchen: Welche äußeren Entwicklungen können Nachteile verursachen?",
-            "Ergebnis bewerten: Welche Faktoren sind besonders wichtig und welche Folgen ergeben sich daraus?"
+            "Erkläre die Bedeutung der dargestellten Symbole und Übertreibungen.",
+            "Ordne die Karikatur einem politischen oder gesellschaftlichen Thema zu.",
+            "Erkläre, welche Kritik der Zeichner ausdrücken möchte.",
+            "Untersuche, welche Personen oder Gruppen kritisiert werden.",
+            "Stelle den Zusammenhang zu politischen oder gesellschaftlichen Problemen her."
           ]
+        },
+        {
+          "typ": "schritte",
+          "titel": "3. Bewertung",
+          "schritte": [
+            "Untersuche, ob die Kritik nachvollziehbar und sachlich begründet ist.",
+            "Prüfe, ob die Karikatur wichtige Aspekte berücksichtigt oder etwas einseitig darstellt.",
+            "Beziehe dein Wissen zum Thema ein.",
+            "Formuliere ein begründetes eigenes Urteil."
+          ]
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Formulierungshilfen"
+        },
+        {
+          "typ": "liste",
+          "punkte": [
+            "Beschreibung: „Auf der Karikatur ist ... zu sehen.“",
+            "Beschreibung: „Im Vordergrund befindet sich ...“",
+            "Beschreibung: „Auffällig ist, dass ...“",
+            "Deutung: „Das Symbol könnte für ... stehen.“",
+            "Deutung: „Der Zeichner kritisiert damit ...“",
+            "Deutung: „Die Übertreibung verdeutlicht ...“",
+            "Bewertung: „Die Kritik ist nachvollziehbar, weil ...“",
+            "Bewertung: „Allerdings berücksichtigt die Karikatur nicht ...“",
+            "Bewertung: „Insgesamt lässt sich die Aussage der Karikatur so bewerten, dass ...“"
+          ]
+        },
+        {
+          "typ": "text",
+          "titel": "Beispiel: Karikatur zur Rentenversicherung",
+          "inhalt": "Stell dir eine Karikatur vor, in der drei ältere Menschen auf einer Bank sitzen. Hinter ihnen steht eine immer größer werdende Gruppe von Rentnern. Vor der Bank schieben zwei junge Arbeitnehmer einen schweren Wagen mit der Aufschrift „Rentenbeiträge“. Der Wagen droht unter der Last zusammenzubrechen. Die Karikatur stellt das Verhältnis zwischen Beitragszahlern und Rentnern überspitzt dar."
+        },
+        {
+          "typ": "ueberschrift",
+          "text": "Beispielhafte Deutung"
+        },
+        {
+          "typ": "text",
+          "titel": "Beschreibung",
+          "inhalt": "Die Karikatur zeigt ältere Menschen auf einer Bank und zwei junge Arbeitnehmer, die einen schweren Wagen mit der Aufschrift Rentenbeiträge schieben. Im Hintergrund wird die Gruppe der Rentner immer größer dargestellt."
+        },
+        {
+          "typ": "text",
+          "titel": "Analyse",
+          "inhalt": "Der Wagen symbolisiert die finanzielle Belastung der Beitragszahler. Die größer werdende Gruppe älterer Menschen steht für den demografischen Wandel. Die wenigen jungen Arbeitnehmer verdeutlichen, dass vergleichsweise weniger Beitragszahler für immer mehr Rentner aufkommen müssen. Der Zeichner kritisiert damit die langfristigen Probleme des Umlageverfahrens."
+        },
+        {
+          "typ": "text",
+          "titel": "Bewertung",
+          "inhalt": "Die Karikatur macht das Problem des demografischen Wandels verständlich. Allerdings vereinfacht sie die tatsächliche Situation, da auch Faktoren wie Löhne, Beschäftigung, Zuwanderung und staatliche Zuschüsse die Finanzierung beeinflussen."
         },
         {
           "typ": "hinweis",
           "titel": "Häufiger Fehler",
-          "inhalt": "Verwechsle interne und externe Faktoren nicht. Ein Rohstoffvorkommen im Land ist beispielsweise eine Stärke. Eine steigende weltweite Nachfrage nach diesem Rohstoff kann dagegen eine Chance sein."
-        }
-      ]
-    },
-    {
-      "id": "analysespinne",
-      "nr": 6,
-      "titel": "Analysespinnen",
-      "bloecke": [
-        {
-          "typ": "text",
-          "titel": "Was ist eine Analysespinne?",
-          "inhalt": "Eine Analysespinne ist eine grafische Darstellung, mit der mehrere Kriterien eines Landes oder Standortes miteinander verglichen werden. Die Kriterien werden auf verschiedenen Achsen dargestellt. Durch die Bewertung der einzelnen Kriterien entsteht eine Form, die einen schnellen Überblick ermöglicht."
-        },
-        {
-          "typ": "ueberschrift",
-          "text": "Mögliche Bewertungskriterien"
-        },
-        {
-          "typ": "liste",
-          "punkte": [
-            "Infrastruktur",
-            "Rohstoffverfügbarkeit",
-            "Arbeitskräfte",
-            "Technologie und Forschung",
-            "Absatzmarkt",
-            "Politische Stabilität",
-            "Umweltbedingungen"
-          ]
-        },
-        {
-          "typ": "schritte",
-          "titel": "Eine Analysespinne erstellen",
-          "schritte": [
-            "Die zu vergleichenden Länder oder Standorte festlegen.",
-            "Passende Kriterien auswählen.",
-            "Für jedes Kriterium eine einheitliche Bewertungsskala festlegen, beispielsweise von 1 bis 5.",
-            "Jedes Land anhand der gleichen Kriterien bewerten.",
-            "Die Werte auf den Achsen der Analysespinne eintragen.",
-            "Die Punkte verbinden und die Ergebnisse vergleichen.",
-            "Unterschiede erklären und eine begründete Bewertung formulieren."
-          ]
-        },
-        {
-          "typ": "hinweis",
-          "titel": "Wichtig",
-          "inhalt": "Bei einer Analysespinne müssen alle untersuchten Länder anhand derselben Kriterien und derselben Skala bewertet werden. Die Werte sollten nachvollziehbar begründet werden."
-        },
-        {
-          "typ": "text",
-          "titel": "Eine Analysespinne auswerten",
-          "inhalt": "Beschreibe zunächst, welche Kriterien dargestellt werden und welches Land bei welchen Kriterien hohe oder niedrige Werte erreicht. Vergleiche anschließend die Länder miteinander. Erkläre mögliche Ursachen für die Unterschiede und formuliere abschließend ein begründetes Fazit."
+          "inhalt": "Beschreibe nicht sofort, was die Karikatur deiner Meinung nach bedeutet. Beginne mit einer sachlichen Beschreibung. Erst danach erklärst du Symbole, Kritik und Aussage. Am Ende folgt deine begründete Bewertung."
         }
       ]
     },
     {
       "id": "gesamtwiederholung",
       "nr": 7,
-      "titel": "Gesamtwiederholung und Prüfungsvorbereitung",
+      "titel": "Gesamtwiederholung und Klassenarbeitsvorbereitung",
       "bloecke": [
         {
           "typ": "text",
           "titel": "Die wichtigsten Zusammenhänge",
-          "inhalt": "Die Globalisierung führt zu einer zunehmenden weltweiten Verflechtung. Der Welthandel und die internationale Arbeitsteilung ermöglichen es Unternehmen, weltweit zu produzieren und zu handeln. Die drei großen Wirtschaftsräume Nordamerika, Europa und Ostasien prägen die Weltwirtschaft besonders stark. Die Ressourcenausstattung beeinflusst die wirtschaftlichen Möglichkeiten einzelner Länder. Mit SWOT-Analysen und Analysespinnen können Standorte systematisch untersucht und verglichen werden."
+          "inhalt": "Soziale Gerechtigkeit beschäftigt sich mit der fairen Verteilung von Chancen, Leistungen und Ressourcen. Der Sozialstaat unterstützt Menschen bei verschiedenen Lebensrisiken. Die fünf Zweige der Sozialversicherung sichern Krankheit, Pflegebedürftigkeit, Alter, Arbeitslosigkeit und Arbeitsunfälle ab. Die Finanzierung beruht auf unterschiedlichen Prinzipien, insbesondere Solidarität und Äquivalenz. Die gesetzliche Rentenversicherung wird überwiegend durch das Umlageverfahren finanziert. Der demografische Wandel erschwert diese Finanzierung und führt zu politischen Diskussionen über Rentenreformen und Generationengerechtigkeit."
         },
         {
           "typ": "checkliste",
           "titel": "Das solltest du beherrschen",
           "punkte": [
-            "Ich kann Globalisierung erklären und Ursachen nennen.",
-            "Ich kann Chancen und Risiken der Globalisierung unterscheiden.",
-            "Ich kann Import und Export erklären.",
-            "Ich kann einen Handelsüberschuss und ein Handelsdefizit unterscheiden.",
-            "Ich kann internationale Arbeitsteilung und globale Lieferketten erklären.",
-            "Ich kann die drei Wirtschaftsräume der Triade nennen.",
-            "Ich kann die Ressourcenausstattung der USA und Chinas vergleichen.",
-            "Ich kann eine SWOT-Analyse durchführen.",
-            "Ich kann interne und externe Faktoren unterscheiden.",
-            "Ich kann eine Analysespinne erstellen und auswerten."
+            "Ich kann soziale Gerechtigkeit erklären.",
+            "Ich kann Leistungsgerechtigkeit erklären und ein Beispiel nennen.",
+            "Ich kann Bedarfsgerechtigkeit erklären und ein Beispiel nennen.",
+            "Ich kann Chancen-, Verteilungs- und Generationengerechtigkeit unterscheiden.",
+            "Ich kann die fünf Zweige der Sozialversicherung nennen.",
+            "Ich kann erklären, welches Risiko jeder Versicherungszweig absichert.",
+            "Ich kann das Solidaritätsprinzip erklären.",
+            "Ich kann das Äquivalenzprinzip erklären.",
+            "Ich kann das Versicherungsprinzip erklären.",
+            "Ich kann das Umlageverfahren erklären.",
+            "Ich kann den Generationenvertrag erklären.",
+            "Ich kann die Probleme des demografischen Wandels erläutern.",
+            "Ich kann erklären, warum die Rentenversicherung finanziell unter Druck gerät.",
+            "Ich kann mögliche Lösungsansätze der Rentenreform mit Vor- und Nachteilen erklären.",
+            "Ich kann zwischen geltendem Rentenrecht und geplanten Reformvorschlägen unterscheiden.",
+            "Ich kann eine Karikatur sachlich beschreiben.",
+            "Ich kann Symbole und Übertreibungen deuten.",
+            "Ich kann die Aussage und Kritik einer Karikatur erklären.",
+            "Ich kann eine Karikatur begründet bewerten."
           ]
         },
         {
           "typ": "hinweis",
           "titel": "Tipp für die Klassenarbeit",
-          "inhalt": "Bei Vergleichs- und Analyseaufgaben solltest du nicht nur Informationen aufzählen. Beschreibe Gemeinsamkeiten und Unterschiede, erkläre Ursachen und leite daraus wirtschaftliche Folgen ab. Begründe deine Aussagen möglichst mit konkreten Beispielen."
+          "inhalt": "Lerne nicht nur Definitionen auswendig. Du solltest die Prinzipien anhand von Beispielen erklären und gesellschaftliche Probleme mit ihren Ursachen und Folgen verbinden können. Bei einer Karikatur ist die klare Trennung zwischen Beschreibung, Analyse und Bewertung besonders wichtig."
         }
       ]
     }
@@ -476,654 +460,699 @@
     {
       "id": "frage-01",
       "typ": "single",
-      "frage": "Was beschreibt der Begriff Globalisierung?",
-      "thema": "Globalisierung",
-      "abschnitt": "globalisierung-grundlagen",
+      "frage": "Was bedeutet soziale Gerechtigkeit?",
+      "thema": "Soziale Gerechtigkeit",
+      "abschnitt": "soziale-gerechtigkeit",
       "schwierigkeit": 1,
       "optionen": [
-        "Die zunehmende weltweite Verflechtung von Staaten, Menschen und Märkten",
-        "Die vollständige Abschaffung aller Staaten",
-        "Die ausschließliche Produktion innerhalb eines Landes",
-        "Die Verringerung des internationalen Handels"
+        "Alle Menschen müssen exakt das gleiche Einkommen haben.",
+        "Chancen, Möglichkeiten und Ressourcen sollen fair verteilt werden.",
+        "Nur Menschen mit hoher Leistung sollen Unterstützung erhalten.",
+        "Der Staat darf keine Sozialleistungen anbieten."
       ],
-      "richtig": 0,
-      "tipp": "Denke an weltweite wirtschaftliche, politische und gesellschaftliche Beziehungen.",
-      "weg": "Überprüfe, welche Antwort die zunehmende Verbindung verschiedener Länder und Märkte beschreibt.",
-      "erklaerung": "Globalisierung bedeutet, dass Länder, Unternehmen und Menschen weltweit immer stärker miteinander verbunden sind."
+      "richtig": 1,
+      "tipp": "Denke an faire Chancen und Lebensbedingungen.",
+      "weg": "Suche die Antwort, die mehrere Bereiche gesellschaftlicher Fairness umfasst.",
+      "erklaerung": "Soziale Gerechtigkeit beschäftigt sich mit der fairen Verteilung von Chancen, Möglichkeiten, Rechten und Ressourcen."
     },
     {
       "id": "frage-02",
-      "typ": "multi",
-      "frage": "Welche Faktoren fördern die Globalisierung?",
-      "thema": "Globalisierung",
-      "abschnitt": "globalisierung-grundlagen",
-      "schwierigkeit": 2,
+      "typ": "single",
+      "frage": "Welche Aussage beschreibt Leistungsgerechtigkeit?",
+      "thema": "Soziale Gerechtigkeit",
+      "abschnitt": "soziale-gerechtigkeit",
+      "schwierigkeit": 1,
       "optionen": [
-        "Technischer Fortschritt",
-        "Verbesserte Transportmöglichkeiten",
-        "Internationale Handelsabkommen",
-        "Vollständige Abschottung von Märkten",
-        "Internationale Unternehmen"
+        "Jeder erhält unabhängig von seiner Leistung genau das Gleiche.",
+        "Menschen werden entsprechend ihrer erbrachten Leistung belohnt.",
+        "Jeder erhält ausschließlich nach seinem individuellen Bedarf.",
+        "Alle Menschen erhalten dieselben Berufsmöglichkeiten."
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        4
-      ],
-      "tipp": "Überlege, welche Entwicklungen weltweite Verbindungen erleichtern.",
-      "weg": "Wähle alle Faktoren aus, die den Austausch zwischen Ländern fördern.",
-      "erklaerung": "Technologie, Transport, Handelsabkommen und internationale Unternehmen erleichtern den weltweiten Austausch. Abschottung wirkt diesem Prozess entgegen."
+      "richtig": 1,
+      "tipp": "Das Wort Leistung ist entscheidend.",
+      "weg": "Überlege, welche Form der Gerechtigkeit die erbrachte Arbeit berücksichtigt.",
+      "erklaerung": "Leistungsgerechtigkeit bedeutet, dass Menschen entsprechend ihrer Leistung entlohnt oder belohnt werden."
     },
     {
       "id": "frage-03",
       "typ": "single",
-      "frage": "Welche Aussage beschreibt eine mögliche negative Folge der Globalisierung?",
-      "thema": "Globalisierung",
-      "abschnitt": "globalisierung-grundlagen",
-      "schwierigkeit": 1,
+      "frage": "Eine Familie mit geringem Einkommen erhält finanzielle Unterstützung, damit ihre Kinder am gesellschaftlichen Leben teilnehmen können. Welche Dimension steht besonders im Vordergrund?",
+      "thema": "Soziale Gerechtigkeit",
+      "abschnitt": "soziale-gerechtigkeit",
+      "schwierigkeit": 2,
       "optionen": [
-        "Größere Produktauswahl",
-        "Wachsende Umweltbelastung durch Transport",
-        "Schnellerer Informationsaustausch",
-        "Mehr internationale Zusammenarbeit"
+        "Leistungsgerechtigkeit",
+        "Bedarfsgerechtigkeit",
+        "Generationengerechtigkeit",
+        "Äquivalenzprinzip"
       ],
       "richtig": 1,
-      "tipp": "Denke an ökologische Auswirkungen.",
-      "weg": "Suche nach einer Folge, die Umwelt oder Klima belasten kann.",
-      "erklaerung": "Der weltweite Transport von Waren verursacht unter anderem Treibhausgasemissionen und Umweltbelastungen."
+      "tipp": "Die Unterstützung richtet sich nach der finanziellen Situation.",
+      "weg": "Überlege, ob die Hilfe aufgrund einer Leistung oder eines Bedürfnisses erfolgt.",
+      "erklaerung": "Bedarfsgerechtigkeit bedeutet, dass Menschen entsprechend ihren Bedürfnissen unterstützt werden."
     },
     {
       "id": "frage-04",
-      "typ": "kurz",
-      "frage": "Erkläre den Begriff Globalisierung in eigenen Worten.",
-      "thema": "Globalisierung",
-      "abschnitt": "globalisierung-grundlagen",
+      "typ": "single",
+      "frage": "Was bedeutet Chancengerechtigkeit?",
+      "thema": "Soziale Gerechtigkeit",
+      "abschnitt": "soziale-gerechtigkeit",
       "schwierigkeit": 2,
-      "loesungen": [
-        "Zunehmende weltweite Verflechtung von Ländern, Menschen, Unternehmen und Märkten.",
-        "Weltweite wirtschaftliche und gesellschaftliche Verbindungen werden immer enger."
+      "optionen": [
+        "Alle Menschen müssen dasselbe Ergebnis erreichen.",
+        "Alle Menschen sollen möglichst gleiche Ausgangschancen haben.",
+        "Nur die leistungsstärksten Menschen erhalten Bildung.",
+        "Menschen dürfen ihre Berufe nicht frei wählen."
       ],
-      "tipp": "Verwende die Begriffe weltweit und Verflechtung.",
-      "weg": "Nenne zunächst, was miteinander verbunden wird. Erkläre anschließend, wie diese Verbindung zunimmt.",
-      "erklaerung": "Eine gute Erklärung nennt die weltweite Verflechtung verschiedener Bereiche und macht deutlich, dass die Beziehungen zwischen Ländern enger werden."
+      "richtig": 1,
+      "tipp": "Es geht um die Möglichkeiten am Anfang.",
+      "weg": "Unterscheide zwischen gleichen Chancen und gleichen Ergebnissen.",
+      "erklaerung": "Chancengerechtigkeit soll dafür sorgen, dass die soziale Herkunft nicht über die Entwicklungsmöglichkeiten eines Menschen entscheidet."
     },
     {
       "id": "frage-05",
-      "typ": "multi",
-      "frage": "Welche möglichen Risiken können durch Globalisierung entstehen?",
-      "thema": "Globalisierung",
-      "abschnitt": "globalisierung-grundlagen",
-      "schwierigkeit": 2,
-      "optionen": [
-        "Abhängigkeit von internationalen Lieferketten",
-        "Umweltbelastung",
-        "Wachsende wirtschaftliche Ungleichheiten",
-        "Automatische Verbesserung aller Arbeitsbedingungen",
-        "Verlagerung von Arbeitsplätzen"
+      "typ": "kurz",
+      "frage": "Nenne vier Dimensionen sozialer Gerechtigkeit.",
+      "thema": "Soziale Gerechtigkeit",
+      "abschnitt": "soziale-gerechtigkeit",
+      "schwierigkeit": 1,
+      "loesungen": [
+        "Leistungsgerechtigkeit, Bedarfsgerechtigkeit, Chancengerechtigkeit und Verteilungsgerechtigkeit.",
+        "Leistungsgerechtigkeit, Bedarfsgerechtigkeit, Chancengerechtigkeit und Generationengerechtigkeit."
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        4
-      ],
-      "tipp": "Denke an wirtschaftliche, soziale und ökologische Probleme.",
-      "weg": "Wähle die Aussagen aus, die negative Auswirkungen beschreiben.",
-      "erklaerung": "Globalisierung kann Abhängigkeiten, Umweltbelastungen, Ungleichheiten und Arbeitsplatzverlagerungen verstärken."
+      "tipp": "Denke an Leistung, Bedarf, Chancen und Generationen.",
+      "weg": "Nenne die unterschiedlichen Vorstellungen davon, was eine gerechte Gesellschaft ausmacht.",
+      "erklaerung": "Zu den wichtigen Dimensionen gehören Leistungs-, Bedarfs-, Chancen-, Verteilungs- und Generationengerechtigkeit."
     },
     {
       "id": "frage-06",
       "typ": "single",
-      "frage": "Was bedeutet Import?",
-      "thema": "Welthandel",
-      "abschnitt": "welthandel",
+      "frage": "Welche fünf Zweige gehören zur deutschen Sozialversicherung?",
+      "thema": "Sozialversicherung",
+      "abschnitt": "sozialversicherung",
       "schwierigkeit": 1,
       "optionen": [
-        "Der Verkauf von Waren ins Ausland",
-        "Der Einkauf von Waren aus dem Ausland",
-        "Die Herstellung von Waren im Inland",
-        "Die Lagerung von Waren"
+        "Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung",
+        "Kranken-, Lebens-, Gebäude-, Renten- und Unfallversicherung",
+        "Pflege-, Haftpflicht-, Kranken-, Lebens- und Arbeitslosenversicherung",
+        "Kranken-, Renten-, Kfz-, Pflege- und Gebäudeversicherung"
       ],
-      "richtig": 1,
-      "tipp": "Import bedeutet, dass Waren in ein Land hineinkommen.",
-      "weg": "Unterscheide zwischen Einfuhr und Ausfuhr.",
-      "erklaerung": "Import bezeichnet die Einfuhr von Waren und Dienstleistungen aus anderen Ländern."
+      "richtig": 0,
+      "tipp": "Es gibt genau fünf gesetzliche Zweige.",
+      "weg": "Erinnere dich an die fünf abgesicherten Lebensrisiken.",
+      "erklaerung": "Die fünf Zweige sind Krankenversicherung, Pflegeversicherung, Rentenversicherung, Arbeitslosenversicherung und Unfallversicherung."
     },
     {
       "id": "frage-07",
       "typ": "single",
-      "frage": "Was bedeutet Export?",
-      "thema": "Welthandel",
-      "abschnitt": "welthandel",
+      "frage": "Welcher Zweig übernimmt Kosten für Arztbesuche und Medikamente?",
+      "thema": "Sozialversicherung",
+      "abschnitt": "sozialversicherung",
       "schwierigkeit": 1,
       "optionen": [
-        "Der Einkauf von Waren aus dem Ausland",
-        "Der Verkauf von Waren ins Ausland",
-        "Die Herstellung ausschließlich für den Eigenbedarf",
-        "Die Einlagerung von Rohstoffen"
+        "Rentenversicherung",
+        "Unfallversicherung",
+        "Krankenversicherung",
+        "Arbeitslosenversicherung"
       ],
-      "richtig": 1,
-      "tipp": "Export bedeutet Ausfuhr.",
-      "weg": "Überlege, in welche Richtung die Waren transportiert werden.",
-      "erklaerung": "Export bezeichnet den Verkauf und die Ausfuhr von Waren oder Dienstleistungen ins Ausland."
+      "richtig": 2,
+      "tipp": "Es geht um medizinische Versorgung.",
+      "weg": "Suche den Versicherungszweig, der bei Krankheit schützt.",
+      "erklaerung": "Die Krankenversicherung übernimmt unter anderem Kosten für medizinische Behandlungen und Medikamente."
     },
     {
       "id": "frage-08",
       "typ": "single",
-      "frage": "Wann liegt ein Handelsüberschuss vor?",
-      "thema": "Welthandel",
-      "abschnitt": "welthandel",
-      "schwierigkeit": 2,
+      "frage": "Welche Versicherung unterstützt Menschen bei Pflegebedürftigkeit?",
+      "thema": "Sozialversicherung",
+      "abschnitt": "sozialversicherung",
+      "schwierigkeit": 1,
       "optionen": [
-        "Wenn die Importe größer als die Exporte sind",
-        "Wenn Exporte und Importe gleich groß sind",
-        "Wenn die Exporte größer als die Importe sind",
-        "Wenn ein Land keinen Handel betreibt"
+        "Pflegeversicherung",
+        "Arbeitslosenversicherung",
+        "Unfallversicherung",
+        "Rentenversicherung"
       ],
-      "richtig": 2,
-      "tipp": "Vergleiche den Wert der Ausfuhren mit dem Wert der Einfuhren.",
-      "weg": "Ein Überschuss bedeutet, dass mehr exportiert als importiert wird.",
-      "erklaerung": "Ein Handelsüberschuss entsteht, wenn der Wert der Exporte den Wert der Importe übersteigt."
+      "richtig": 0,
+      "tipp": "Der Name der Versicherung verrät das Risiko.",
+      "weg": "Überlege, welche Versicherung bei dauerhaftem Pflegebedarf zuständig ist.",
+      "erklaerung": "Die Pflegeversicherung unterstützt Menschen, die dauerhaft auf Pflege und Hilfe angewiesen sind."
     },
     {
       "id": "frage-09",
-      "typ": "kurz",
-      "frage": "Erkläre den Unterschied zwischen Import und Export.",
-      "thema": "Welthandel",
-      "abschnitt": "welthandel",
-      "schwierigkeit": 1,
-      "loesungen": [
-        "Import ist die Einfuhr von Waren aus dem Ausland. Export ist die Ausfuhr von Waren ins Ausland."
+      "typ": "single",
+      "frage": "Wer finanziert die Beiträge zur gesetzlichen Unfallversicherung grundsätzlich?",
+      "thema": "Sozialversicherung",
+      "abschnitt": "sozialversicherung",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Nur die Arbeitnehmer",
+        "Arbeitnehmer und Arbeitgeber zu gleichen Teilen",
+        "Grundsätzlich allein die Arbeitgeber",
+        "Ausschließlich der Staat"
       ],
-      "tipp": "Merke dir Einfuhr und Ausfuhr.",
-      "weg": "Definiere beide Begriffe getrennt und stelle sie gegenüber.",
-      "erklaerung": "Beim Import kommen Waren in ein Land hinein. Beim Export verlassen Waren das Land und werden ins Ausland verkauft."
+      "richtig": 2,
+      "tipp": "Die Unfallversicherung ist eine wichtige Ausnahme.",
+      "weg": "Überlege, welcher Versicherungszweig nicht über die üblichen Arbeitnehmerbeiträge finanziert wird.",
+      "erklaerung": "Die gesetzliche Unfallversicherung wird grundsätzlich allein von den Arbeitgebern finanziert."
     },
     {
       "id": "frage-10",
       "typ": "multi",
-      "frage": "Welche Faktoren können Unternehmen bei der Wahl eines Produktionsstandortes berücksichtigen?",
-      "thema": "Welthandel",
-      "abschnitt": "welthandel",
+      "frage": "Welche Aufgaben übernimmt die gesetzliche Rentenversicherung?",
+      "thema": "Sozialversicherung",
+      "abschnitt": "sozialversicherung",
       "schwierigkeit": 2,
       "optionen": [
-        "Lohnkosten",
-        "Verfügbarkeit von Rohstoffen",
-        "Infrastruktur",
-        "Qualifikation der Arbeitskräfte",
-        "Zufällige Auswahl ohne wirtschaftliche Überlegungen"
+        "Zahlung von Altersrenten",
+        "Leistungen bei Erwerbsminderung",
+        "Leistungen an Hinterbliebene",
+        "Übernahme aller privaten Mietkosten",
+        "Finanzierung jeder beliebigen medizinischen Behandlung"
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "tipp": "Denke an Kosten und Standortvorteile.",
-      "weg": "Wähle Faktoren aus, die die Produktion und den Verkauf beeinflussen.",
-      "erklaerung": "Unternehmen berücksichtigen Kosten, Rohstoffe, Infrastruktur und Arbeitskräfte, um geeignete Produktionsstandorte zu finden."
+      "richtig": [0, 1, 2],
+      "tipp": "Denke an Alter, Erwerbsminderung und Hinterbliebene.",
+      "weg": "Wähle die Leistungen aus, die zur gesetzlichen Rentenversicherung gehören.",
+      "erklaerung": "Die gesetzliche Rentenversicherung zahlt unter anderem Altersrenten, Erwerbsminderungsrenten und Hinterbliebenenrenten."
     },
     {
       "id": "frage-11",
       "typ": "kurz",
-      "frage": "Was versteht man unter internationaler Arbeitsteilung?",
-      "thema": "Welthandel",
-      "abschnitt": "welthandel",
-      "schwierigkeit": 2,
+      "frage": "Nenne die fünf Zweige der Sozialversicherung und erkläre jeweils kurz ihre Aufgabe.",
+      "thema": "Sozialversicherung",
+      "abschnitt": "sozialversicherung",
+      "schwierigkeit": 3,
       "loesungen": [
-        "Produktionsschritte oder Aufgaben werden auf verschiedene Länder verteilt.",
-        "Verschiedene Länder übernehmen unterschiedliche Aufgaben bei der Herstellung eines Produkts."
+        "Krankenversicherung: Schutz bei Krankheit. Pflegeversicherung: Unterstützung bei Pflegebedürftigkeit. Rentenversicherung: Absicherung im Alter und bei Erwerbsminderung. Arbeitslosenversicherung: Schutz bei Arbeitslosigkeit. Unfallversicherung: Schutz bei Arbeits- und Wegeunfällen sowie Berufskrankheiten."
       ],
-      "tipp": "Denke an ein Produkt, dessen Bestandteile in mehreren Ländern hergestellt werden.",
-      "weg": "Erkläre, wie die Herstellung eines Produkts auf mehrere Länder verteilt werden kann.",
-      "erklaerung": "Internationale Arbeitsteilung bedeutet, dass verschiedene Länder unterschiedliche Produktionsschritte übernehmen."
+      "tipp": "Nenne zu jeder Versicherung das abgesicherte Lebensrisiko.",
+      "weg": "Gehe die fünf Versicherungen einzeln durch und ordne jeder eine Aufgabe zu.",
+      "erklaerung": "Eine vollständige Antwort nennt alle fünf Zweige und erklärt jeweils, welches Risiko abgesichert wird."
     },
     {
       "id": "frage-12",
       "typ": "single",
-      "frage": "Welche drei Wirtschaftsräume bilden die Triade?",
-      "thema": "Triadisierung",
-      "abschnitt": "triadisierung",
+      "frage": "Was bedeutet das Solidaritätsprinzip?",
+      "thema": "Prinzipien",
+      "abschnitt": "prinzipien-sozialversicherung",
       "schwierigkeit": 1,
       "optionen": [
-        "Afrika, Südamerika und Australien",
-        "Nordamerika, Europa und Ostasien",
-        "Indien, Afrika und Südamerika",
-        "Europa, Afrika und Naher Osten"
+        "Jeder erhält genau das zurück, was er eingezahlt hat.",
+        "Versicherte unterstützen sich gegenseitig.",
+        "Nur Menschen mit hohem Einkommen erhalten Leistungen.",
+        "Jeder muss sämtliche Risiken selbst finanzieren."
       ],
       "richtig": 1,
-      "tipp": "Denke an die drei großen Zentren der Weltwirtschaft.",
-      "weg": "Erinnere dich an die drei bedeutenden Wirtschaftsregionen.",
-      "erklaerung": "Die Triade besteht aus Nordamerika, Europa und Ostasien."
+      "tipp": "Denke an gegenseitige Unterstützung.",
+      "weg": "Suche nach der Antwort, bei der die Gemeinschaft füreinander einsteht.",
+      "erklaerung": "Das Solidaritätsprinzip bedeutet, dass Versicherte gemeinsam Risiken tragen und sich gegenseitig unterstützen."
     },
     {
       "id": "frage-13",
-      "typ": "multi",
-      "frage": "Welche Merkmale sind für die Triade typisch?",
-      "thema": "Triadisierung",
-      "abschnitt": "triadisierung",
+      "typ": "single",
+      "frage": "Was beschreibt das Äquivalenzprinzip?",
+      "thema": "Prinzipien",
+      "abschnitt": "prinzipien-sozialversicherung",
       "schwierigkeit": 2,
       "optionen": [
-        "Bedeutende Wirtschafts- und Finanzzentren",
-        "Starke internationale Handelsbeziehungen",
-        "Wichtige Industrie- und Technologiestandorte",
-        "Keine Verbindung zum Welthandel",
-        "Große Bedeutung für die Weltwirtschaft"
+        "Beiträge und Leistungen stehen in einem Zusammenhang.",
+        "Alle Menschen erhalten unabhängig von ihren Beiträgen exakt dieselbe Leistung.",
+        "Nur der Staat darf Beiträge zahlen.",
+        "Die Beiträge werden ausschließlich für die heutige Generation verwendet."
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        4
-      ],
-      "tipp": "Überlege, warum diese Regionen für den Welthandel wichtig sind.",
-      "weg": "Wähle die wirtschaftlichen Merkmale aus, die auf die drei Räume zutreffen.",
-      "erklaerung": "Die Triade umfasst besonders bedeutende Wirtschaftsregionen mit starken Handelsbeziehungen, Industrie, Technologie und Finanzwirtschaft."
+      "richtig": 0,
+      "tipp": "Denke an das Verhältnis zwischen Einzahlung und Leistung.",
+      "weg": "Überlege, welches Prinzip die Höhe der Beiträge und Leistungen miteinander verbindet.",
+      "erklaerung": "Beim Äquivalenzprinzip besteht ein Zusammenhang zwischen den eingezahlten Beiträgen und den späteren Leistungen."
     },
     {
       "id": "frage-14",
-      "typ": "kurz",
-      "frage": "Erkläre den Begriff Triadisierung.",
-      "thema": "Triadisierung",
-      "abschnitt": "triadisierung",
+      "typ": "single",
+      "frage": "Was bedeutet das Umlageverfahren bei der gesetzlichen Rente?",
+      "thema": "Prinzipien",
+      "abschnitt": "prinzipien-sozialversicherung",
       "schwierigkeit": 2,
-      "loesungen": [
-        "Die Konzentration eines großen Teils der weltwirtschaftlichen Bedeutung auf Nordamerika, Europa und Ostasien."
+      "optionen": [
+        "Jeder spart ausschließlich für seine eigene Rente auf einem privaten Konto.",
+        "Die Beiträge der heutigen Beschäftigten finanzieren hauptsächlich die heutigen Renten.",
+        "Der Staat zahlt alle Renten ausschließlich aus Steuern.",
+        "Die Renten werden vollständig am Aktienmarkt finanziert."
       ],
-      "tipp": "Nenne die drei großen Wirtschaftsräume.",
-      "weg": "Verbinde die drei Wirtschaftsräume mit ihrer Bedeutung für die Weltwirtschaft.",
-      "erklaerung": "Triadisierung beschreibt die besondere wirtschaftliche Bedeutung und Verflechtung Nordamerikas, Europas und Ostasiens."
+      "richtig": 1,
+      "tipp": "Denke an die Verbindung zwischen heutigen Beschäftigten und heutigen Rentnern.",
+      "weg": "Unterscheide zwischen Umlageverfahren und Kapitaldeckung.",
+      "erklaerung": "Beim Umlageverfahren werden die laufenden Beitragseinnahmen verwendet, um die aktuellen Renten zu finanzieren."
     },
     {
       "id": "frage-15",
-      "typ": "single",
-      "frage": "Welcher Wirtschaftsraum gehört nicht zur klassischen Triade?",
-      "thema": "Triadisierung",
-      "abschnitt": "triadisierung",
-      "schwierigkeit": 1,
-      "optionen": [
-        "Nordamerika",
-        "Europa",
-        "Ostasien",
-        "Südamerika"
+      "typ": "kurz",
+      "frage": "Erkläre den Generationenvertrag.",
+      "thema": "Prinzipien",
+      "abschnitt": "prinzipien-sozialversicherung",
+      "schwierigkeit": 2,
+      "loesungen": [
+        "Die jüngere arbeitende Generation finanziert die Renten der älteren Generation. Später soll die dann arbeitende Generation die Renten der heutigen Beschäftigten finanzieren."
       ],
-      "richtig": 3,
-      "tipp": "Erinnere dich an die drei Regionen.",
-      "weg": "Vergleiche die Antwortmöglichkeiten mit den drei Bestandteilen der Triade.",
-      "erklaerung": "Südamerika gehört nicht zu den drei klassischen Wirtschaftsräumen der Triade."
+      "tipp": "Denke an die gegenseitige Unterstützung zwischen Jung und Alt.",
+      "weg": "Beschreibe, wer heute die Renten finanziert und wer später die Renten der heutigen Beschäftigten finanziert.",
+      "erklaerung": "Der Generationenvertrag beschreibt die gegenseitige Finanzierung der Altersversorgung zwischen den Generationen."
     },
     {
       "id": "frage-16",
-      "typ": "kurz",
-      "frage": "Nenne drei Faktoren, die zur Ressourcenausstattung eines Landes gehören.",
-      "thema": "Ressourcenausstattung",
-      "abschnitt": "ressourcenausstattung-usa-china",
-      "schwierigkeit": 1,
-      "loesungen": [
-        "Rohstoffe, Arbeitskräfte und Infrastruktur.",
-        "Natürliche Ressourcen, Kapital und Wissen."
+      "typ": "single",
+      "frage": "Welche Aussage unterscheidet Solidaritätsprinzip und Äquivalenzprinzip richtig?",
+      "thema": "Prinzipien",
+      "abschnitt": "prinzipien-sozialversicherung",
+      "schwierigkeit": 3,
+      "optionen": [
+        "Solidarität bedeutet gegenseitige Unterstützung, Äquivalenz bedeutet Zusammenhang zwischen Beitrag und Leistung.",
+        "Beide Prinzipien bedeuten ausschließlich private Vorsorge.",
+        "Solidarität bedeutet gleiche Beiträge, Äquivalenz bedeutet gleiche Leistungen.",
+        "Beide Prinzipien schließen sich in jeder Sozialversicherung vollständig aus."
       ],
-      "tipp": "Denke an natürliche und wirtschaftliche Ressourcen.",
-      "weg": "Nenne drei unterschiedliche Arten von Ressourcen.",
-      "erklaerung": "Zur Ressourcenausstattung zählen unter anderem Rohstoffe, Energie, Wasser, Arbeitskräfte, Kapital, Wissen und Infrastruktur."
+      "richtig": 0,
+      "tipp": "Solidarität bedeutet Gemeinschaft, Äquivalenz bedeutet Verhältnis.",
+      "weg": "Vergleiche, worauf die beiden Prinzipien jeweils den Schwerpunkt legen.",
+      "erklaerung": "Das Solidaritätsprinzip stellt die gegenseitige Unterstützung in den Mittelpunkt. Das Äquivalenzprinzip betont den Zusammenhang zwischen Beiträgen und Leistungen."
     },
     {
       "id": "frage-17",
-      "typ": "multi",
-      "frage": "Welche Aussagen treffen auf die USA zu?",
-      "thema": "Ressourcenausstattung",
-      "abschnitt": "ressourcenausstattung-usa-china",
+      "typ": "single",
+      "frage": "Warum stellt der demografische Wandel ein Problem für die gesetzliche Rentenversicherung dar?",
+      "thema": "Rentenreform",
+      "abschnitt": "rentenreform-probleme",
       "schwierigkeit": 2,
       "optionen": [
-        "Große landwirtschaftlich nutzbare Flächen",
-        "Bedeutende Erdöl- und Erdgasvorkommen",
-        "Wichtige Technologie- und Forschungsstandorte",
-        "Keine bedeutenden Rohstoffvorkommen",
-        "Großer Binnenmarkt"
+        "Es gibt immer mehr Beitragszahler und weniger Rentner.",
+        "Immer weniger Menschen erreichen das Rentenalter.",
+        "Weniger Beitragszahler müssen für mehr Rentner aufkommen.",
+        "Die Rentenversicherung wird ausschließlich durch private Unternehmen finanziert."
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        4
-      ],
-      "tipp": "Denke an die natürlichen und wirtschaftlichen Ressourcen der USA.",
-      "weg": "Überprüfe jede Aussage anhand der beschriebenen Ressourcenausstattung.",
-      "erklaerung": "Die USA verfügen über große Agrarflächen, bedeutende Energierohstoffe, einen großen Binnenmarkt und starke Technologie- und Forschungsstandorte."
+      "richtig": 2,
+      "tipp": "Denke an das Verhältnis zwischen Beschäftigten und Rentnern.",
+      "weg": "Überlege, wie sich die Bevölkerungsstruktur verändert.",
+      "erklaerung": "Durch den demografischen Wandel steigt die Zahl der älteren Menschen im Verhältnis zu den Beitragszahlern."
     },
     {
       "id": "frage-18",
       "typ": "multi",
-      "frage": "Welche Aussagen treffen auf China zu?",
-      "thema": "Ressourcenausstattung",
-      "abschnitt": "ressourcenausstattung-usa-china",
+      "frage": "Welche Probleme können die Finanzierung der gesetzlichen Rente erschweren?",
+      "thema": "Rentenreform",
+      "abschnitt": "rentenreform-probleme",
       "schwierigkeit": 2,
       "optionen": [
-        "Sehr große Bevölkerung",
-        "Bedeutende industrielle Produktionskapazitäten",
-        "Wichtige Vorkommen seltener Erden",
-        "Keine regionalen Unterschiede bei der Wasserverfügbarkeit",
-        "Stark ausgebaute Infrastruktur"
+        "Steigende Lebenserwartung",
+        "Geburtenstarke Jahrgänge erreichen das Rentenalter",
+        "Weniger Beitragszahler im Verhältnis zu den Rentnern",
+        "Längere Rentenbezugsdauer",
+        "Automatisch steigende Zahl von Beitragszahlern"
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        4
-      ],
-      "tipp": "Denke an Bevölkerung, Industrie und Rohstoffe.",
-      "weg": "Unterscheide zwischen tatsächlichen Standortvorteilen und falschen Verallgemeinerungen.",
-      "erklaerung": "China besitzt eine große Bevölkerung, eine starke Industrie, wichtige Rohstoffvorkommen und eine ausgebaute Infrastruktur. Die Wasserverfügbarkeit ist regional unterschiedlich."
+      "richtig": [0, 1, 2, 3],
+      "tipp": "Denke an die demografische Entwicklung.",
+      "weg": "Wähle alle Entwicklungen aus, die das Verhältnis zwischen Einnahmen und Ausgaben belasten können.",
+      "erklaerung": "Eine höhere Lebenserwartung und das Ausscheiden geburtenstarker Jahrgänge aus dem Berufsleben können die Rentenfinanzierung belasten."
     },
     {
       "id": "frage-19",
       "typ": "kurz",
-      "frage": "Nenne zwei Unterschiede zwischen der Ressourcenausstattung der USA und Chinas.",
-      "thema": "Ressourcenausstattung",
-      "abschnitt": "ressourcenausstattung-usa-china",
-      "schwierigkeit": 3,
+      "frage": "Erkläre, warum die steigende Lebenserwartung ein Problem für die Rentenversicherung sein kann.",
+      "thema": "Rentenreform",
+      "abschnitt": "rentenreform-probleme",
+      "schwierigkeit": 2,
       "loesungen": [
-        "China besitzt eine deutlich größere Bevölkerung, während die USA über einen großen Binnenmarkt und hohe Kaufkraft verfügen.",
-        "Die USA verfügen über große landwirtschaftliche Flächen und bedeutende Energierohstoffe. China besitzt unter anderem wichtige Vorkommen seltener Erden und große industrielle Produktionskapazitäten."
+        "Menschen beziehen im Durchschnitt länger Rente. Dadurch steigen die Ausgaben der Rentenversicherung.",
+        "Die Rentenbezugsdauer wird länger, während die Finanzierung weiterhin von den Beiträgen der Beschäftigten abhängt."
       ],
-      "tipp": "Vergleiche Bevölkerung, Rohstoffe, Landwirtschaft oder Industrie.",
-      "weg": "Wähle zwei Vergleichskriterien aus und beschreibe jeweils einen Unterschied.",
-      "erklaerung": "Ein guter Vergleich verwendet dieselben Kriterien für beide Länder und stellt konkrete Unterschiede gegenüber."
+      "tipp": "Denke daran, wie lange Menschen Rente erhalten.",
+      "weg": "Verbinde die längere Lebensdauer mit den Ausgaben der Rentenversicherung.",
+      "erklaerung": "Wenn Menschen länger leben, beziehen sie häufig über einen längeren Zeitraum Rente. Das erhöht die Gesamtausgaben."
     },
     {
       "id": "frage-20",
-      "typ": "single",
-      "frage": "Was untersucht eine SWOT-Analyse?",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
-      "schwierigkeit": 1,
+      "typ": "multi",
+      "frage": "Welche Maßnahmen können zur Stabilisierung der Rentenversicherung beitragen?",
+      "thema": "Rentenreform",
+      "abschnitt": "rentenreform-probleme",
+      "schwierigkeit": 3,
       "optionen": [
-        "Nur die Bevölkerungszahl eines Landes",
-        "Stärken, Schwächen, Chancen und Risiken",
-        "Ausschließlich die wirtschaftliche Entwicklung der Vergangenheit",
-        "Nur die natürlichen Rohstoffe eines Landes"
+        "Mehr Menschen in Beschäftigung bringen",
+        "Höhere Beiträge",
+        "Staatliche Zuschüsse",
+        "Kapitalgedeckte Altersvorsorge ergänzen",
+        "Alle Rentenzahlungen dauerhaft einstellen"
       ],
-      "richtig": 1,
-      "tipp": "Die vier Buchstaben stehen für vier Analysebereiche.",
-      "weg": "Erinnere dich an Strengths, Weaknesses, Opportunities und Threats.",
-      "erklaerung": "Eine SWOT-Analyse untersucht Stärken, Schwächen, Chancen und Risiken eines Untersuchungsgegenstandes."
+      "richtig": [0, 1, 2, 3],
+      "tipp": "Denke an zusätzliche Einnahmen und weitere Finanzierungswege.",
+      "weg": "Wähle Maßnahmen, die zusätzliche Finanzierung ermöglichen oder die Einnahmen verbessern.",
+      "erklaerung": "Mehr Beschäftigung, Beiträge, staatliche Zuschüsse und ergänzende kapitalgedeckte Vorsorge sind mögliche Ansätze. Jede Maßnahme hat eigene Vor- und Nachteile."
     },
     {
       "id": "frage-21",
-      "typ": "single",
-      "frage": "Welche Faktoren zählen zu den internen Faktoren einer SWOT-Analyse?",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
-      "schwierigkeit": 2,
-      "optionen": [
-        "Chancen und Risiken",
-        "Stärken und Schwächen",
-        "Nur Chancen",
-        "Nur Risiken"
+      "typ": "kurz",
+      "frage": "Nenne zwei mögliche Vorteile und zwei mögliche Nachteile eines höheren Renteneintrittsalters.",
+      "thema": "Rentenreform",
+      "abschnitt": "rentenreform-probleme",
+      "schwierigkeit": 3,
+      "loesungen": [
+        "Vorteile: längere Beitragszeiten und kürzere Rentenbezugsdauer. Nachteile: längere Arbeitszeit und stärkere Belastung für Menschen in körperlich anstrengenden Berufen.",
+        "Vorteile: zusätzliche Einnahmen und Entlastung der Rentenversicherung. Nachteile: gesundheitliche Belastungen und Schwierigkeiten für ältere Beschäftigte auf dem Arbeitsmarkt."
       ],
-      "richtig": 1,
-      "tipp": "Interne Faktoren beschreiben Eigenschaften des untersuchten Standortes.",
-      "weg": "Ordne die vier SWOT-Begriffe intern oder extern zu.",
-      "erklaerung": "Stärken und Schwächen sind interne Faktoren, weil sie Eigenschaften des untersuchten Landes oder Standortes beschreiben."
+      "tipp": "Unterscheide zwischen finanziellen Auswirkungen und persönlichen Folgen.",
+      "weg": "Betrachte die Perspektive der Rentenversicherung und die Perspektive der Beschäftigten.",
+      "erklaerung": "Ein höheres Renteneintrittsalter kann die Finanzierung entlasten, aber Menschen unterschiedlich stark belasten."
     },
     {
       "id": "frage-22",
       "typ": "single",
-      "frage": "Ein Land verfügt über gut ausgebaute Verkehrswege. Wie wird dies in einer SWOT-Analyse eingeordnet?",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
+      "frage": "Was ist der aktuelle Stand der großen Rentenreform am 20. Dezember 2026?",
+      "thema": "Aktuelle Rentenfrage",
+      "abschnitt": "aktuelle-rentenfrage",
       "schwierigkeit": 2,
       "optionen": [
-        "Stärke",
-        "Schwäche",
-        "Chance",
-        "Risiko"
+        "Die gesamte Reform ist bereits vollständig beschlossen und in Kraft.",
+        "Die Bundesregierung plant, die Reform 2027 als Gesamtpaket ins Kabinett einzubringen.",
+        "Die gesetzliche Rentenversicherung wurde abgeschafft.",
+        "Die Reform wurde endgültig aufgegeben."
       ],
-      "richtig": 0,
-      "tipp": "Überlege, ob die Infrastruktur eine Eigenschaft des Landes ist.",
-      "weg": "Eine gute Infrastruktur ist ein vorhandener Vorteil des Standortes.",
-      "erklaerung": "Eine gut ausgebaute Infrastruktur ist eine interne Stärke des Landes."
+      "richtig": 1,
+      "tipp": "Achte auf den Unterschied zwischen Planung und geltendem Gesetz.",
+      "weg": "Erinnere dich daran, dass der ursprünglich geplante Beschluss vor Weihnachten verschoben wurde.",
+      "erklaerung": "Zum Stand 20. Dezember 2026 ist die große Reform noch nicht endgültig beschlossen. Die Bundesregierung plant die weitere Umsetzung als Gesamtpaket im Jahr 2027."
     },
     {
       "id": "frage-23",
-      "typ": "single",
-      "frage": "Eine weltweite Nachfrage nach einem Rohstoff steigt. Wie kann dies in einer SWOT-Analyse eingeordnet werden?",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
+      "typ": "kurz",
+      "frage": "Was ist eine kapitalgedeckte Rentenkomponente?",
+      "thema": "Aktuelle Rentenfrage",
+      "abschnitt": "aktuelle-rentenfrage",
       "schwierigkeit": 3,
-      "optionen": [
-        "Stärke",
-        "Schwäche",
-        "Chance",
-        "Interne Eigenschaft"
+      "loesungen": [
+        "Dabei werden zusätzliche Beiträge am Kapitalmarkt angelegt. Die Erträge sollen später die Altersvorsorge ergänzen.",
+        "Ein Teil der Altersvorsorge wird durch angelegtes Kapital und dessen mögliche Erträge finanziert."
       ],
-      "richtig": 2,
-      "tipp": "Die Nachfrage entwickelt sich außerhalb des Landes.",
-      "weg": "Überlege, ob die Entwicklung von außen kommt und positive Folgen haben kann.",
-      "erklaerung": "Eine steigende weltweite Nachfrage ist eine externe Entwicklung. Sie kann für ein Land mit entsprechenden Rohstoffvorkommen eine Chance darstellen."
+      "tipp": "Unterscheide zwischen Umlageverfahren und Kapitaldeckung.",
+      "weg": "Erkläre, was mit den zusätzlichen Beiträgen geschieht und woher später weitere Leistungen kommen könnten.",
+      "erklaerung": "Bei einer kapitalgedeckten Altersvorsorge werden Beiträge investiert. Die spätere Leistung hängt unter anderem von der Entwicklung der Kapitalanlagen ab."
     },
     {
       "id": "frage-24",
-      "typ": "multi",
-      "frage": "Welche Aussagen über die SWOT-Analyse sind richtig?",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
-      "schwierigkeit": 2,
-      "optionen": [
-        "Stärken sind interne Faktoren.",
-        "Schwächen sind interne Faktoren.",
-        "Chancen sind externe Faktoren.",
-        "Risiken sind externe Faktoren.",
-        "Alle vier Bereiche beschreiben ausschließlich interne Eigenschaften."
+      "typ": "kurz",
+      "frage": "Warum kann eine Rentenreform zu Konflikten zwischen jüngeren und älteren Generationen führen?",
+      "thema": "Aktuelle Rentenfrage",
+      "abschnitt": "aktuelle-rentenfrage",
+      "schwierigkeit": 3,
+      "loesungen": [
+        "Ältere Menschen benötigen ausreichende Renten. Jüngere Menschen müssen diese über Beiträge finanzieren und möchten gleichzeitig selbst eine sichere Altersversorgung erhalten.",
+        "Maßnahmen zur Sicherung heutiger Renten können höhere Beiträge oder Steuern für jüngere Generationen bedeuten."
       ],
-      "richtig": [
-        0,
-        1,
-        2,
-        3
-      ],
-      "tipp": "Merke dir die Unterscheidung zwischen intern und extern.",
-      "weg": "Ordne jeden SWOT-Bereich seiner richtigen Kategorie zu.",
-      "erklaerung": "Stärken und Schwächen sind intern. Chancen und Risiken sind extern."
+      "tipp": "Denke an Generationengerechtigkeit.",
+      "weg": "Betrachte die Interessen heutiger Rentner und zukünftiger Rentner.",
+      "erklaerung": "Die Rentenpolitik muss die Versorgung älterer Menschen sichern und gleichzeitig die finanzielle Belastung jüngerer Generationen berücksichtigen."
     },
     {
       "id": "frage-25",
-      "typ": "kurz",
-      "frage": "Erkläre den Unterschied zwischen einer Stärke und einer Chance in der SWOT-Analyse.",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
-      "schwierigkeit": 3,
-      "loesungen": [
-        "Eine Stärke ist ein interner Vorteil des Standortes. Eine Chance ist eine positive externe Entwicklung.",
-        "Stärken sind bereits vorhandene Eigenschaften. Chancen ergeben sich durch äußere Entwicklungen."
+      "typ": "single",
+      "frage": "Warum muss zwischen politischen Reformvorschlägen und geltendem Recht unterschieden werden?",
+      "thema": "Aktuelle Rentenfrage",
+      "abschnitt": "aktuelle-rentenfrage",
+      "schwierigkeit": 2,
+      "optionen": [
+        "Weil politische Vorschläge automatisch sofort Gesetz werden.",
+        "Weil Vorschläge erst das Gesetzgebungsverfahren durchlaufen müssen.",
+        "Weil jede politische Diskussion bereits eine verbindliche Regelung ist.",
+        "Weil geltendes Recht grundsätzlich keine Bedeutung hat."
       ],
-      "tipp": "Denke an intern und extern.",
-      "weg": "Definiere zunächst die Stärke und anschließend die Chance.",
-      "erklaerung": "Eine Stärke ist eine vorhandene positive Eigenschaft. Eine Chance entsteht durch eine äußere Entwicklung, die sich positiv auswirken kann."
+      "richtig": 1,
+      "tipp": "Ein Vorschlag ist noch kein beschlossenes Gesetz.",
+      "weg": "Denke an die notwendigen Schritte im Gesetzgebungsverfahren.",
+      "erklaerung": "Politische Vorschläge müssen zunächst ausgearbeitet und im vorgesehenen Gesetzgebungsverfahren beschlossen werden, bevor sie geltendes Recht werden."
     },
     {
       "id": "frage-26",
       "typ": "single",
-      "frage": "Was stellt eine Analysespinne dar?",
-      "thema": "Analysespinne",
-      "abschnitt": "analysespinne",
+      "frage": "Mit welchem Schritt beginnt eine Karikaturanalyse?",
+      "thema": "Karikaturanalyse",
+      "abschnitt": "karikaturanalyse",
       "schwierigkeit": 1,
       "optionen": [
-        "Die geografische Lage eines Landes",
-        "Mehrere Kriterien in einer grafischen Vergleichsdarstellung",
-        "Die Bevölkerungsentwicklung über hundert Jahre",
-        "Ausschließlich die Rohstoffvorkommen"
+        "Mit der eigenen Meinung",
+        "Mit einer sachlichen Beschreibung",
+        "Mit der Bewertung der politischen Position",
+        "Mit einer Zusammenfassung des gesamten Themas"
       ],
       "richtig": 1,
-      "tipp": "Denke an den Vergleich mehrerer Eigenschaften.",
-      "weg": "Eine Analysespinne stellt verschiedene Bewertungskriterien grafisch dar.",
-      "erklaerung": "Mit einer Analysespinne lassen sich mehrere Kriterien eines oder mehrerer Länder übersichtlich vergleichen."
+      "tipp": "Beginne mit dem, was tatsächlich zu sehen ist.",
+      "weg": "Denke an die Reihenfolge Beschreibung, Analyse und Bewertung.",
+      "erklaerung": "Eine Karikaturanalyse beginnt mit einer sachlichen Beschreibung der sichtbaren Elemente."
     },
     {
       "id": "frage-27",
       "typ": "single",
-      "frage": "Warum müssen bei einem Vergleich mit einer Analysespinne dieselben Kriterien verwendet werden?",
-      "thema": "Analysespinne",
-      "abschnitt": "analysespinne",
+      "frage": "Was gehört zur Analyse und Deutung einer Karikatur?",
+      "thema": "Karikaturanalyse",
+      "abschnitt": "karikaturanalyse",
       "schwierigkeit": 2,
       "optionen": [
-        "Damit die Grafik möglichst viele Farben enthält",
-        "Damit die Ergebnisse vergleichbar sind",
-        "Damit ein Land immer besser bewertet wird",
-        "Damit weniger Informationen benötigt werden"
+        "Nur die Farben aufzählen",
+        "Symbole erklären und die Kritik des Zeichners herausarbeiten",
+        "Ausschließlich die eigene Meinung nennen",
+        "Nur den Titel abschreiben"
       ],
       "richtig": 1,
-      "tipp": "Denke an faire und nachvollziehbare Vergleiche.",
-      "weg": "Vergleiche, ob unterschiedliche Kriterien einen sinnvollen Vergleich ermöglichen würden.",
-      "erklaerung": "Nur bei gleichen Kriterien und einer einheitlichen Bewertungsskala lassen sich die Ergebnisse sinnvoll miteinander vergleichen."
+      "tipp": "Es geht darum, die Bedeutung der Darstellung zu erklären.",
+      "weg": "Überlege, was hinter den dargestellten Symbolen und Übertreibungen steckt.",
+      "erklaerung": "In der Analyse werden Symbole, Übertreibungen und die beabsichtigte Aussage der Karikatur erklärt."
     },
     {
       "id": "frage-28",
-      "typ": "kurz",
-      "frage": "Nenne drei Schritte zur Auswertung einer Analysespinne.",
-      "thema": "Analysespinne",
-      "abschnitt": "analysespinne",
+      "typ": "single",
+      "frage": "Was sollte im Bewertungsteil einer Karikaturanalyse passieren?",
+      "thema": "Karikaturanalyse",
+      "abschnitt": "karikaturanalyse",
       "schwierigkeit": 2,
-      "loesungen": [
-        "Kriterien beschreiben, Werte vergleichen und Unterschiede erklären.",
-        "Hohe und niedrige Werte erkennen, Länder vergleichen und ein begründetes Fazit formulieren."
+      "optionen": [
+        "Die Karikatur wird nur noch einmal beschrieben.",
+        "Die Kritik wird nachvollziehbar geprüft und ein begründetes Urteil formuliert.",
+        "Es werden neue Symbole erfunden.",
+        "Die Beschreibung wird vollständig weggelassen."
       ],
-      "tipp": "Denke an Beschreibung, Vergleich und Erklärung.",
-      "weg": "Beginne mit der Beschreibung der Werte und gehe anschließend zum Vergleich über.",
-      "erklaerung": "Eine gute Auswertung beschreibt zunächst die dargestellten Werte, vergleicht die Ergebnisse und erklärt anschließend mögliche Ursachen."
+      "richtig": 1,
+      "tipp": "Bewerten bedeutet, ein begründetes Urteil abzugeben.",
+      "weg": "Überlege, wie du die Aussage der Karikatur sachlich beurteilen kannst.",
+      "erklaerung": "Bei der Bewertung prüfst du die Aussage und Kritik der Karikatur und formulierst ein begründetes Urteil."
     },
     {
       "id": "frage-29",
       "typ": "reihenfolge",
-      "frage": "Bringe die Schritte einer SWOT-Analyse in die richtige Reihenfolge.",
-      "thema": "SWOT-Analyse",
-      "abschnitt": "swot-analyse",
-      "schwierigkeit": 3,
+      "frage": "Bringe die drei Schritte einer Karikaturanalyse in die richtige Reihenfolge.",
+      "thema": "Karikaturanalyse",
+      "abschnitt": "karikaturanalyse",
+      "schwierigkeit": 1,
       "schritte": [
-        "Untersuchungsgegenstand festlegen",
-        "Stärken sammeln",
-        "Schwächen sammeln",
-        "Chancen untersuchen",
-        "Risiken untersuchen",
-        "Ergebnis bewerten"
+        "Beschreibung",
+        "Analyse und Deutung",
+        "Bewertung"
       ],
-      "tipp": "Beginne mit der Festlegung des Untersuchungsgegenstandes.",
-      "weg": "Ordne die internen Faktoren und danach die externen Faktoren ein.",
-      "erklaerung": "Zuerst wird der Untersuchungsgegenstand festgelegt. Danach werden Stärken und Schwächen sowie Chancen und Risiken untersucht. Abschließend werden die Ergebnisse bewertet."
+      "tipp": "Zuerst beschreibst du, was du siehst.",
+      "weg": "Gehe vom sichtbaren Inhalt über die Bedeutung zum eigenen Urteil.",
+      "erklaerung": "Die richtige Reihenfolge lautet Beschreibung, Analyse und Deutung, anschließend Bewertung."
     },
     {
       "id": "frage-30",
       "typ": "kurz",
-      "frage": "Erkläre den Zusammenhang zwischen Globalisierung, Welthandel und internationaler Arbeitsteilung.",
-      "thema": "Gesamtwiederholung",
-      "abschnitt": "gesamtwiederholung",
+      "frage": "Eine Karikatur zeigt wenige junge Arbeitnehmer, die einen immer größer werdenden Wagen mit der Aufschrift Rentenbeiträge ziehen. Erkläre die mögliche Aussage der Karikatur.",
+      "thema": "Karikaturanalyse",
+      "abschnitt": "karikaturanalyse",
       "schwierigkeit": 3,
       "loesungen": [
-        "Globalisierung verstärkt die weltweite Verflechtung. Dadurch nimmt der Welthandel zu. Unternehmen verteilen Produktionsschritte auf verschiedene Länder und nutzen internationale Arbeitsteilung.",
-        "Durch Globalisierung werden Länder wirtschaftlich stärker verbunden. Der Welthandel ermöglicht den Austausch von Waren. Die internationale Arbeitsteilung verteilt die Produktion auf verschiedene Länder."
+        "Die wenigen jungen Arbeitnehmer symbolisieren die vergleichsweise geringe Zahl der Beitragszahler. Der schwere Wagen steht für die finanzielle Belastung. Die Karikatur kritisiert, dass immer weniger Beitragszahler für immer mehr Rentner aufkommen müssen.",
+        "Die Karikatur stellt die Probleme des Umlageverfahrens durch den demografischen Wandel dar. Sie macht deutlich, dass die Finanzierung der Renten für die jüngere Generation schwieriger werden kann."
       ],
-      "tipp": "Verbinde die drei Begriffe zu einer Ursache-Wirkungs-Kette.",
-      "weg": "Erkläre zuerst die weltweite Verflechtung, dann den Handel und schließlich die Verteilung der Produktion.",
-      "erklaerung": "Globalisierung verstärkt die Verbindungen zwischen Ländern. Dadurch werden mehr Waren international gehandelt und Unternehmen organisieren ihre Produktion zunehmend über Ländergrenzen hinweg."
+      "tipp": "Verbinde die dargestellten Personen und Gegenstände mit dem demografischen Wandel.",
+      "weg": "Deute zuerst die jungen Arbeitnehmer und anschließend den Wagen.",
+      "erklaerung": "Die Karikatur kritisiert die Belastung des Rentensystems durch das ungünstiger werdende Verhältnis von Beitragszahlern und Rentnern."
     }
   ],
   "vokabeln": [
     {
-      "id": "globalisierung-vokabeln",
-      "kapitel": "Globalisierung und Welthandel",
+      "id": "gk-soziale-gerechtigkeit",
+      "kapitel": "Dimensionen sozialer Gerechtigkeit",
       "karten": [
         {
-          "vorne": "Globalisierung",
-          "hinten": "Zunehmende weltweite Verflechtung von Menschen, Unternehmen, Staaten und Märkten."
+          "vorne": "Soziale Gerechtigkeit",
+          "hinten": "Faire Verteilung von Chancen, Möglichkeiten, Rechten, Pflichten und Ressourcen."
         },
         {
-          "vorne": "Welthandel",
-          "hinten": "Austausch von Waren und Dienstleistungen zwischen verschiedenen Staaten."
+          "vorne": "Leistungsgerechtigkeit",
+          "hinten": "Menschen werden entsprechend ihrer erbrachten Leistung belohnt oder entlohnt."
         },
         {
-          "vorne": "Import",
-          "hinten": "Einfuhr von Waren und Dienstleistungen aus dem Ausland."
+          "vorne": "Bedarfsgerechtigkeit",
+          "hinten": "Menschen werden entsprechend ihren individuellen Bedürfnissen unterstützt."
         },
         {
-          "vorne": "Export",
-          "hinten": "Ausfuhr und Verkauf von Waren und Dienstleistungen ins Ausland."
+          "vorne": "Chancengerechtigkeit",
+          "hinten": "Alle Menschen sollen möglichst gleiche Ausgangschancen erhalten."
         },
         {
-          "vorne": "Handelsüberschuss",
-          "hinten": "Der Wert der Exporte ist größer als der Wert der Importe."
+          "vorne": "Verteilungsgerechtigkeit",
+          "hinten": "Faire Verteilung von Einkommen, Vermögen und gesellschaftlichen Ressourcen."
         },
         {
-          "vorne": "Handelsdefizit",
-          "hinten": "Der Wert der Importe ist größer als der Wert der Exporte."
+          "vorne": "Generationengerechtigkeit",
+          "hinten": "Berücksichtigung der Interessen heutiger und zukünftiger Generationen."
+        }
+      ]
+    },
+    {
+      "id": "gk-sozialversicherung",
+      "kapitel": "Die fünf Zweige der Sozialversicherung",
+      "karten": [
+        {
+          "vorne": "Sozialversicherung",
+          "hinten": "Staatlich geregeltes Versicherungssystem zum Schutz vor wichtigen Lebensrisiken."
         },
         {
-          "vorne": "Internationale Arbeitsteilung",
-          "hinten": "Verteilung von Produktionsschritten oder Aufgaben auf verschiedene Länder."
+          "vorne": "Krankenversicherung",
+          "hinten": "Schützt bei Krankheit und übernimmt Kosten medizinischer Versorgung."
         },
         {
-          "vorne": "Lieferkette",
-          "hinten": "Alle Schritte von der Rohstoffgewinnung über die Produktion bis zum Verkauf eines Produktes."
+          "vorne": "Pflegeversicherung",
+          "hinten": "Unterstützt Menschen bei Pflegebedürftigkeit."
         },
         {
-          "vorne": "Triadisierung",
-          "hinten": "Besondere wirtschaftliche Bedeutung und Verflechtung von Nordamerika, Europa und Ostasien."
+          "vorne": "Rentenversicherung",
+          "hinten": "Sichert Menschen vor allem im Alter und bei Erwerbsminderung finanziell ab."
         },
         {
-          "vorne": "Ressourcenausstattung",
-          "hinten": "Gesamtheit der natürlichen, menschlichen und wirtschaftlichen Ressourcen eines Landes."
+          "vorne": "Arbeitslosenversicherung",
+          "hinten": "Schützt unter bestimmten Voraussetzungen vor den finanziellen Folgen von Arbeitslosigkeit."
         },
         {
-          "vorne": "SWOT-Analyse",
-          "hinten": "Untersuchungsmethode zur Bewertung von Stärken, Schwächen, Chancen und Risiken."
+          "vorne": "Unfallversicherung",
+          "hinten": "Schützt bei Arbeits- und Wegeunfällen sowie Berufskrankheiten."
+        }
+      ]
+    },
+    {
+      "id": "gk-prinzipien",
+      "kapitel": "Prinzipien der Sozialversicherung",
+      "karten": [
+        {
+          "vorne": "Solidaritätsprinzip",
+          "hinten": "Versicherte unterstützen sich gegenseitig und tragen Risiken gemeinsam."
         },
         {
-          "vorne": "Strengths",
-          "hinten": "Stärken: interne Vorteile eines Landes oder Standortes."
+          "vorne": "Äquivalenzprinzip",
+          "hinten": "Zwischen eingezahlten Beiträgen und erhaltenen Leistungen besteht ein Zusammenhang."
         },
         {
-          "vorne": "Weaknesses",
-          "hinten": "Schwächen: interne Nachteile eines Landes oder Standortes."
+          "vorne": "Versicherungsprinzip",
+          "hinten": "Beiträge sichern gegen bestimmte Lebensrisiken ab."
         },
         {
-          "vorne": "Opportunities",
-          "hinten": "Chancen: positive externe Entwicklungen."
+          "vorne": "Umlageverfahren",
+          "hinten": "Die aktuellen Beiträge finanzieren die aktuellen Ausgaben, insbesondere die heutigen Renten."
         },
         {
-          "vorne": "Threats",
-          "hinten": "Risiken: negative externe Entwicklungen."
+          "vorne": "Generationenvertrag",
+          "hinten": "Die arbeitende Generation finanziert die Renten der älteren Generation und erhält später Unterstützung durch die nächste Generation."
         },
         {
-          "vorne": "Analysespinne",
-          "hinten": "Grafische Darstellung zum Vergleich mehrerer Kriterien."
+          "vorne": "Beitragszahler",
+          "hinten": "Menschen oder Arbeitgeber, die Beiträge in die Sozialversicherung einzahlen."
         },
         {
-          "vorne": "Standortfaktor",
-          "hinten": "Eigenschaft oder Bedingung, die die Eignung eines Standortes für wirtschaftliche Tätigkeiten beeinflusst."
+          "vorne": "Rentenbezugsdauer",
+          "hinten": "Zeitraum, in dem eine Person Rente erhält."
+        }
+      ]
+    },
+    {
+      "id": "gk-rentenreform",
+      "kapitel": "Rentenreform",
+      "karten": [
+        {
+          "vorne": "Demografischer Wandel",
+          "hinten": "Veränderung der Bevölkerungsstruktur, beispielsweise durch steigende Lebenserwartung und niedrige Geburtenzahlen."
+        },
+        {
+          "vorne": "Rentenniveau",
+          "hinten": "Verhältnis einer standardisierten Rente zum durchschnittlichen Arbeitsentgelt; nicht identisch mit der individuellen Rentenhöhe."
+        },
+        {
+          "vorne": "Altersarmut",
+          "hinten": "Finanzielle Not im Alter, wenn Einkommen und verfügbare Mittel nicht für den Lebensunterhalt ausreichen."
+        },
+        {
+          "vorne": "Kapitalgedeckte Altersvorsorge",
+          "hinten": "Altersvorsorge, bei der Beiträge angelegt werden und später auch Erträge zur Finanzierung dienen können."
+        },
+        {
+          "vorne": "Rentenreform",
+          "hinten": "Politische und gesetzliche Veränderungen zur Weiterentwicklung und Finanzierung des Rentensystems."
+        },
+        {
+          "vorne": "Generationenkonflikt",
+          "hinten": "Unterschiedliche Interessen und Belastungen zwischen jüngeren und älteren Generationen."
+        }
+      ]
+    },
+    {
+      "id": "gk-karikaturanalyse",
+      "kapitel": "Karikaturanalyse",
+      "karten": [
+        {
+          "vorne": "Karikatur",
+          "hinten": "Übertriebene oder vereinfachte Darstellung, die Kritik übt oder zum Nachdenken anregen soll."
+        },
+        {
+          "vorne": "Beschreibung",
+          "hinten": "Sachliche Darstellung dessen, was auf der Karikatur zu sehen ist."
+        },
+        {
+          "vorne": "Analyse und Deutung",
+          "hinten": "Erklärung der Symbole, Übertreibungen und der Aussage des Zeichners."
+        },
+        {
+          "vorne": "Bewertung",
+          "hinten": "Begründetes Urteil über die Aussage und Kritik der Karikatur."
+        },
+        {
+          "vorne": "Symbol",
+          "hinten": "Bildzeichen oder Gegenstand, der für eine bestimmte Bedeutung oder Idee steht."
+        },
+        {
+          "vorne": "Übertreibung",
+          "hinten": "Bewusste Verstärkung bestimmter Merkmale, um Kritik oder eine Aussage hervorzuheben."
         }
       ]
     }
   ],
   "formeln": [
     {
-      "titel": "Handelsbilanzsaldo",
-      "formel": "Exportwert - Importwert"
+      "titel": "Umlageverfahren",
+      "formel": "Beiträge der heutigen Beschäftigten → Finanzierung der heutigen Renten"
     },
     {
-      "titel": "Handelsüberschuss",
-      "formel": "Exportwert > Importwert"
+      "titel": "Generationenvertrag",
+      "formel": "Jüngere Generation → finanziert ältere Generation"
     },
     {
-      "titel": "Handelsdefizit",
-      "formel": "Importwert > Exportwert"
+      "titel": "Demografisches Problem",
+      "formel": "Weniger Beitragszahler im Verhältnis zu mehr Rentnern → höherer Finanzierungsdruck"
     },
     {
-      "titel": "Bewertung einer Analysespinne",
-      "formel": "Einheitliche Kriterien + einheitliche Bewertungsskala = Vergleichbarkeit"
+      "titel": "Karikaturanalyse",
+      "formel": "Beschreibung → Analyse und Deutung → Bewertung"
     }
   ],
   "quellen": [
-    "Unterrichtsthemen und Lerninhalte: Globalisierung, Welthandel, Triadisierung, Ressourcenausstattung der USA und Chinas, SWOT-Analyse und Analysespinnen.",
-    "Die Inhalte sind als strukturierte Lernzusammenfassung für die Geographie-Klassenarbeit der Klasse 10 aufbereitet."
+    "Unterrichtsthemen: Dimensionen sozialer Gerechtigkeit, fünf Zweige der deutschen Sozialversicherung, Prinzipien der Sozialversicherung, Probleme der Rentenreform und Karikaturanalyse.",
+    "Deutsche Rentenversicherung: Empfehlungen zur Rentenreform und Hinweis zum Unterschied zwischen Vorschlägen und geltendem Rentenrecht. https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Rentenreform",
+    "Bundesregierung: FAQ zum Bericht der Alterssicherungskommission. https://www.bundesregierung.de/breg-de/aktuelles/faq-rentenreform-2444534",
+    "Bundesregierung: Regierungspressekonferenz vom 9. Dezember 2026 zum Zeitplan der Rentenreform. https://www.bundesregierung.de/breg-de/aktuelles/pressekonferenzen/regierungspressekonferenz-vom-9-dezember-2026-2464472",
+    "Deutscher Bundestag: Debatte und Abstimmungen zu Anträgen zur Rentenpolitik am 18. Dezember 2026. https://www.bundestag.de/dokumente/textarchiv/2026/kw41-de-regelaltersgrenze-1217530",
+    "Aktueller Stand der geplanten Rentenreform: Stand 20. Dezember 2026. Die Reform ist noch nicht endgültig beschlossen."
   ]
 }
