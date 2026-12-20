@@ -5,5 +5,54 @@
     "titel": "Texterörterung Klasse 10",
     "fach": "Deutsch",
     "thema": "Aufbau, Argumentation, Inhaltswiedergabe, Grammatik und sprachliche Gestaltung sicher beherrschen."
+  },
+  {
+    "datei": "IMPKA2physik.json",
+    "slug": "IMPKA2physik",
+    "titel": "Physik – Klassenarbeit 2",
+    "fach": "Physik",
+    "thema": "Zentripetalkraft, Gravitation, Ortsfaktor und geostationäre Umlaufbahnen"
+  },
+  {
+    "datei": "algebra.json",
+    "slug": "algebra",
+    "titel": "Algebra",
+    "fach": "Mathematik",
+    "thema": "Gleichungen"
+  },
+  {
+    "datei": "geo-kl10c-2026.json",
+    "slug": "geo-kl10c-2026",
+    "titel": "Globalisierung und Weltwirtschaft",
+    "fach": "Geographie",
+    "thema": "Globalisierung, Welthandel, Triadisierung, Ressourcenausstattung der USA und Chinas sowie SWOT-Analysen"
+  },
+  {
+    "datei": "geoKl10c2026.json",
+    "slug": "geoKl10c2026",
+    "titel": "Globalisierung und Weltwirtschaft",
+    "fach": "Geographie",
+    "thema": "Globalisierung, Welthandel, Triadisierung, Ressourcenausstattung der USA und Chinas sowie SWOT-Analysen"
+  },
+  {
+    "datei": "python.json",
+    "slug": "python",
+    "titel": "Python",
+    "fach": "Informatik",
+    "thema": "Programmieren verstehen – von Variablen bis zum Sieb des Eratosthenes"
+  },
+  {
+    "datei": "rsa.json",
+    "slug": "rsa",
+    "titel": "RSA & Zahlentheorie",
+    "fach": "Mathematik",
+    "thema": "Teiler, Primzahlen, Modulo und der RSA-Algorithmus"
+  },
+  {
+    "datei": "texterörterungKl10.json",
+    "slug": "texterörterungKl10",
+    "titel": "Texterörterung Klasse 10",
+    "fach": "Deutsch",
+    "thema": "Aufbau, Argumentation, Inhaltswiedergabe, Grammatik und sprachliche Gestaltung sicher beherrschen."
   }
 ]
