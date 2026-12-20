@@ -1,51 +1,9 @@
-{
-  "version": 1,
-  "erzeugt": "2026-12-14T12:31:54",
-  "inhalte": [
-    {
-      "datei": "python.json",
-      "id": "python",
-      "titel": "Python",
-      "untertitel": "Programmieren verstehen – von Variablen bis zum Sieb des Eratosthenes",
-      "fach": "Informatik",
-      "icon": "🐍",
-      "farbe": "#2563eb"
-    },
-    {
-      "datei": "rsa.json",
-      "id": "rsa",
-      "titel": "RSA & Zahlentheorie",
-      "untertitel": "Teiler, Primzahlen, Modulo und der RSA-Algorithmus",
-      "fach": "Mathematik",
-      "icon": "🔐",
-      "farbe": "#0f766e"
-    },
-    {
-      "datei": "IMPKA2physik.json",
-      "id": "imp-ka2-physik",
-      "titel": "Physik – Klassenarbeit 2",
-      "untertitel": "Zentripetalkraft, Gravitation, Ortsfaktor und geostationäre Umlaufbahnen",
-      "fach": "Physik",
-      "icon": "🪐",
-      "farbe": "#2563eb"
-    },
-    {
-      "datei": "texterörterungKl10.json",
-      "id": "texterorterung-kl10",
-      "titel": "Texterörterung Klasse 10",
-      "untertitel": "Aufbau, Textverständnis, Argumentation, Grammatik, Konjunktiv und hilfreiche Schreibstrategien",
-      "fach": "Deutsch",
-      "icon": "📝",
-      "farbe": "#2563eb"
-    },
-    {
-    "datei": "geoKl10c2026.json",
-    "id": "geo-kl10c-2026",
-    "titel": "Globalisierung und Welthandel",
-    "untertitel": "Weltwirtschaft, USA und China, Triadisierung und SWOT-Analysen",
-    "fach": "Geographie",
-    "icon": "🌍",
-    "farbe": "#2563eb"
-    }
-  ]
-}
+[
+  {
+    "datei": "algebra.json",
+    "slug": "algebra",
+    "titel": "Algebra",
+    "fach": "Mathematik",
+    "thema": "Gleichungen"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "title": "Algebra",
+  "subject": "Mathematik",
+  "topic": "Gleichungen",
+  "summary": "Einführung",
+  "blocks": [
+    {
+      "type": "text",
+      "text": "Eine Gleichung lösen"
+    }
+  ],
+  "quiz": [],
+  "image_asset_ids": []
+}
