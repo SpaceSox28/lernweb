@@ -1,0 +1,44 @@
+[
+  {
+    "datei": "IMPKA2physik.json",
+    "slug": "IMPKA2physik",
+    "titel": "Physik – Klassenarbeit 2",
+    "fach": "Physik",
+    "thema": "Zentripetalkraft, Gravitation, Ortsfaktor und geostationäre Umlaufbahnen"
+  },
+  {
+    "datei": "geoKl10c2026.json",
+    "slug": "geoKl10c2026",
+    "titel": "Globalisierung und Weltwirtschaft",
+    "fach": "Geographie",
+    "thema": "Globalisierung, Welthandel, Triadisierung, Ressourcenausstattung der USA und Chinas sowie SWOT-Analysen"
+  },
+  {
+    "datei": "python.json",
+    "slug": "python",
+    "titel": "Python",
+    "fach": "Informatik",
+    "thema": "Programmieren verstehen – von Variablen bis zum Sieb des Eratosthenes"
+  },
+  {
+    "datei": "rsa.json",
+    "slug": "rsa",
+    "titel": "RSA & Zahlentheorie",
+    "fach": "Mathematik",
+    "thema": "Teiler, Primzahlen, Modulo und der RSA-Algorithmus"
+  },
+  {
+    "datei": "texterörterungKl10.json",
+    "slug": "texterörterungKl10",
+    "titel": "Texterörterung Klasse 10",
+    "fach": "Deutsch",
+    "thema": "Aufbau, Argumentation, Inhaltswiedergabe, Grammatik und sprachliche Gestaltung sicher beherrschen."
+  },
+  {
+    "datei": "globalisierung-und-weltwirtschaftsregionen.json",
+    "slug": "globalisierung-und-weltwirtschaftsregionen",
+    "titel": "Globalisierung und Weltwirtschaftsregionen",
+    "fach": "Geographie",
+    "thema": "Globalisierung, Welthandel, Triadisierung und wirtschaftliche Analyse"
+  }
+]
