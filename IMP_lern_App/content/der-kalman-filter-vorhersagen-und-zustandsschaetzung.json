@@ -1,0 +1,440 @@
+{
+  "titel": "Der Kalman-Filter – Vorhersagen und Zustandsschätzung",
+  "fach": "Informatik / Mathematik",
+  "thema": "Vorhersagen und Zustandsschätzung mit dem Kalman-Filter",
+  "abschnitte": [
+    {
+      "titel": "1. Grundlagen",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Der Kalman-Filter ist ein mathematischer Algorithmus, der den Zustand eines Systems möglichst genau schätzt. Dafür kombiniert er Vorhersagen mit neuen Messwerten. Er ist besonders nützlich, wenn Sensoren ungenaue oder verrauschte Daten liefern."
+        },
+        {
+          "typ": "text",
+          "inhalt": "Beispiel: Ein Auto fährt eine Straße entlang. Ein GPS-Sensor misst regelmäßig die Position. Die Messwerte können jedoch um einige Meter abweichen. Der Kalman-Filter nutzt zusätzlich die bisherige Bewegung, um die tatsächliche Position besser zu schätzen."
+        },
+        {
+          "typ": "liste",
+          "titel": "Anwendungsbereiche",
+          "eintraege": [
+            "GPS und Navigation",
+            "Robotik",
+            "Verfolgung beweglicher Objekte",
+            "Drohnensteuerung",
+            "Kombination verschiedener Sensordaten"
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "inhalt": "Der Kalman-Filter kennt die Zukunft nicht sicher. Er berechnet eine möglichst gute Schätzung anhand eines Modells und vorhandener Messwerte."
+        }
+      ]
+    },
+    {
+      "titel": "2. Funktionsweise",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Der Kalman-Filter arbeitet in einer wiederkehrenden Schleife. Diese besteht aus zwei zentralen Schritten: Prediction (Vorhersage) und Update (Korrektur)."
+        },
+        {
+          "typ": "schritte",
+          "titel": "Ablauf des Kalman-Filters",
+          "schritte": [
+            {
+              "titel": "Prediction",
+              "inhalt": "Der Filter berechnet anhand des bisherigen Zustands, wo sich das Objekt vermutlich befindet."
+            },
+            {
+              "titel": "Messung",
+              "inhalt": "Ein Sensor liefert einen neuen Messwert. Dieser kann von der Vorhersage abweichen."
+            },
+            {
+              "titel": "Update",
+              "inhalt": "Der Filter vergleicht Vorhersage und Messung und kombiniert beide Informationen entsprechend ihrer Zuverlässigkeit."
+            },
+            {
+              "titel": "Wiederholung",
+              "inhalt": "Die verbesserte Schätzung wird für die nächste Vorhersage verwendet."
+            }
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "inhalt": "Merke: Erst vorhersagen, dann messen und korrigieren. Dieser Ablauf wiederholt sich fortlaufend."
+        }
+      ]
+    },
+    {
+      "titel": "3. Einfaches Rechenbeispiel",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Ein Auto befindet sich auf einer geraden Strecke. Der Filter schätzt seine Position auf 100 Meter. Ein GPS-Sensor misst anschließend 110 Meter. Die Vorhersage wird mit 75 Prozent und die Messung mit 25 Prozent gewichtet."
+        },
+        {
+          "typ": "formula",
+          "titel": "Gewichtete Schätzung",
+          "formel": "Neue Schätzung = Vorhersage × 0,75 + Messung × 0,25"
+        },
+        {
+          "typ": "schritte",
+          "titel": "Berechnung",
+          "schritte": [
+            {
+              "titel": "Vorhersage gewichten",
+              "inhalt": "100 × 0,75 = 75"
+            },
+            {
+              "titel": "Messung gewichten",
+              "inhalt": "110 × 0,25 = 27,5"
+            },
+            {
+              "titel": "Ergebnisse addieren",
+              "inhalt": "75 + 27,5 = 102,5 Meter"
+            }
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "inhalt": "Die neue Schätzung liegt zwischen Vorhersage und Messung. Die Gewichte sind hier vorgegeben. Ein echter Kalman-Filter berechnet sie anhand der Unsicherheiten."
+        },
+        {
+          "typ": "task",
+          "frage": "Eine Vorhersage beträgt 70 Meter. Die Messung beträgt 80 Meter. Die Vorhersage wird mit 60 Prozent und die Messung mit 40 Prozent gewichtet. Wie lautet die neue Schätzung?",
+          "loesung": "70 × 0,6 + 80 × 0,4 = 42 + 32 = 74 Meter."
+        }
+      ]
+    },
+    {
+      "titel": "4. Der Kalman-Gain",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Der Kalman-Gain bestimmt, wie stark eine neue Messung die bisherige Schätzung verändert. Ein hoher Wert bedeutet, dass die Messung stark berücksichtigt wird. Ein niedriger Wert bedeutet, dass der Filter stärker seiner bisherigen Vorhersage vertraut."
+        },
+        {
+          "typ": "formula",
+          "titel": "Update-Gleichung",
+          "formel": "x_neu = x_vorher + K × (z - x_vorher)"
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Bedeutung der Variablen",
+          "spalten": [
+            "Variable",
+            "Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "x_vorher",
+              "Bisherige Schätzung"
+            ],
+            [
+              "z",
+              "Neuer Messwert"
+            ],
+            [
+              "K",
+              "Kalman-Gain"
+            ],
+            [
+              "z - x_vorher",
+              "Abweichung zwischen Messung und Vorhersage"
+            ]
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Beispiel: Die bisherige Schätzung beträgt 100 Meter. Die Messung beträgt 110 Meter. Der Kalman-Gain beträgt 0,25."
+        },
+        {
+          "typ": "schritte",
+          "titel": "Berechnung",
+          "schritte": [
+            {
+              "titel": "Werte einsetzen",
+              "inhalt": "x_neu = 100 + 0,25 × (110 - 100)"
+            },
+            {
+              "titel": "Abweichung berechnen",
+              "inhalt": "110 - 100 = 10"
+            },
+            {
+              "titel": "Gewichtete Abweichung berechnen",
+              "inhalt": "0,25 × 10 = 2,5"
+            },
+            {
+              "titel": "Neue Schätzung berechnen",
+              "inhalt": "100 + 2,5 = 102,5 Meter"
+            }
+          ]
+        },
+        {
+          "typ": "task",
+          "frage": "Die bisherige Schätzung beträgt 50 Meter. Die neue Messung beträgt 60 Meter. Der Kalman-Gain beträgt 0,2. Berechne die neue Schätzung.",
+          "loesung": "50 + 0,2 × (60 - 50) = 52 Meter."
+        }
+      ]
+    },
+    {
+      "titel": "5. Unsicherheit",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Messungen und Vorhersagen sind nicht vollkommen genau. Der Kalman-Filter berücksichtigt deshalb, wie zuverlässig die vorhandenen Informationen sind."
+        },
+        {
+          "typ": "liste",
+          "titel": "Einfluss der Unsicherheit",
+          "eintraege": [
+            "Hohe Messunsicherheit: Der Sensor ist ungenau. Die Vorhersage wird stärker gewichtet.",
+            "Niedrige Messunsicherheit: Der Sensor ist zuverlässig. Die Messung wird stärker gewichtet.",
+            "Hohe Vorhersageunsicherheit: Die Vorhersage ist unzuverlässig. Neue Messwerte werden wichtiger.",
+            "Niedrige Vorhersageunsicherheit: Die bisherige Schätzung ist zuverlässig. Neue Messwerte verändern sie weniger."
+          ]
+        },
+        {
+          "typ": "formula",
+          "titel": "Kalman-Gain im eindimensionalen Fall",
+          "formel": "K = P / (P + R)"
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Variablen der Formel",
+          "spalten": [
+            "Variable",
+            "Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "K",
+              "Kalman-Gain"
+            ],
+            [
+              "P",
+              "Unsicherheit der Vorhersage"
+            ],
+            [
+              "R",
+              "Unsicherheit der Messung"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "inhalt": "Diese Formel gilt für den vereinfachten eindimensionalen Fall. Der vollständige Kalman-Filter verwendet Matrizen."
+        }
+      ]
+    },
+    {
+      "titel": "6. Programmierung mit Python",
+      "bloecke": [
+        {
+          "typ": "text",
+          "inhalt": "Ein einfacher eindimensionaler Kalman-Filter lässt sich mit Python programmieren. Das folgende Beispiel verarbeitet mehrere Messwerte und verbessert die geschätzte Position schrittweise."
+        },
+        {
+          "typ": "code",
+          "sprache": "python",
+          "inhalt": "messwerte = [10, 12, 11, 14, 13, 16, 15]\n\nposition = 10.0\nunsicherheit = 4.0\nmessunsicherheit = 2.0\n\nfor messung in messwerte:\n    # Vorhersage\n    unsicherheit += 1.0\n\n    # Kalman-Gain berechnen\n    K = unsicherheit / (unsicherheit + messunsicherheit)\n\n    # Messung berücksichtigen\n    position = position + K * (messung - position)\n\n    # Unsicherheit aktualisieren\n    unsicherheit = (1 - K) * unsicherheit\n\n    print(round(position, 2))"
+        },
+        {
+          "typ": "tabelle",
+          "titel": "Wichtige Variablen",
+          "spalten": [
+            "Variable",
+            "Bedeutung"
+          ],
+          "zeilen": [
+            [
+              "messwerte",
+              "Liste mit Sensorwerten"
+            ],
+            [
+              "position",
+              "Aktuelle Zustandsschätzung"
+            ],
+            [
+              "unsicherheit",
+              "Unsicherheit der Schätzung"
+            ],
+            [
+              "messunsicherheit",
+              "Unsicherheit der Sensorwerte"
+            ],
+            [
+              "K",
+              "Kalman-Gain"
+            ]
+          ]
+        },
+        {
+          "typ": "hinweis",
+          "inhalt": "Das Programm ist ein vereinfachtes Beispiel. Es schätzt eine einzelne Größe und enthält kein vollständiges Bewegungsmodell mit Geschwindigkeit."
+        },
+        {
+          "typ": "task",
+          "frage": "Welche Aufgabe hat die Variable K im Python-Programm?",
+          "loesung": "K enthält den Kalman-Gain. Er bestimmt, wie stark die neue Messung die bisherige Schätzung verändert."
+        }
+      ]
+    },
+    {
+      "titel": "7. Grenzen und Erweiterungen",
+      "bloecke": [
+        {
+          "typ": "liste",
+          "titel": "Grenzen des klassischen Kalman-Filters",
+          "eintraege": [
+            "Er eignet sich besonders für lineare Systeme.",
+            "Er benötigt ein mathematisches Modell.",
+            "Ein unpassendes Modell kann zu ungenauen Schätzungen führen.",
+            "Unvorhersehbare Ereignisse kann er nicht sicher vorhersagen.",
+            "Die Qualität hängt von den angenommenen Unsicherheiten ab."
+          ]
+        },
+        {
+          "typ": "text",
+          "inhalt": "Für nichtlineare Systeme gibt es Erweiterungen. Eine bekannte Variante ist der Extended Kalman Filter (EKF). Er kann bestimmte nichtlineare Systeme näherungsweise behandeln."
+        },
+        {
+          "typ": "checkliste",
+          "titel": "Das solltest du können",
+          "punkte": [
+            "Erklären, was ein Kalman-Filter ist.",
+            "Prediction und Update beschreiben.",
+            "Eine einfache gewichtete Schätzung berechnen.",
+            "Die Bedeutung des Kalman-Gains erklären.",
+            "Den Einfluss von Unsicherheit verstehen.",
+            "Ein einfaches Python-Beispiel nachvollziehen.",
+            "Grenzen des klassischen Kalman-Filters nennen."
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "8. Wissensüberprüfung",
+      "bloecke": [
+        {
+          "typ": "quiz",
+          "frage": "Was ist die Hauptaufgabe eines Kalman-Filters?",
+          "optionen": [
+            "Bilder speichern und sortieren",
+            "Zustände anhand von Modellen und Messwerten schätzen",
+            "Daten verschlüsseln",
+            "Programme kompilieren"
+          ],
+          "loesung": 1,
+          "erklaerung": "Der Kalman-Filter kombiniert Vorhersagen und Messwerte, um einen Zustand möglichst genau zu schätzen."
+        },
+        {
+          "typ": "quiz",
+          "frage": "Welche beiden Hauptschritte wiederholt der Kalman-Filter?",
+          "optionen": [
+            "Download und Upload",
+            "Speichern und Löschen",
+            "Prediction und Update",
+            "Kopieren und Einfügen"
+          ],
+          "loesung": 2,
+          "erklaerung": "Zuerst wird ein Zustand vorhergesagt, anschließend wird die Schätzung mit einer neuen Messung korrigiert."
+        },
+        {
+          "typ": "quiz",
+          "frage": "Eine Vorhersage beträgt 100 Meter. Die Messung beträgt 110 Meter. Die Messung wird mit 25 Prozent gewichtet. Wie lautet die neue Schätzung?",
+          "optionen": [
+            "100 Meter",
+            "105 Meter",
+            "102,5 Meter",
+            "110 Meter"
+          ],
+          "loesung": 2,
+          "erklaerung": "100 × 0,75 + 110 × 0,25 = 102,5 Meter."
+        },
+        {
+          "typ": "quiz",
+          "frage": "Was beschreibt der Kalman-Gain?",
+          "optionen": [
+            "Die Anzahl der Sensoren",
+            "Die Gewichtung der neuen Messung",
+            "Die Geschwindigkeit des Computers",
+            "Die Entfernung zum Ziel"
+          ],
+          "loesung": 1,
+          "erklaerung": "Der Kalman-Gain legt fest, wie stark ein neuer Messwert die bisherige Schätzung verändert."
+        },
+        {
+          "typ": "quiz",
+          "frage": "Was passiert bei einer hohen Messunsicherheit?",
+          "optionen": [
+            "Die Messung wird stärker gewichtet.",
+            "Die Vorhersage wird stärker gewichtet.",
+            "Der Algorithmus wird beendet.",
+            "Der Messwert wird gelöscht."
+          ],
+          "loesung": 1,
+          "erklaerung": "Ein unzuverlässiger Messwert erhält weniger Gewicht. Der Filter vertraut stärker seiner Vorhersage."
+        },
+        {
+          "typ": "quiz",
+          "frage": "Eine bisherige Schätzung beträgt 50 Meter. Die Messung beträgt 60 Meter und K = 0,2. Wie lautet die neue Schätzung?",
+          "optionen": [
+            "50 Meter",
+            "52 Meter",
+            "55 Meter",
+            "60 Meter"
+          ],
+          "loesung": 1,
+          "erklaerung": "50 + 0,2 × (60 - 50) = 52 Meter."
+        }
+      ]
+    },
+    {
+      "titel": "9. Lernkarten",
+      "bloecke": [
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was ist ein Kalman-Filter?",
+          "rueckseite": "Ein mathematischer Algorithmus zur Zustandsschätzung, der Vorhersagen und Messwerte kombiniert."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was bedeutet Prediction?",
+          "rueckseite": "Die Vorhersage eines Zustands anhand des bisherigen Modells."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was bedeutet Update?",
+          "rueckseite": "Die Korrektur der Vorhersage mithilfe eines neuen Messwerts."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was ist der Kalman-Gain?",
+          "rueckseite": "Eine Gewichtung, die bestimmt, wie stark die neue Messung die bisherige Schätzung verändert."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was bedeutet Messunsicherheit?",
+          "rueckseite": "Sie beschreibt, wie ungenau oder unzuverlässig ein Sensorwert sein kann."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was bedeutet Zustandsschätzung?",
+          "rueckseite": "Die Berechnung des geschätzten aktuellen Zustands eines Systems."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was passiert bei hoher Vorhersageunsicherheit?",
+          "rueckseite": "Neue Messwerte werden wichtiger, weil die bisherige Schätzung weniger zuverlässig ist."
+        },
+        {
+          "typ": "flashcard",
+          "vorderseite": "Was ist eine Grenze des klassischen Kalman-Filters?",
+          "rueckseite": "Er eignet sich besonders für lineare Systeme und benötigt ein passendes mathematisches Modell."
+        }
+      ]
+    }
+  ]
+}
